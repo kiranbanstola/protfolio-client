@@ -3,31 +3,6 @@
 @tailwind utilities;
 
 @font-face {
-  font-family: "Poppins Regular";
-  src: url("/public//poppinsFont/Poppins-Regular.ttf");
-}
-
-@font-face {
-  font-family: "Poppins Bold";
-  src: url("/public//poppinsFont/Poppins-Bold.ttf");
-}
-
-@font-face {
-  font-family: "Poppins SemiBold";
-  src: url("/public/poppinsFont/Poppins-SemiBold.ttf");
-}
-
-@font-face {
-  font-family: "Poppins Medium";
-  src: url("/public/poppinsFont/Poppins-Medium.ttf");
-}
-
-@font-face {
-  font-family: "Poppins Light";
-  src: url("/public//poppinsFont/Poppins-Light.ttf");
-}
-
-@font-face {
   font-family: "Fira Sans";
   src: url("/public/firasans/FiraSans-Bold.ttf");
 }
@@ -35,6 +10,16 @@
 @font-face {
   font-family: "Gilroy Regular";
   src: url("/public/Gilroy/Gilroy-Regular.otf");
+}
+
+@font-face {
+  font-family: "Gilroy Medium";
+  src: url("/public/Gilroy/Gilroy-Medium.otf");
+}
+
+@font-face {
+  font-family: "Gilroy Semibold";
+  src: url("/public/Gilroy/Gilroy-Semibold.otf");
 }
 
 h1 {

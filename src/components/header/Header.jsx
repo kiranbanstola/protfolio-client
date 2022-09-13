@@ -6,11 +6,13 @@ const socialLinks = [
     icon: Twitter,
     link: "https://twitter.com/kiranbanstola",
   },
-  { icon: Figma, link: "https://www.figma.com/@kiranbanstola" },
+  { icon: Figma, 
+    link: "https://www.figma.com/@kiranbanstola" 
+  },
 ];
 
 const Header = () => {
-  // Functin to handle link visit
+  // Function to handle link visit
   const handleLinkVisit = (link) => {
     window.open(link);
   };
