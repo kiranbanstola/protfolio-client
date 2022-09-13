@@ -32,12 +32,17 @@
   src: url("/public/firasans/FiraSans-Bold.ttf");
 }
 
+@font-face {
+  font-family: "Gilroy Regular";
+  src: url("/public/Gilroy/Gilroy-Regular.otf");
+}
+
 h1 {
   font-family: "Fira Sans";
 }
 
 p {
-  font-family: "Poppins Medium";
+  font-family: "Gilroy Regular";
 }
 
 @layer components {
