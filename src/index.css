@@ -1,13 +1,51 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Poppins Regular";
+  src: url("/public//poppinsFont/Poppins-Regular.ttf");
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+@font-face {
+  font-family: "Poppins Bold";
+  src: url("/public//poppinsFont/Poppins-Bold.ttf");
+}
+
+@font-face {
+  font-family: "Poppins SemiBold";
+  src: url("/public/poppinsFont/Poppins-SemiBold.ttf");
+}
+
+@font-face {
+  font-family: "Poppins Medium";
+  src: url("/public/poppinsFont/Poppins-Medium.ttf");
+}
+
+@font-face {
+  font-family: "Poppins Light";
+  src: url("/public//poppinsFont/Poppins-Light.ttf");
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  src: url("/public/firasans/FiraSans-Bold.ttf");
+}
+
+h1 {
+  font-family: "Fira Sans";
+}
+
+p {
+  font-family: "Poppins Medium";
+}
+
+@layer components {
+  .mobileBoldText {
+    @apply text-9xl font-bold;
+  }
+
+  .boldText {
+    @apply text-6xl lg:text-9xl font-bold;
+  }
 }
