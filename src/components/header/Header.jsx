@@ -1,5 +1,6 @@
 import React from "react";
 import { Twitter, Figma } from "react-feather";
+import { Link } from "react-router-dom";
 
 const socialLinks = [
   {
@@ -31,6 +32,12 @@ const Header = () => {
             </div>
           );
         })}
+      </div>
+      <div className="Links">
+        <ul>
+          <li><Link to="/about">About me</Link></li>
+          <li><Link to="/">Home</Link></li>
+        </ul>
       </div>
     </div>
   );

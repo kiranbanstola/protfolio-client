@@ -3,8 +3,9 @@
 @tailwind utilities;
 
 @font-face {
-  font-family: "Fira Sans";
-  src: url("/public/firasans/FiraSans-Bold.ttf");
+  font-family: "Gilroy Black";
+  /* src: url("/public/Playfair/PlayfairDisplay-ExtraBold.ttf"); */
+  src: url("/public/Gilroy/Gilroy-Black.otf");
 }
 
 @font-face {
@@ -23,11 +24,18 @@
 }
 
 h1 {
-  font-family: "Fira Sans";
+  font-family: "Gilroy Black";
 }
 
 p {
   font-family: "Gilroy Regular";
+}
+
+p1 {
+  font-family: "Gilroy Regular";
+  font-size: 1.25rem;
+  line-height: 150%;
+  
 }
 
 @layer components {
