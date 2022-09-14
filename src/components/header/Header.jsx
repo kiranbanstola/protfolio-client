@@ -7,9 +7,7 @@ const socialLinks = [
     icon: Twitter,
     link: "https://twitter.com/kiranbanstola",
   },
-  { icon: Figma, 
-    link: "https://www.figma.com/@kiranbanstola" 
-  },
+  { icon: Figma, link: "https://www.figma.com/@kiranbanstola" },
 ];
 
 const Header = () => {
@@ -33,12 +31,12 @@ const Header = () => {
           );
         })}
       </div>
-      <div className="Links">
+      {/* <div className="Links">
         <ul>
           <li><Link to="/about">About me</Link></li>
           <li><Link to="/">Home</Link></li>
         </ul>
-      </div>
+      </div> */}
     </div>
   );
 };
