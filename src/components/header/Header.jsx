@@ -1,9 +1,9 @@
-import { Twitter, Figma } from "react-feather";
+import { IconBrandFigma, IconBrandLinkedin } from "@tabler/icons";
 import { Link } from "react-router-dom";
 
 const socialLinks = [
-  { icon: Twitter, link: "https://twitter.com/kiranbanstola" },
-  { icon: Figma, link: "https://www.figma.com/@kiranbanstola" },
+  { icon: IconBrandLinkedin, link: "https://www.figma.com/@kiranbanstola" },
+  { icon: IconBrandFigma, link: "https://www.figma.com/@kiranbanstola" },
 ];
 
 const Header = () => {
@@ -12,8 +12,8 @@ const Header = () => {
     window.open(link);
   };
   return (
-    <div className=" flex top-0 right-0 py-2 z-50 w-100 max-w-[1280px] mx-auto relative items-center justify-between">
-      {/* LHeader Logo */}
+    <div className=" flex top-0 right-0 px-2 py-2 my-6 z-50 w-100 max-w-[1040px] mx-auto items-center justify-between">
+      {/* Header Logo */}
       <div className="">LOGO</div>
       <div className="flex item-center space-x-5">
         {/* For Pages */}

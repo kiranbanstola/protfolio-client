@@ -23,8 +23,13 @@
   src: url("/public/Gilroy/Gilroy-Semibold.otf");
 }
 
+@font-face {
+  font-family: "Crimson Bold";
+  src: url("/public/crimson/CrimsonText-Bold.ttf");
+}
+
 h1 {
-  font-family: "Gilroy Black";
+  font-family: "Crimson BOld";
 }
 
 p {

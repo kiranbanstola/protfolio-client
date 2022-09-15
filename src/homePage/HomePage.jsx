@@ -6,7 +6,7 @@ import styles from "./HomePage.module.css";
 const HomePage = () => {
   return (
     <div className="relative h-[100vh] overflow-hidden">
-      <Snowfall color="black" snowflakeCount={233} />
+      <Snowfall color="#EFC88B" snowflakeCount={75} />
       <div className="flex flex-col items-center justify-center h-[100vh] relative mt-32">
         <div className="text-center">
           <Fade bottom cascade>
