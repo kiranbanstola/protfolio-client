@@ -31,10 +31,11 @@ p {
   font-family: "Gilroy Regular";
 }
 
-p1 {
+.nav-Font {
   font-family: "Gilroy Regular";
-  font-size: 1.25rem;
-  line-height: 150%;
+  font-size: 1rem;
+  font-weight: 400;
+
 }
 
 @layer components {
