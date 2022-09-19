@@ -18,7 +18,7 @@ const Header = () => {
       <div className="flex item-center space-x-5">
         {/* For Pages */}
         <div className="flex items-center px-5 ">
-          <ul className=" nav-Font flex justify-between  space-x-10 ">
+          <ul className=" nav-Font flex justify-between space-x-10 ">
             <Link to="/">Home</Link>
             <Link to="/about">About</Link>
             <Link to="/works">Works</Link>
