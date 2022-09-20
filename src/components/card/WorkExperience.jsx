@@ -1,9 +1,8 @@
 import Tilt from "react-parallax-tilt";
 
-const WorkExperience = ({ imageUrl, alt }) => {
+const WorkExperience = ({ imageUrl, alt, companyName, position, workTime }) => {
   return (
     <Tilt
-      className="parallax-effect-glare-scale "
       perspective={500}
       glareEnable={true}
       glareMaxOpacity={0.45}
@@ -12,13 +11,13 @@ const WorkExperience = ({ imageUrl, alt }) => {
       <div className="inner-element">
         <div className=" flex justify-between items-center p-[32px] gap-16 rounded-xl shadow-xl">
           <div>
-            <img className="w-[100px]" src={imageUrl} alt="BlackTech Logo" />
+            <img className="w-[100px]" src={imageUrl} alt="" />
           </div>
           <div className=" flex flex-col">
-            <label-semibold>Black Tech.</label-semibold>
-            <label-light>UI Designer</label-light>
+            <label-semibold>{companyName}</label-semibold>
+            <label-light>{position}</label-light>
           </div>
-          <h3 className="w-[100px]"> Mar, 2022- Present</h3>
+          <h3 className="w-[100px]">{workTime}</h3>
         </div>
       </div>
     </Tilt>

@@ -1,5 +1,6 @@
 import TiltComponent from "../../components/card/TiltComponent";
 import WorkExperience from "../../components/card/WorkExperience";
+import CircleText from "../../components/circleText/CircleText";
 
 const AboutMePage = () => {
   return (
@@ -42,6 +43,16 @@ const AboutMePage = () => {
             <WorkExperience
               imageUrl={"image/blacktech.png"}
               alt="blacktech Logo"
+              companyName={"Black Tech."}
+              position={"UI Designer"}
+              workTime={"Mar, 2022 - Present"}
+            />
+            <WorkExperience
+              //imageUrl={"image/blacktech.png"}
+              //alt="Upwork Logo"
+              companyName={"Freelance"}
+              position={"UI Designer"}
+              workTime={"Mar, 2021 - Present"}
             />
           </div>
         </div>
@@ -49,6 +60,14 @@ const AboutMePage = () => {
       {/* Tools Section */}
       <div className="text-center pt-[250px] ">
         <h2>Tools I Use</h2>
+      </div>
+      <div className="   max-w-[1040px] pt-10">
+        <CircleText toolName={"Figma"} imageUrl={"/image/figma.png"} />
+      </div>
+
+      {/* New Section */}
+      <div className="text-center pt-[250px] ">
+        <h2>XYZ</h2>
       </div>
       <div className="   max-w-[1040px] pt-10"></div>
     </div>
