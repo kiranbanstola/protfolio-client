@@ -5,7 +5,7 @@ import styles from "./HomePage.module.css";
 
 const HomePage = () => {
   return (
-    <div className="relative h-[100vh] overflow-hidden">
+    <div className="relative h-[calc(100vh+96px)] overflow-hidden">
       <Snowfall color="#EFC88B" snowflakeCount={75} />
       <div className="flex flex-col items-center justify-center h-[100vh] relative mt-32">
         <div className="text-center">

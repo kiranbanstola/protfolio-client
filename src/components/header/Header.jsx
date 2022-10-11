@@ -14,15 +14,21 @@ const Header = () => {
   return (
     <div className=" flex top-0 right-0 px-2 py-2 my-6 z-50 w-100 max-w-[1040px] mx-auto items-center justify-between">
       {/* Header Logo */}
-      <div className="">LOGO</div>
-      <div className="flex item-center space-x-5">
+      <div className="">
+        <img
+          src="./image/logo.png"
+          alt="kiran banstola logo"
+          className="h-[75px]"
+        />
+      </div>
+      <div className="flex items-center space-x-5">
         {/* For Pages */}
         <div className="flex items-center px-5 ">
           <ul className=" nav-Font flex justify-between space-x-10 ">
             <Link to="/">Home</Link>
             <Link to="/about">About</Link>
             <Link to="/works">Works</Link>
-            <Link to="/contact">Contact</Link>
+            <Link to="/blogs">Blogs</Link>
           </ul>
         </div>
 

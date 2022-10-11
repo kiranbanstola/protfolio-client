@@ -1,6 +1,12 @@
 import Tilt from "react-parallax-tilt";
 
-const WorkExperience = ({ imageUrl, alt, companyName, position, workTime }) => {
+const WorkExperience = ({
+  imageUrl,
+  companyName,
+  position,
+  startDate,
+  endDate,
+}) => {
   return (
     <Tilt
       perspective={500}
@@ -8,16 +14,17 @@ const WorkExperience = ({ imageUrl, alt, companyName, position, workTime }) => {
       glareMaxOpacity={0.45}
       scale={1.02}
     >
-      <div className="inner-element">
-        <div className=" flex justify-between items-center p-[32px] gap-16 rounded-xl shadow-xl">
-          <div>
-            <img className="w-[100px]" src={imageUrl} alt="" />
-          </div>
-          <div className=" flex flex-col">
-            <label-semibold>{companyName}</label-semibold>
-            <label-light>{position}</label-light>
-          </div>
-          <h3 className="w-[100px]">{workTime}</h3>
+      <div className="grid grid-cols-3  max-w-full lg:max-w-full  items-center p-[32px] rounded-xl shadow-2xl">
+        <div>
+          <img src={imageUrl} className="w-[100px]" />
+        </div>
+        <div className=" grid grid-rows-2 justify-center ">
+          <label-semibold className="text-center">{companyName}</label-semibold>
+          <label-light>{position}</label-light>
+        </div>
+        <div className=" grid grid-rows-2 justify-end ">
+          <h3 className="text-left">{startDate}</h3>
+          <h3>{endDate}</h3>
         </div>
       </div>
     </Tilt>

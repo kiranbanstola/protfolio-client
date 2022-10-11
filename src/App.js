@@ -5,22 +5,22 @@ import Footer from "./components/footer/Footer";
 import HomePage from "./pages/homePage/HomePage";
 import AboutMePage from "./pages/aboutMePage/AboutMePage";
 import WorkPage from "./pages/workPage/WorkPage";
-import NotFoundPage from "./pages/notFoundPage/NotFoundPage";
+import BlogPage from "./pages/blogPage/BlogPage";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 function App() {
   return (
     <Router>
-      <div >
+      <div className="px-5 max-w-[1040px]  mx-auto" >
         <Header />
         <Routes>
-          <Route index element={<HomePage />} />
-          <Route path="/about" elements={<AboutMePage /> } />
-          <Route path="/mywork" elements={<WorkPage />} />
-          <Route path="/404" elements={<NotFoundPage />} />
+          <Route path="/" element={<HomePage />} />
+          <Route path="/about" element={<AboutMePage/>}/>
+          <Route path="/works" element={<WorkPage/>}/>
+          <Route path="/blogs" element={<BlogPage/>}/>
         </Routes>
-        <Footer />
       </div>
+      <Footer />
     </Router>
   );
 }
