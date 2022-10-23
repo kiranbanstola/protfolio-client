@@ -5,7 +5,7 @@ const BlogPage = () => {
     <div className="max-w-[1040px] mx-auto">
       {" "}
       <div className="text-left pt-20 pb-10">
-        <h2> Posts</h2>
+        <h1> Posts</h1>
       </div>
     </div>
   );

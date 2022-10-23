@@ -1,58 +1,67 @@
-import React from "react";
-import Fade from "react-reveal/Fade";
-import Snowfall from "react-snowfall";
-import styles from "./HomePage.module.css";
+import { useNavigate } from "react-router-dom";
+import ProjectDone from "../../components/card/ProjectDone";
+import Button from "../../components/ui/Button";
+import { IconArrowBigRightLine } from "@tabler/icons";
+import "./HomePage.module.css";
 
 const HomePage = () => {
+  const navigate = useNavigate();
+
   return (
-    <div className="relative h-[calc(100vh+96px)] overflow-hidden">
-      <Snowfall color="#EFC88B" snowflakeCount={75} />
-      <div className="flex flex-col items-center justify-center h-[100vh] relative mt-32">
-        <div className="text-center">
-          <Fade bottom cascade>
-            <h1 className="boldText hidden lg:block">User Interface</h1>
-            <h1 className="mobileBoldText block lg:hidden">UI</h1>
-          </Fade>
-          <Fade bottom cascade>
-            <h1 className="boldText">Designer</h1>
-          </Fade>
+    <div className="my-[160px]">
+      {/* Hero Section */}
+      <section className=" max-w-[700px]  ">
+        <span className="display-2">
+          <span className="text-neutral-800">Hello! I am </span>
+          <span className="text-brand-primary">
+            <u>Kiran Banstola,</u>
+          </span>
+          <span className="text-neutral-800"> a</span>
+          <span className="text-brand-primary"> Product Designer </span>
+          <span className="text-neutral-800">based on Nepal.</span>
+          <br />
+        </span>
+        <span className="body-1 text-neutral-600">
+          With over 2 year of experience, have been working on different project
+          building creative idea to solve problem. I want to help companies
+          build products that are easy and enjoyable to use for there user.
+        </span>
+        <div className="pt-[32px]">
+          <Button
+            type="primary"
+            icon={<IconArrowBigRightLine />}
+            onClick={() => navigate("/works")}
+          >
+            Explore More
+          </Button>
         </div>
+      </section>
+      {/* Recent Project Section */}
+      <section id="Work" className=" w-full  my-[160px] ">
+        <div className="mb-[32px]">
+          <h1> Recent Project </h1>
+        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-2  gap-[24px]">
+          <ProjectDone
+            imageUrl="./image/restroX.png"
+            alt="Restrox logo"
+            cardBackground="#FF9719"
+            projectName="RestroX"
+            myRole="UI Design"
+            linkpath="https://www.restrox.co/"
+          />
 
-        <div className={`absolute z-10`}>
-          <div className="text-center text-transparent">
-            <Fade bottom cascade>
-              <h1
-                className={`boldText hidden lg:block ${styles.transparentText}`}
-              >
-                User Interface
-              </h1>
-              <h1
-                className={`mobileBoldText block lg:hidden ${styles.transparentText}`}
-              >
-                UI
-              </h1>
-            </Fade>
-            <div>
-              <Fade bottom cascade>
-                <h1 className={`boldText ${styles.transparentText}`}>
-                  Designer
-                </h1>
-              </Fade>
-            </div>
-          </div>
+          <ProjectDone
+            imageUrl="./image/booklifter.png"
+            alt="Book Lifter Logo"
+            cardBackground="#E4E4DA"
+            projectName="Book Lifter"
+            myRole="UI Design | UX Research"
+            linkpath="https://www.booklifter.com"
+          />
         </div>
-      </div>
-
-      <div className="absolute flex flex-col items-center justify-end bottom-0 w-full h-full left-0">
-        <div className="mb-10">
-          <p className="text-[24px]">👋🏼 Hi, This is Kiran Banstola,</p>
-        </div>
-        <img
-          className="w-[100vw] h-[85vh] object-contain -mb-12"
-          src="/image/Kiran.png"
-          alt="Kiran Banstola"
-        />
-      </div>
+        <div className=" flex justify-center mt-[48px]"></div>
+      </section>
     </div>
   );
 };

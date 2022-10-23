@@ -4,23 +4,45 @@ const ProjectDone = ({
   alt,
   projectName,
   myRole,
-  linkpath,
+  iconweb,
+  iconandroid,
+  iconios,
+  weblinkpath,
+  androidlinkpath,
+  ioslinkpath,
 }) => {
   return (
-    <a href={linkpath} rel="noreferrer" target="_blank">
+    <div>
       <figure
         className="flex place-content-center h-[180px] shadow-sm  items-center "
         style={{ backgroundColor: cardBackground }}
       >
-        <img src={imageUrl} alt={alt} className="object-contain  w-[150px] " />
+        <img
+          src={imageUrl}
+          alt={alt}
+          className="object-contain  w-[100px] h-[100] "
+        />
       </figure>
-      <section className="grid grid-rows content-start mt-[12px] ">
-        <div className="grid grod-cols justify-between">
+      <section className=" mt-[12px] ">
+        <div className="flex flex-col justify-between">
           <div>{projectName}</div>
-          <div>{myRole}</div>
+          <div className="flex justify-between">
+            <div>{myRole}</div>
+            <div className="flex items-center gap-[8px]">
+              <a href={weblinkpath} rel="noreferrer" target="_blank">
+                {iconweb}
+              </a>
+              <a href={androidlinkpath} rel="noreferrer" target="_blank">
+                {iconandroid}
+              </a>
+              <a href={ioslinkpath} rel="noreferrer" target="_blank">
+                {iconios}
+              </a>
+            </div>
+          </div>
         </div>
       </section>
-    </a>
+    </div>
   );
 };
 

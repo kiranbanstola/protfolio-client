@@ -7,10 +7,10 @@ const AboutMePage = () => {
     <div className=" max-w-[1040px] mx-auto">
       {/* About Me Section */}
       <div className="text-left pt-20 ">
-        <h2>About Kiran Banstola</h2>
+        <h1>About Kiran Banstola</h1>
       </div>
       <div className=" grid row-auto md:grid-cols-2  items-center gap-10  lg:justify-between md:flex-row pt-10  ">
-        <div className="text-center md:text-left m-[20px] justify-start ">
+        <div className="text-center md:text-left  justify-start ">
           <p1-body>
             I'm a User Interface Designer currently living in Nepal. My aim is
             to design the interface such that it focuses more on the user and
@@ -30,7 +30,7 @@ const AboutMePage = () => {
       {/* Work Experience Section */}
       <div className=" min-h-[450px] mx-auto max-w-[1040px]   ">
         <div className="text-center pt-[250px] ">
-          <h2>Work Experience</h2>
+          <h1>Work Experience</h1>
         </div>
         <div className=" grid row-auto md:grid-cols-2  items-center gap-10  md:justify-between md:flex-row pt-10">
           <div className="text-center md:text-left m-[20px] ">
@@ -42,25 +42,23 @@ const AboutMePage = () => {
           </div>
           <div>
             <WorkExperience
-              imageUrl={"image/blacktech.png"}
+              position={"UI/UX Designer"}
               companyName={"Black Tech."}
-              position={"UI Designer"}
+              jobType="Full-Time"
               workTime={"Mar, 2022 - Present"}
-              startDate={"Mar, 022"}
-              endDate={"Present"}
             />
             <WorkExperience
+              position={"UI/UX Designer"}
               companyName={"Freelance"}
-              position={"UI Designer"}
-              startDate={"Jan, 2021"}
-              endDate={"Present"}
+              jobType="Freelance"
+              workTime={"Jan, 2021 - Present"}
             />
           </div>
         </div>
       </div>
       {/* Tools Section */}
       <div className="text-center pt-[250px] ">
-        <h2>Daily Tools I Use</h2>
+        <h1>Daily Tools I Use</h1>
         <p1-body className="text-center">
           Tools that I use for my daily works from Requirement Gathering,
           Brainstroming, Interviewing, Wireframing, Prototyping.

@@ -1,71 +1,66 @@
+import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
-import {
-  IconCopyright,
-  IconBrandFigma,
-  IconBrandBehance,
-  IconBrandLinkedin,
-  IconBrandDribbble,
-  IconBrandTwitter,
-  IconBrandInstagram,
-} from "@tabler/icons";
 
-const socialLinks = [
+import { IconMessageChatbot, IconCopyright } from "@tabler/icons";
+
+const followLinks = [
   {
-    icon: IconBrandLinkedin,
+    id: "linkedin",
+    name: "LinkedIn",
     link: "https://www.linkedin.com/in/kiranbanstola",
   },
-  { icon: IconBrandFigma, link: "https://www.figma.com/@kiranbanstola" },
-  { icon: IconBrandBehance, link: "https://www.behance.net/kiranbanstola" },
-  { icon: IconBrandDribbble, link: "https://dribbble.com/Kiranbanstola" },
-  { icon: IconBrandTwitter, link: "https://twitter.com/kiranbanstola" },
-  { icon: IconBrandInstagram, link: "https://www.instagram.com/design.kiran/" },
+  {
+    id: "figma",
+    name: "Figma",
+    link: "https://www.figma.com/@kiranbanstola",
+  },
+  {
+    id: "behance",
+    name: "Behance",
+    link: "https://www.behance.net/kiranbanstola",
+  },
+  {
+    id: "dribbble",
+    name: "Dribbble",
+    link: "https://dribbble.com/Kiranbanstola",
+  },
 ];
+
 const Footer = () => {
   // Function to handle link visit
-  const handleLinkVisit = (link) => {
-    window.open(link);
-  };
+  const navigate = useNavigate();
+
   return (
-    <div className=" bg-[#F7F7F8] mt-[120px]">
-      <div className=" max-w-[1040px] mx-auto pt-[120px] px-[20px]  pb-[25px]">
-        <div className="flex flex-col md:flex-row flex-auto gap-[120px] justify-between  ">
-          <div className="grid grid-rows gap-[60px]  ">
-            <div>
-              GET IN TOUCH
-              <br />
-              <h2>Have a project in Mind?</h2>
-              <button
-                className="py-[6px] px-[12px] border-[3px] border-solid rounded-full border-slate-300 hover:border-slate-400 ease-in-out duration-300 "
-                onClick={() =>
-                  (window.location = "mailto:banstolakiran11@gmail.com")
-                }
+    <div className=" bg-neutral-200 mt-[120px]">
+      <div className=" max-w-[1040px] mx-auto pt-[120px] px-[20px]  py-[25px] ">
+        {/* Contact Me Setion */}
+        <section className=" grid grid-col bg-neutral-700 text-brand-light rounded-[32px] justify-items-center text-center py-[56px] gap-[8px]">
+          <span>GOT AN IDEA?</span>
+          <h1>Let's Build the Product Together.</h1>
+          <span></span>
+        </section>
+
+        {/* Follow Me Setion */}
+        <section className="grid grid-col justify-items-center text-center py-[56px] gap-[8px]">
+          <span>FOLLOW ME ON</span>
+          <div className="flex items-center mt-[16px] gap-[60px]">
+            {followLinks.map((item) => (
+              <a
+                key={item.id}
+                href={item.link}
+                target="_blank"
+                rel="noreferrer"
+                className="display-2 hover:text-brand-primary"
               >
-                Contact Me
-              </button>
-            </div>
-            <div className="">
-              FOLLOW
-              <div className="flex items-center mt-[16px] space-x-5 ">
-                {socialLinks.map((link) => {
-                  const Icon = link.icon;
-                  return (
-                    <div
-                      onClick={() => handleLinkVisit(link.link)}
-                      className="cursor-pointer"
-                      key={link.link}
-                    >
-                      <Icon
-                        className=" transition ease-in-out delay-125 hover:duration-[300ms] hover:-translate-y-1 hover:scale-125  hover:stroke-[#4285F4] "
-                        size={24}
-                        color="grey"
-                        stroke="2px"
-                      />
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
+                {item.name}
+              </a>
+            ))}
           </div>
+        </section>
+
+        {/* More and Footer */}
+        <section className="flex flex-row md:flex-col  gap-[120px] justify-between  ">
+          <div className="grid grid-cols gap-[60px]  "></div>
 
           <div className="Explore-ul gap-[24px] ">
             <div className="text-[18px] mb-[18px] ">EXPLORE </div>
@@ -76,14 +71,9 @@ const Footer = () => {
               <Link to="/blogs">Blogs</Link>
             </div>
           </div>
-        </div>
+        </section>
         <div className="flex justify-end  items-center gap-[4px] ">
-          <IconCopyright
-            size={18}
-            color="grey"
-            stroke={2}
-            strokeLinejoin="round"
-          />
+          <IconCopyright size={18} color="grey" stroke={2} />
           2022 Kiran Banstola.
         </div>
       </div>

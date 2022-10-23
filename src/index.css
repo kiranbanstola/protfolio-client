@@ -2,115 +2,107 @@
 @tailwind components;
 @tailwind utilities;
 
-@font-face {
-  font-family: "Gilroy Black";
-  src: url("/public/Gilroy/Gilroy-Black.otf");
-}
 
+/*Font Face JOST*/
 @font-face {
-  font-family: "Gilroy Regular";
-  src: url("/public/Gilroy/Gilroy-Regular.otf");
+  font-family: "Jost Bold";
+  src: url("/public/Jost/Jost-Bold.ttf");
 }
 @font-face {
-  font-family: "Gilroy Light";
-  src: url("/public/Gilroy/Gilroy-Light.otf");
+  font-family: "Jost SemiBold";
+  src: url("/public/Jost/Jost-SemiBold.ttf");
 }
-
 @font-face {
-  font-family: "Gilroy Medium";
-  src: url("/public/Gilroy/Gilroy-Medium.otf");
+  font-family: "Jost Medium";
+  src: url("/public/Jost/Jost-Medium.ttf");
 }
-
 @font-face {
-  font-family: "Gilroy Semibold";
-  src: url("/public/Gilroy/Gilroy-Semibold.otf");
+  font-family: "Jost Regular";
+  src: url("/public/Jost/Jost-Regular.ttf");
 }
-
 @font-face {
-  font-family: "Crimson Bold";
-  src: url("/public/crimson/CrimsonText-Bold.ttf");
+  font-family: "Jost Light";
+  src: url("/public/Jost/Jost-Light.ttf");
 }
-
-@font-face {
-  font-family: "Recoleta Medium";
-  src: url("/public/recoleta/Recoleta\ Alt\ Medium.otf");
-}
-
-@font-face {
-  font-family: "Recoleta Semibold";
-  src: url("/public/recoleta/Recoleta\ Alt\ SemiBold.otf");
-}
-
-h1 {
-  font-family: "Crimson Bold";
-}
-
-h2{
-  font-family: "Recoleta Semibold";
-  font-size: 2.5em;
-  line-height: 2.25em;
-}
-
-h3{
-  font-family: "Recoleta Medium";
-  font-size: 1.125rem;
-  line-height: 2rem;
-}
-/* 
-font-regular{
-  font-family: "Gilroy Regular";
-}
-
-font-medium{
-  font-family: "Gilroy Medium";
-}
-
-font-semibold{
-  font-family: "Gilroy Semibold";
-}
-
-font-height150{
+.display-1{
+  font-family: "Jost Medium";
+  font-size: 3em;
   line-height: 150%;
-} */
+  letter-spacing: -5%;
+}
+.display-2{
+  font-family: "Jost Medium";
+  font-size: 2em;
+  line-height: 150%;
+  letter-spacing: -5%;
+}
+h1{
+  font-family: "Jost Regular";
+  font-size: 2em;
+  line-height: 150%;
+  letter-spacing: -2%;
+}
+.h1{
+  font-family: "Jost Regular";
+  font-size: 2em;
+  line-height: 150%;
+  letter-spacing: -2%;
+}
+.button-label{
+  font-family: "Jost Medium";
+  font-size: 1em;
+  line-height: 150%;
+  letter-spacing: .25px;
+}
+
+cta-large{
+  font-family: "Jost Medium";
+  font-size: 1em;
+  line-height: 150%;
+  letter-spacing: 1.25px;
+
+}
+cta-medium{
+  font-family: "Jost Regular";
+  font-size: 0.875em;
+  line-height: 150%;
+  letter-spacing: 1.25px;
+
+}
+
+.body-1{
+  font-family: "Jost Regular";
+  font-size: 1.25em;
+  line-height: 150%;
+}
+
+.body-2{
+  font-family: "Jost regular";
+  font-size: 1em;
+  line-height: 150%;
+}
+.body-3{
+  font-family: "Jost regular";
+  font-size: .875em;
+  line-height: 150%;
+}
 
 
 p1-body{
-  font-family: "Gilroy Regular";
+  font-family: "Jost Regular";
   font-size: 1.25em;
   line-height: 1.875em;
 }
 
-p2-body{
-  font-family: "Gilroy Regular";
-  font-size: 1.125em;
-  line-height: 2em;
-}
-p3-body{
-  font-family: "Gilroy Regular";
+.label-light{
+  font-family: "Jost Light";
   font-size: 1em;
   line-height: 1.5em;
 }
 
-label-light{
-  font-family: "Gilroy Light";
-  font-size: 1em;
-  line-height: 1.5em;
-}
 
-label-semibold{
-  font-family: "Gilroy Semibold";
-  font-size: 1.125em;
-  line-height: 1.25em;
-}
-
-label-regular{
-  font-family: "Gilroy regular";
-  font-size: .875em;
-  line-height: 1.25em;
-}
-
-.nav-Font {
-  font-family: "Gilroy Regular";
+.nav-font {
+  font-family: "Jost Light";
   font-size: 1rem;
   font-weight: 400;
 
@@ -124,4 +116,14 @@ label-regular{
   .boldText {
     @apply text-6xl lg:text-9xl font-bold;
   }
+  .primary-btn{
+    @apply px-[16px] py-[8px] bg-brand-primary text-neutral-100 hover:bg-brand-dark button-label
+  }
+  .primary-ghost{
+    @apply px-[16px] py-[8px] bg-brand-light text-brand-primary hover:text-brand-dark
+  }
+  .primary-border{
+    @apply px-[16px] py-[8px] border-[2px] border-brand-primary text-brand-primary  hover:border-brand-dark hover:text-brand-dark
+  }
+
 }

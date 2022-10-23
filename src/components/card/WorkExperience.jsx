@@ -1,33 +1,17 @@
-import Tilt from "react-parallax-tilt";
-
-const WorkExperience = ({
-  imageUrl,
-  companyName,
-  position,
-  startDate,
-  endDate,
-}) => {
+const WorkExperience = ({ companyName, position, jobType, workTime }) => {
   return (
-    <Tilt
-      perspective={500}
-      glareEnable={true}
-      glareMaxOpacity={0.45}
-      scale={1.02}
-    >
-      <div className="grid grid-cols-3  max-w-full lg:max-w-full  items-center p-[32px] rounded-xl shadow-2xl">
-        <div>
-          <img src={imageUrl} className="w-[100px]" />
+    <div className="flex max-w-full  p-[16px] rounded-[8px] bg-neutral-200 hover:bg-brand-light justify-between items-center">
+      <body-3>
+        <div>{position}</div>
+      </body-3>
+      <div className="flex gap-[16px]">
+        <body-3>{companyName}</body-3>
+        <div className="px-[8px] py-[2px] rounded-[4px] bg-brand-dark text-brand-light">
+          <div className="label-light text-[12px]">{jobType}</div>
         </div>
-        <div className=" grid grid-rows-2 justify-center ">
-          <label-semibold className="text-center">{companyName}</label-semibold>
-          <label-light>{position}</label-light>
-        </div>
-        <div className=" grid grid-rows-2 justify-end ">
-          <h3 className="text-left">{startDate}</h3>
-          <h3>{endDate}</h3>
-        </div>
+        <body-3>{workTime}</body-3>
       </div>
-    </Tilt>
+    </div>
   );
 };
 export default WorkExperience;

@@ -2,7 +2,10 @@ import { IconBrandFigma, IconBrandLinkedin } from "@tabler/icons";
 import { Link } from "react-router-dom";
 
 const socialLinks = [
-  { icon: IconBrandLinkedin, link: "https://www.figma.com/@kiranbanstola" },
+  {
+    icon: IconBrandLinkedin,
+    link: "https://www.linkedin.com/in/kiranbanstola",
+  },
   { icon: IconBrandFigma, link: "https://www.figma.com/@kiranbanstola" },
 ];
 
@@ -24,8 +27,8 @@ const Header = () => {
       <div className="flex items-center space-x-5">
         {/* For Pages */}
         <div className="flex items-center px-5 ">
-          <ul className=" nav-Font flex justify-between space-x-10 ">
-            <Link to="/">Home</Link>
+          <ul className="nav-font flex justify-between space-x-10 ">
+            <Link to="/">Home </Link>
             <Link to="/about">About</Link>
             <Link to="/works">Works</Link>
             <Link to="/blogs">Blogs</Link>

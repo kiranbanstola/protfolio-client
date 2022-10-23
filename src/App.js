@@ -6,6 +6,7 @@ import HomePage from "./pages/homePage/HomePage";
 import AboutMePage from "./pages/aboutMePage/AboutMePage";
 import WorkPage from "./pages/workPage/WorkPage";
 import BlogPage from "./pages/blogPage/BlogPage";
+import ContactPage from "./pages/contactPage/ContactPage";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
           <Route path="/about" element={<AboutMePage/>}/>
           <Route path="/works" element={<WorkPage/>}/>
           <Route path="/blogs" element={<BlogPage/>}/>
+          <Route path="/contact" element={<ContactPage/>}/>
         </Routes>
       </div>
       <Footer />
