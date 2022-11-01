@@ -2,7 +2,6 @@
   animation: rotateText 10s linear infinite;
 }
 
-
 @keyframes rotateText {
   0% {
     transform: rotate(360deg);

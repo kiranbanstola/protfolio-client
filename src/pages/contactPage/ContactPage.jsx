@@ -1,10 +1,10 @@
 import { useNavigate } from "react-router-dom";
-import { Fragment, useState } from "react";
+import { Fragment, useState, useEffect } from "react";
 import { Listbox, Transition } from "@headlessui/react";
-import { IconChevronDown } from "@tabler/icons";
+import { IconChevronDown, IconSend } from "@tabler/icons";
 import Text from "../../components/textField/Text";
 import Textarea from "../../components/textField/Textarea";
-import { IconSend } from "@tabler/icons";
+import Button from "../../components/ui/Button";
 
 const contactSubject = [
   { name: "Just to Say Hi!" },
@@ -15,32 +15,35 @@ const contactSubject = [
 const ContactPage = () => {
   const navigate = useNavigate();
   const [selected, setSelected] = useState(contactSubject[0]);
-
+  useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  }, []);
   return (
     <div className="  my-[140px] ">
-      <section className="grid row-auto sm:grid-cols-2  gap-10  lg:justify-between md:flex-row">
-        <div>
-          <h1>Contact Me</h1>
-          <span className="body-2">Feel free to contact me.</span>
-          <br />
-          <div className="body-3 text-neutral-600 mt-[32px]">
-            I'd love to hear from you. Leave a brief message and I'll get back
-            to you as soon as possible. Alternatively, you can email me at
-            <span
+      <section className="grid row-auto sm:grid-cols-2 gap-10 lg:justify-between md:flex-row">
+        <section>
+          <span className="text-secondary-main label-1-low">Contact.</span>
+          <p className="display-2">Feel Free to Contact</p>
+          <span className=" text-center md:text-left  justify-start body-1-r text-neutral-700">
+            <p>
+              I'm always happy to hear about exciting opportunities, join in
+              interesting conversations, and build valuable connections. Let's
+              connect! Alternatively, you can email me at
+            </p>
+            <p
               onClick={() =>
                 (window.location = "mailto:work@kiranbanstola.com")
               }
-              className="cursor-pointer"
+              className="cursor-pointer text-secondary-main"
             >
-              <u> work@kiranbanstola.com </u>
-            </span>
-          </div>
-        </div>
-        <div
-          className=" max-w-[520px] 
-                    border-[1px]  border-neutral-300 
-                    p-[24px] rounded-[8px] shadow-sm"
-        >
+              <u>work@kiranbanstola.com</u>
+            </p>
+          </span>
+        </section>
+        <section className="max-w-[520px] border-[1px] border-neutral-300 p-[24px] rounded-[8px] shadow-sm">
           <form action="" className="">
             <div className="grid grid-cols gap-[16px]">
               <Text
@@ -134,13 +137,18 @@ const ContactPage = () => {
                 placeHolder="Anything you want to talk about?"
               />
 
-              <span className="text-neutral-600 body-3">
-                You will get reply in 1-2 business days.
-              </span>
-              <div></div>
+              <div>
+                <Button
+                  type="primary"
+                  icon={<IconSend />}
+                  onClick={() => navigate("/")}
+                >
+                  Send Message
+                </Button>
+              </div>
             </div>
           </form>
-        </div>
+        </section>
       </section>
     </div>
   );

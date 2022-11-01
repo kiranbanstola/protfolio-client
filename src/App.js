@@ -10,6 +10,7 @@ import ContactPage from "./pages/contactPage/ContactPage";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 function App() {
+  
   return (
     <Router>
       <div className="px-5 max-w-[1040px]  mx-auto" >

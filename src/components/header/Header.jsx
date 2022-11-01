@@ -1,5 +1,6 @@
+import cn from "classnames";
 import { IconBrandFigma, IconBrandLinkedin } from "@tabler/icons";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 
 const socialLinks = [
   {
@@ -10,7 +11,8 @@ const socialLinks = [
 ];
 
 const Header = () => {
-  // Function to handle link visit
+  const { pathname } = useLocation();
+
   const handleLinkVisit = (link) => {
     window.open(link);
   };
@@ -19,19 +21,47 @@ const Header = () => {
       {/* Header Logo */}
       <div className="">
         <img
-          src="./image/logo.png"
+          src="./image/headerlogo.png"
           alt="kiran banstola logo"
-          className="h-[75px]"
+          className="h-[50px]"
         />
       </div>
       <div className="flex items-center space-x-5">
         {/* For Pages */}
         <div className="flex items-center px-5 ">
           <ul className="nav-font flex justify-between space-x-10 ">
-            <Link to="/">Home </Link>
-            <Link to="/about">About</Link>
-            <Link to="/works">Works</Link>
-            <Link to="/blogs">Blogs</Link>
+            <Link
+              to="/"
+              className={cn("hover:text-secondary-main", {
+                "text-secondary-main": pathname === "/",
+              })}
+            >
+              Home.
+            </Link>
+            <Link
+              to="/about"
+              className={cn("hover:text-secondary-main", {
+                "text-secondary-main": pathname === "/about",
+              })}
+            >
+              About.
+            </Link>
+            <Link
+              to="/works"
+              className={cn("hover:text-secondary-main", {
+                "text-secondary-main": pathname === "/works",
+              })}
+            >
+              Works.
+            </Link>
+            <Link
+              to="/blogs"
+              className={cn("hover:text-secondary-main", {
+                "text-secondary-main": pathname === "/blogs",
+              })}
+            >
+              Blogs.
+            </Link>
           </ul>
         </div>
 

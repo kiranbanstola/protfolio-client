@@ -4,11 +4,11 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        "brand-primary" : "#1F5FF6",
+        "brand-main" : "#1F5FF6",
         "brand-light" : "#E8EEFC",
         "brand-dark" : "#284280",
         
-        "secondary-primary":"#EB2151",
+        "secondary-main":"#EB2151",
         "secondary-light":"#FCE8ED",
         "secondary-dark":"#80283C",
         

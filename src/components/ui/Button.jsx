@@ -11,6 +11,15 @@ function getClassName(type) {
     case "primaryborder":
       return "primary-border";
 
+    case "secondarybtn":
+      return "secondary-btn";
+
+    case "secondaryghost":
+      return "secondary-ghost";
+
+    case "secondaryborder":
+      return "secondary-border";
+
     default:
       return "";
   }

@@ -1,7 +1,7 @@
-const Chip = ({ chipText }) => {
+const Chip = ({ chiplabel }) => {
   return (
-    <span className="body-3 px-[16px] py-[8px] rounded-[8px] justify-center text-center  bg-brand-light text-brand-primary">
-      {chipText}
+    <span className="caption-regular whitespace-nowrap px-[8px] py-[4px] h-fit w-fit rounded-full bg-neutral-200 text-neutral-800 border-[1px] border-neutral-300">
+      {chiplabel}
     </span>
   );
 };

@@ -25,87 +25,131 @@
   src: url("/public/Jost/Jost-Light.ttf");
 }
 .display-1{
-  font-family: "Jost Medium";
-  font-size: 3em;
+  font-family: 'Jost Regular';
+  font-size: 56px;
   line-height: 150%;
-  letter-spacing: -5%;
+  letter-spacing: -0.05em;
 }
+
 .display-2{
-  font-family: "Jost Medium";
-  font-size: 2em;
+  font-family: 'Jost Medium';
+  font-size: 40px;
   line-height: 150%;
-  letter-spacing: -5%;
-}
-h1{
-  font-family: "Jost Regular";
-  font-size: 2em;
-  line-height: 150%;
-  letter-spacing: -2%;
-}
-.h1{
-  font-family: "Jost Regular";
-  font-size: 2em;
-  line-height: 150%;
-  letter-spacing: -2%;
-}
-.button-label{
-  font-family: "Jost Medium";
-  font-size: 1em;
-  line-height: 150%;
-  letter-spacing: .25px;
+  letter-spacing: -0.05em;
 }
 
-cta-large{
-  font-family: "Jost Medium";
-  font-size: 1em;
+.heading-1-m{
+  font-family: 'Jost Medium';
+  font-size: 32px;
   line-height: 150%;
-  letter-spacing: 1.25px;
-
-}
-cta-medium{
-  font-family: "Jost Regular";
-  font-size: 0.875em;
-  line-height: 150%;
-  letter-spacing: 1.25px;
-
+  letter-spacing: -0.02em;
 }
 
-.body-1{
-  font-family: "Jost Regular";
-  font-size: 1.25em;
+.heading-1-r{
+  font-family: 'Jost Regular';
+  font-size: 32px;
+  line-height: 150%;
+  letter-spacing: -0.02em;
+}
+
+.heading-2-m{
+  font-family: 'Jost Medium';
+  font-size: 24px;
+  line-height: 150%;
+  letter-spacing: -0.02em;
+}
+  
+.heading-2-r{
+  font-family: 'Jost Regular';
+  font-size: 24px;
+  line-height: 150%;
+  letter-spacing: -0.02em;
+}
+
+.body-1-m{
+  font-family: 'Jost Medium';
+  font-size: 18px;
   line-height: 150%;
 }
 
-.body-2{
-  font-family: "Jost regular";
-  font-size: 1em;
+.body-1-r{
+  font-family: 'Jost Regular';
+  font-size: 18px;
+  line-height: 180%;
+}
+
+
+.body-2-m{
+  font-family: 'Jost Medium';
+  font-size: 16px;
   line-height: 150%;
 }
-.body-3{
-  font-family: "Jost regular";
-  font-size: .875em;
+
+.body-2-r{
+  font-family: 'Jost Regular';
+  font-size: 16px;
   line-height: 150%;
 }
 
-
-p1-body{
-  font-family: "Jost Regular";
-  font-size: 1.25em;
-  line-height: 1.875em;
+.CTA-large{
+  font-family: 'Jost Medium';
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
-.label-light{
-  font-family: "Jost Light";
-  font-size: 1em;
-  line-height: 1.5em;
+.CTA-medium{
+  font-family: 'Jost Medium';
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
+.CTA-small{
+  font-family: 'Jost Regular';
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0.0625em;
+  text-transform: uppercase;
+}
 
-.nav-font {
-  font-family: "Jost Light";
-  font-size: 1rem;
-  font-weight: 400;
+.label-1-upper{
+  font-family: 'Jost Regular';
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0.0625em;
+  text-transform: uppercase;
+}
 
+.label-1-low{
+  font-family: 'Jost Regular';
+  font-size: 14px;
+  line-height: 150%;
+  
+}
+
+.label-2-small{
+  font-family: 'Jost Regular';
+  font-size: 10px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.caption-medium{
+  font-family: 'Jost Medium';
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+}
+
+.caption-regular{
+  font-family: 'Jost Regular';
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
 }
 
 @layer components {
@@ -117,13 +161,28 @@ p1-body{
     @apply text-6xl lg:text-9xl font-bold;
   }
   .primary-btn{
-    @apply px-[16px] py-[8px] bg-brand-primary text-neutral-100 hover:bg-brand-dark button-label
+    @apply px-[16px] py-[8px] CTA-medium rounded-full
+     bg-brand-main text-neutral-100 hover:bg-brand-dark  
+     transition ease-in-out delay-150 duration-300 hover:scale-90
   }
   .primary-ghost{
-    @apply px-[16px] py-[8px] bg-brand-light text-brand-primary hover:text-brand-dark
+    @apply px-[16px] py-[8px] bg-brand-light text-brand-main hover:text-brand-dark
   }
   .primary-border{
-    @apply px-[16px] py-[8px] border-[2px] border-brand-primary text-brand-primary  hover:border-brand-dark hover:text-brand-dark
+    @apply px-[16px] py-[8px] border-[2px] border-brand-main text-brand-main  hover:bg-brand-main hover:text-neutral-100
   }
+  .secondary-btn{
+    @apply px-[16px] py-[8px] border-secondary-main text-neutral-100  hover:bg-secondary-dark hover:text-secondary-dark
+  }
+  .secondary-ghost{
+    @apply px-[16px] py-[8px] bg-secondary-light text-secondary-main hover:text-secondary-dark
+  }
+  .secondary-border{
+    @apply px-[16px] py-[8px] border-[2px] rounded-full CTA-medium
+     border-secondary-main text-secondary-main  hover:bg-secondary-main hover:text-neutral-100
+     transition ease-in-out delay-150 duration-300 hover:scale-90
+  }
+  
+  
 
 }
