@@ -1,13 +1,17 @@
+import PageView from "../../components/pageView/PageView";
 import AboutMeSection from "../../components/section/AboutMeSection";
 import ToolUsedSection from "../../components/section/ToolUsedSection";
 import WorkExpereinceSection from "../../components/section/WorkExperienceSection";
+import NotDesigningSection from "../../components/section/NotDesigningSection";
+
 const AboutMePage = () => {
   return (
-    <div className=" max-w-[1040px] mx-auto">
+    <PageView>
       <AboutMeSection />
+      <NotDesigningSection />
       <WorkExpereinceSection />
       <ToolUsedSection />
-    </div>
+    </PageView>
   );
 };
 

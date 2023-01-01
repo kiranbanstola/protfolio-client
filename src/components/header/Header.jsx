@@ -1,6 +1,12 @@
-import cn from "classnames";
-import { IconBrandFigma, IconBrandLinkedin } from "@tabler/icons";
+import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+import cn from "classnames";
+import useWindowSize from "../../utils/useWindowSize";
+import PageView from "../pageView/PageView";
+import { IconBrandFigma, IconBrandLinkedin, IconEqual } from "@tabler/icons";
+import logo from "../../assets/image/logo.png";
+import headerData from "./headerData";
+import NavDrawer from "../navDrawer/NavDrawer.jsx";
 
 const socialLinks = [
   {
@@ -12,75 +18,77 @@ const socialLinks = [
 
 const Header = () => {
   const { pathname } = useLocation();
+  const { width } = useWindowSize();
+  const [isNavDrawerOpened, setIsNavDrawerOpened] = useState(false);
 
   const handleLinkVisit = (link) => {
     window.open(link);
   };
-  return (
-    <div className=" flex top-0 right-0 px-2 py-2 my-6 z-50 w-100 max-w-[1040px] mx-auto items-center justify-between">
-      {/* Header Logo */}
-      <div className="">
-        <img
-          src="./image/headerlogo.png"
-          alt="kiran banstola logo"
-          className="h-[50px]"
-        />
-      </div>
-      <div className="flex items-center space-x-5">
-        {/* For Pages */}
-        <div className="flex items-center px-5 ">
-          <ul className="nav-font flex justify-between space-x-10 ">
-            <Link
-              to="/"
-              className={cn("hover:text-secondary-main", {
-                "text-secondary-main": pathname === "/",
-              })}
-            >
-              Home.
+  if (width < 786) {
+    return (
+      <>
+        <PageView className="py-2">
+          <div className="flex items-center justify-between">
+            <Link to="/">
+              <img src={logo} alt="logo" className="h-16" />
             </Link>
-            <Link
-              to="/about"
-              className={cn("hover:text-secondary-main", {
-                "text-secondary-main": pathname === "/about",
-              })}
-            >
-              About.
-            </Link>
-            <Link
-              to="/works"
-              className={cn("hover:text-secondary-main", {
-                "text-secondary-main": pathname === "/works",
-              })}
-            >
-              Works.
-            </Link>
-            <Link
-              to="/blogs"
-              className={cn("hover:text-secondary-main", {
-                "text-secondary-main": pathname === "/blogs",
-              })}
-            >
-              Blogs.
-            </Link>
-          </ul>
-        </div>
+            <IconEqual
+              size={25}
+              className="cursor-pointer"
+              onClick={() => setIsNavDrawerOpened((state) => !state)}
+            />
+          </div>
+        </PageView>
 
-        {/* For social Medial link */}
-        <div className="flex items-center space-x-5">
-          {socialLinks.map((link) => {
-            const Icon = link.icon;
-            return (
-              <div
-                onClick={() => handleLinkVisit(link.link)}
-                className="cursor-pointer"
-                key={link.link}
-              >
-                <Icon size={24} />
-              </div>
-            );
-          })}
+        <NavDrawer
+          pathname={pathname}
+          isOpened={isNavDrawerOpened}
+          toggleDrawer={() => setIsNavDrawerOpened((state) => !state)}
+        />
+      </>
+    );
+  }
+
+  return (
+    <div className="py-[32px]">
+      <PageView>
+        <div className="flex items-center justify-between">
+          <Link to="/">
+            <img src={logo} alt="logo" className="h-[48px] aspect-auto" />
+          </Link>
+          <div className="flex items-center space-x-[32px]">
+            <div className="flex items-center space-x-10">
+              {headerData.map((header) => (
+                <Link
+                  key={header.id}
+                  to={header.link}
+                  className={cn("hover:text-secondary-main label-1-low", {
+                    "text-secondary-main border-b-[2px] border-secondary-main ":
+                      header.link === pathname,
+                    "text-neutral-500": header.link !== pathname,
+                  })}
+                >
+                  {header.title}
+                </Link>
+              ))}
+            </div>
+            <div className="flex items-center space-x-5">
+              {socialLinks.map((link) => {
+                const Icon = link.icon;
+                return (
+                  <div
+                    onClick={() => handleLinkVisit(link.link)}
+                    className="cursor-pointer"
+                    key={link.link}
+                  >
+                    <Icon size={24} />
+                  </div>
+                );
+              })}
+            </div>
+          </div>
         </div>
-      </div>
+      </PageView>
     </div>
   );
 };

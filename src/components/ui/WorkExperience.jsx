@@ -1,5 +1,3 @@
-import Chip from "./Chip";
-
 const WorkExperience = ({
   companyLogo,
   companyLink,
@@ -8,7 +6,6 @@ const WorkExperience = ({
   jobType,
   workTime,
   workAddress,
-  chiplabelList = [],
 }) => {
   return (
     <div className="flex w-full gap-[16px] ">
@@ -29,11 +26,6 @@ const WorkExperience = ({
         </div>
         <div className="flex body-2-r text-neutral-600 gap-[4px]">
           <p>{workTime}</p>·<p>{workAddress}</p>
-        </div>
-        <div className="flex gap-[8px] flex-col sm:flex-row   ">
-          {chiplabelList.map((item, i) => (
-            <Chip key={i} chiplabel={item} />
-          ))}
         </div>
       </div>
     </div>

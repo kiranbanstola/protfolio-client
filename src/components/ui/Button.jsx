@@ -20,6 +20,9 @@ function getClassName(type) {
     case "secondaryborder":
       return "secondary-border";
 
+    case "secondarytext":
+      return "secondary-text";
+
     default:
       return "";
   }

@@ -1,8 +1,10 @@
 import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
 import Button from "../../components/ui/Button";
+import logo from "../../assets/image/logo.png";
 
 import { IconMessageChatbot, IconCopyright } from "@tabler/icons";
+import PageView from "../pageView/PageView";
 
 const followLinks = [
   {
@@ -33,7 +35,7 @@ const Footer = () => {
 
   return (
     <div className=" bg-neutral-200 mt-[75px] ">
-      <div className=" max-w-[1040px] mx-auto pt-[120px] px-[20px]  py-[25px] ">
+      <PageView className="pt-[120px] px-[20px]  py-[25px]">
         {/* Contact Me Setion */}
         <section className=" grid grid-col bg-secondary-light text-secondary-main rounded-[32px] justify-items-center text-center py-[56px] gap-[8px]">
           <span className="label-1-low">GOT AN IDEA?</span>
@@ -73,21 +75,17 @@ const Footer = () => {
           <span className="flex justify-between  ">
             <div>
               <Link to="/">
-                <img
-                  src="./image/headerlogo.png"
-                  alt="kiran banstola logo"
-                  width="64px"
-                />
+                <img src={logo} alt="kiran banstola logo" width="64px" />
               </Link>
             </div>
-            <div className="flex items-center gap-[4px] text-neutral-500">
+            <div className="flex items-center label-1-low gap-[4px] text-neutral-500">
               Copyright
               <IconCopyright size={16} stroke={1.5} />
               2022 Kiran Banstola.
             </div>
           </span>
         </section>
-      </div>
+      </PageView>
     </div>
   );
 };

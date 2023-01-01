@@ -1,4 +1,5 @@
 import TiltComponent from "../../components/card/TiltComponent";
+import profile from "../../assets/image/about/aboutMe/profile.png";
 
 const AboutMeSection = () => {
   return (
@@ -9,15 +10,18 @@ const AboutMeSection = () => {
       </div>
       <div className="flex flex-col md:flex-row items-center gap-[48px] lg:justify-between">
         <div className=" md:w-7/12 text-center md:text-left  justify-start body-1-r text-neutral-700">
-          I'm a User Interface Designer currently living in Nepal. My aim is to
-          design the interface such that it focuses more on the user and
-          involves the user in providing feedback so that the user receives a
-          high-quality product to address the problem they are now experiencing.
+          Hi there, I'm Kiran Banstola, a UX designer who is passionate about
+          creating designs that not only look good, but also feel good to use
+          and help create memorable and enjoyable experiences for users.I am
+          constantly learning and staying up to date on the latest design trends
+          and technologies, and love to bring new ideas to the table. I am a
+          strong believer in the power of collaboration and enjoy working with
+          cross-functional teams to bring projects to life.
         </div>
         <div className="md:w-5/12">
           <TiltComponent
             className=""
-            imageUrl={"image/Card.png"}
+            imageUrl={profile}
             alt="Kiran Bantola Image"
           />
         </div>

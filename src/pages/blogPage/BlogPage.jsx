@@ -1,40 +1,29 @@
+import PageView from "../../components/pageView/PageView";
 import BlogCard from "../../components/ui/BlogCard";
+
 const BlogPage = () => {
   return (
-    <div className="max-w-[1040px] mx-auto">
+    <PageView>
       <div className="text-left py-[64px]  ">
         <span className="text-secondary-main label-1-low ">Blog.</span>
         <br />
         <span className="flex gap-[16px] display-2">Read My Blogs</span>
         <div className=" text-center md:text-left  justify-start body-1-r text-neutral-700">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde, tempore
-          et earum natus iure delectus maxime, quis quam est maiores, corporis
-          debitis! Iure at magni quis incidunt. Rem, adipisci illum.
+          Sharing and writing about my thoughts and tutorials on design,
+          development, case studies, and personal life.
         </div>
       </div>
-      <div className="grid grid-rows md:grid-cols-2 gap-[48px]">
+      <div className="grid grid-rows gap-[48px]">
         <BlogCard
-          blogLink="https://medium.com/@kiranbanstola/dont-forget-this-b5e51b16d197"
-          chiplabelList={["UI/UX"]}
-          blogTitle="Design that UI/UX Designer Forget to Design."
-          blogDate="29 Oct, 2022"
-          blogRead="4 min Read"
-          blogDescription="Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde, tempore
-          et earum natus iure delectus maxime, quis quam est maiores, corporis
-          debitis! Iure at magni quis incidunt. Rem, adipisci illum."
-        />
-        <BlogCard
-          blogLink="https://medium.com/@kiranbanstola/dont-forget-this-b5e51b16d197"
-          chiplabelList={["UI/UX"]}
-          blogTitle="Design that UI/UX Designer Forget to Design."
-          blogDate="29 Oct, 2022"
-          blogRead="4 min Read"
-          blogDescription="Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde, tempore
-          et earum natus iure delectus maxime, quis quam est maiores, corporis
-          debitis! Iure at magni quis incidunt. Rem, adipisci illum."
+          blogLink="https://medium.com/@kiranbanstola/building-a-strong-brand-identity-with-a-design-system-51a72e40ca05"
+          chiplabelList={["Design System"]}
+          blogTitle="Building a Strong Brand Identity with a Design System"
+          blogDate="31 Dec, 2022"
+          blogRead="3 min Read"
+          blogDescription="Design system as the name tells, it is the set of components and pattern that is used to maintain the system design consistency."
         />
       </div>
-    </div>
+    </PageView>
   );
 };
 

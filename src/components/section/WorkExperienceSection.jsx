@@ -1,4 +1,7 @@
 import WorkExperience from "../../components/ui/WorkExperience";
+import blacktech from "../../assets/image/about/experienceCompany/blacktech.png";
+import clinchtech from "../../assets/image/about/experienceCompany/clinchtech.png";
+import fiverr from "../../assets/image/about/experienceCompany/fiverr.png";
 
 const WorkExpereinceSection = () => {
   return (
@@ -15,31 +18,29 @@ const WorkExpereinceSection = () => {
         </div>
         <div className="flex flex-col w-full gap-[24px] ">
           <WorkExperience
-            companyLogo="./image/blacktech.png"
+            companyLogo={clinchtech}
+            companyName="Clinch Tech"
+            companyLink="https://www.clinchtech.net/"
+            position="UX Designer"
+            jobType="Full-Time"
+            workTime="Nov 2022 - Current"
+            workAddress="Pokhara, Nepal"
+          />
+          <WorkExperience
+            companyLogo={blacktech}
             companyName="Black Tech."
             companyLink="https://www.blacktech.com.np/"
             position="UI/UX Designer"
             jobType="Full-Time"
-            workTime="Mar 2022 - Current"
+            workTime="Mar 2022 - Nov 2022"
             workAddress="Pokhara, Nepal"
-            chiplabelList={[
-              "Design Thinking Process",
-              "Documentation",
-              "User Research",
-            ]}
           />
           <WorkExperience
-            companyLogo="./image/fiverr.png"
+            companyLogo={fiverr}
             companyName="Fiverr"
             position="UI/UX Designer"
             jobType="Freelance"
             workTime="Jan 2021 - Current"
-            workAddress="Pokhara, Nepal"
-            chiplabelList={[
-              "Design Thinking Process",
-              "User Research",
-              "Documentation",
-            ]}
           />
         </div>
       </div>

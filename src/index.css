@@ -172,17 +172,23 @@
     @apply px-[16px] py-[8px] border-[2px] border-brand-main text-brand-main  hover:bg-brand-main hover:text-neutral-100
   }
   .secondary-btn{
-    @apply px-[16px] py-[8px] border-secondary-main text-neutral-100  hover:bg-secondary-dark hover:text-secondary-dark
+    @apply px-[16px] py-[8px] CTA-medium rounded-full
+     bg-secondary-main text-neutral-100 
+     active:translate-y-[4px] transition ease-in-out 
   }
   .secondary-ghost{
     @apply px-[16px] py-[8px] bg-secondary-light text-secondary-main hover:text-secondary-dark
+  }
+
+  .secondary-text{
+    @apply  py-[8px]  text-secondary-main CTA-medium hover:gap-[16px] hover:transition-all
+    transition ease-in-out delay-150 duration-700 
   }
   .secondary-border{
     @apply px-[16px] py-[8px] border-[2px] rounded-full CTA-medium
      border-secondary-main text-secondary-main  hover:bg-secondary-main hover:text-neutral-100
      transition ease-in-out delay-150 duration-300 hover:scale-90
   }
-  
   
 
 }
