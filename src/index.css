@@ -38,6 +38,13 @@
   letter-spacing: -0.05em;
 }
 
+.display-3{
+  font-family: 'Jost Medium';
+  font-size: 32px;
+  line-height: 150%;
+  letter-spacing: -0.05em;
+}
+
 .heading-1-m{
   font-family: 'Jost Medium';
   font-size: 32px;
@@ -152,6 +159,9 @@
   letter-spacing: 0.02em;
 }
 
+
+
+
 @layer components {
   .mobileBoldText {
     @apply text-9xl font-bold;
@@ -160,35 +170,30 @@
   .boldText {
     @apply text-6xl lg:text-9xl font-bold;
   }
-  .primary-btn{
+  .cta-btn{
     @apply px-[16px] py-[8px] CTA-medium rounded-full
      bg-brand-main text-neutral-100 hover:bg-brand-dark  
      transition ease-in-out delay-150 duration-300 hover:scale-90
   }
-  .primary-ghost{
-    @apply px-[16px] py-[8px] bg-brand-light text-brand-main hover:text-brand-dark
-  }
-  .primary-border{
-    @apply px-[16px] py-[8px] border-[2px] border-brand-main text-brand-main  hover:bg-brand-main hover:text-neutral-100
-  }
-  .secondary-btn{
-    @apply px-[16px] py-[8px] CTA-medium rounded-full
-     bg-secondary-main text-neutral-100 
-     active:translate-y-[4px] transition ease-in-out 
-  }
-  .secondary-ghost{
-    @apply px-[16px] py-[8px] bg-secondary-light text-secondary-main hover:text-secondary-dark
-  }
-
-  .secondary-text{
-    @apply  py-[8px]  text-secondary-main CTA-medium hover:gap-[16px] hover:transition-all
-    transition ease-in-out delay-150 duration-700 
-  }
-  .secondary-border{
+  .border-btn{
     @apply px-[16px] py-[8px] border-[2px] rounded-full CTA-medium
-     border-secondary-main text-secondary-main  hover:bg-secondary-main hover:text-neutral-100
+     border-brand-main text-brand-main  hover:bg-brand-main hover:text-neutral-100
      transition ease-in-out delay-150 duration-300 hover:scale-90
   }
+  .ghost-btn{
+    @apply px-[16px] py-[8px] border-[2px] rounded-full CTA-medium
+     border-neutral-200 text-neutral-800 bg-neutral-100  hover:bg-neutral-200 hover:text-neutral-900
+     transition ease-in-out delay-150 duration-300 hover:scale-90
+  }
+  .text-btn{
+    @apply px-[16px] py-[8px] border-[2px] rounded-full CTA-medium
+      text-neutral-800   hover:bg-neutral-50 hover:text-neutral-900
+     transition ease-in-out delay-150 duration-300 hover:scale-90
+  }
+
+ 
+  
+
   
 
 }

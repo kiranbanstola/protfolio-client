@@ -9,7 +9,7 @@ const WorkExperience = ({
 }) => {
   return (
     <div className="flex w-full gap-[16px] ">
-      <div className="flex flex-none items-center justify-center h-[50px] w-[50px] rounded-full bg-white shadow-sm border-[2px] border-neutral-200">
+      <div className="flex flex-none items-center justify-center h-[50px] w-[50px] rounded-full bg-neutral-0 shadow-sm border-[2px] border-neutral-200">
         <img src={companyLogo} alt="" />
       </div>
       <div className=" flex flex-col gap-[8px]">

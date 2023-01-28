@@ -23,7 +23,6 @@ const ContactPage = () => {
         "Ac_nCqvMRN2Nep1QU"
       )
       .then((result) => {
-        console.log(result.text);
         toast.success("Thank you for your message.", {
           icon: <IconCircleCheck color="#01A000" />,
         });
@@ -41,9 +40,11 @@ const ContactPage = () => {
       <section className="grid row-auto md:grid-cols-2 gap-10 lg:justify-between md:flex-row my-[140px]">
         <section className=" flex flex-col gap-[32px]">
           <span>
-            <span className="text-secondary-main label-1-low">Contact.</span>
-            <p className="display-2">Have a Cool idea in Mind?</p>
-            <span className=" text-center md:text-left  justify-start body-1-r text-neutral-700">
+            <span className="text-brand-main label-1-low">Contact.</span>
+            <p className="display-2 text-neutral-800">
+              Have a Cool idea in Mind?
+            </p>
+            <span className=" text-center md:text-left  justify-start body-1-r text-neutral-600">
               <p>
                 I'm always happy to hear about exciting opportunities, join in
                 interesting conversations, and build valuable connections. Let's
@@ -95,7 +96,7 @@ const ContactPage = () => {
 
               <div className="mt-[16px]">
                 <button type="submit">
-                  <Button type="secondarybtn" icon={<IconSend stroke={1.5} />}>
+                  <Button type="primarybutton" icon={<IconSend stroke={1.5} />}>
                     Send Email
                   </Button>
                   <ToastContainer

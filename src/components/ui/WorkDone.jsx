@@ -14,7 +14,7 @@ const WorkDone = ({
       >
         <div className="flex flex-col w-full mx-[24px]">
           <p className="text-neutral-100 heading-2-m">{projectName}</p>
-          <p className="text-neutral-200">{projectWork}</p>
+          <p className="text-neutral-300">{projectWork}</p>
         </div>
         <img
           src={imageUrl}

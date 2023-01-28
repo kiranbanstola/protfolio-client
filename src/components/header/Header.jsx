@@ -62,8 +62,8 @@ const Header = () => {
                 <Link
                   key={header.id}
                   to={header.link}
-                  className={cn("hover:text-secondary-main label-1-low", {
-                    "text-secondary-main border-b-[2px] border-secondary-main ":
+                  className={cn("hover:text-brand-main label-1-low", {
+                    "text-brand-main border-b-[2px] border-brand-main ":
                       header.link === pathname,
                     "text-neutral-500": header.link !== pathname,
                   })}

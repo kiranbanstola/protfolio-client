@@ -2,7 +2,7 @@ import cn from "classnames";
 
 const PageView = ({ className = "", children }) => {
   return (
-    <div className={cn("max-w-[1040px] px-3 mx-auto", className)}>
+    <div className={cn("max-w-[960px] px-[16px] mx-auto", className)}>
       {children}
     </div>
   );

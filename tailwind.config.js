@@ -4,24 +4,28 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        "brand-main" : "#1F5FF6",
-        "brand-light" : "#E8EEFC",
-        "brand-dark" : "#284280",
         
-        "secondary-main":"#EB2151",
-        "secondary-light":"#FCE8ED",
-        "secondary-dark":"#80283C",
+        brand:{
+          main: '#EB2151',
+          light: '#FCE8ED',
+          dark: '#80283C',
+        },
         
-        
-        "neutral-100": "#FCFCFC",
-        "neutral-200": "#F7F7F8",
-        "neutral-300": "#EAEAEB",
-        "neutral-400": "#D5D6D7",
-        "neutral-500": "#B7B9BD",
-        "neutral-600": "#85888E",
-        "neutral-700": "#6D7078",
-        "neutral-800": "#2F3137",
-        "neutral-900": "#1C1D22",
+        neutral:{
+          0:'FFFFFF',
+          50:'#F8F8FA',
+          100: '#F1F2F5',
+          200: '#E9EAEF',
+          300: '#DEE0E6',
+          400: '#CED1DA',
+          500: '#ADB1BD',
+          600: '#868A96',
+          700: '#494C57',
+          800: '#343740',
+          900: '#21232A',
+        },
+       
+
       },
     },
   },

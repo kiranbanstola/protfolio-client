@@ -5,7 +5,6 @@ import appRoutes from "./appRoutes";
 import { useEffect, useState } from "react";
 import ScrollToTop from "./scroll-to-top";
 import { IconChevronUp } from "@tabler/icons";
-
 const scrolltoTop = () => {
   document.body.scrollTop = 0;
   document.documentElement.scrollTop = 0;
@@ -16,7 +15,6 @@ const Router = () => {
 
   useEffect(() => {
     const scrollEvent = document.addEventListener("scroll", () => {
-      console.log(document.documentElement.scrollTop);
       if (document.documentElement.scrollTop >= 800) {
         setDisplayScrollButton(true);
       } else setDisplayScrollButton(false);

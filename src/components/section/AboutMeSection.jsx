@@ -5,11 +5,11 @@ const AboutMeSection = () => {
   return (
     <div>
       <div className="text-left pt-[64px] ">
-        <span className="text-secondary-main label-1-low">About.</span>
-        <p className="display-2">About Kiran Banstola</p>
+        <span className="text-brand-main label-1-low">About.</span>
+        <p className="display-2 text-neutral-800">About Kiran Banstola</p>
       </div>
       <div className="flex flex-col md:flex-row items-center gap-[48px] lg:justify-between">
-        <div className=" md:w-7/12 text-center md:text-left  justify-start body-1-r text-neutral-700">
+        <div className=" md:w-7/12 text-center md:text-left  justify-start body-1-r text-neutral-600">
           Hi there, I'm Kiran Banstola, a UX designer who is passionate about
           creating designs that not only look good, but also feel good to use
           and help create memorable and enjoyable experiences for users.I am
@@ -19,11 +19,7 @@ const AboutMeSection = () => {
           cross-functional teams to bring projects to life.
         </div>
         <div className="md:w-5/12">
-          <TiltComponent
-            className=""
-            imageUrl={profile}
-            alt="Kiran Bantola Image"
-          />
+          <TiltComponent imageUrl={profile} alt="Kiran Bantola Image" />
         </div>
       </div>
     </div>

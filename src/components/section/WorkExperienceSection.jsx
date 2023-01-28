@@ -7,11 +7,11 @@ const WorkExpereinceSection = () => {
   return (
     <div>
       <div className="text-left py-[64px] ">
-        <span className="text-secondary-main label-1-low ">Experience.</span>
-        <p className="display-2">Professional Experience</p>
+        <span className="text-brand-main label-1-low ">Experience.</span>
+        <p className="display-2 text-neutral-800-">Professional Experience</p>
       </div>
       <div className="flex flex-col  md:flex-row items-center gap-[56px] lg:justify-between">
-        <div className="text-center md:text-left justify-start body-1-r text-neutral-700">
+        <div className="text-center md:text-left justify-start body-1-r text-neutral-600">
           During my work experience, I had the opportunity to work with small
           and large groups of people, where I learnt many things from the bottom
           up.

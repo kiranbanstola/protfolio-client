@@ -14,10 +14,12 @@ const WorkPage = () => {
     <PageView>
       {/* About Me Section */}
       <div className="text-left py-[64px]  ">
-        <span className="text-secondary-main label-1-low ">Work.</span>
+        <span className="text-brand-main label-1-low ">Work.</span>
         <br />
-        <span className="flex gap-[16px] display-2">Project I have Done</span>
-        <div className=" text-center md:text-left  justify-start body-1-r text-neutral-700">
+        <span className="flex gap-[16px] display-2 text-neutral-800">
+          Project I have Done
+        </span>
+        <div className=" text-center md:text-left  justify-start body-1-r text-neutral-600">
           During my work experience, I had the opportunity to work with small
           and large groups of people, where I learnt many things from the bottom
           up.
@@ -25,7 +27,7 @@ const WorkPage = () => {
       </div>
       <div className="grid grid-rows-1 md:grid-cols-2  gap-[16px]">
         <WorkDone
-          cardBackground="#2C250F"
+          cardBackground="#16222A"
           projectName="Pokhara Buzz"
           projectWork="UI Design · Research · Documentation"
           imageUrl={pokharabuzz}
@@ -33,7 +35,7 @@ const WorkPage = () => {
           projectLink="https://pokharabuzz.com/"
         />
         <WorkDone
-          cardBackground="#1B3F31"
+          cardBackground="#136207"
           projectName="Mero Homestay"
           projectWork="UI Design · Research "
           imageUrl={homestay}

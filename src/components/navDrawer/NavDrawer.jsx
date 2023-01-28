@@ -36,7 +36,7 @@ const NavDrawer = ({ pathname, isOpened, toggleDrawer }) => {
               key={item.id}
               to={item.link}
               className={cn(" heading-2-m text-center", {
-                "text-secondary-main": item.link === pathname,
+                "text-brand-main": item.link === pathname,
                 "text-neutral-500": item.link !== pathname,
               })}
               onClick={toggleDrawer}

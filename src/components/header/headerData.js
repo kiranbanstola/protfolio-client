@@ -6,12 +6,12 @@ const headerData = [
     },
     {
       id: 2,
-      title: "About",
+      title: "About Me",
       link: "/about",
     },
     {
       id: 3,
-      title: "Design Process",
+      title: "My Process",
       link: "/process",
     },
     {

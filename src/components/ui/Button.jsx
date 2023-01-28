@@ -2,26 +2,17 @@ import cn from "classnames";
 
 function getClassName(type) {
   switch (type) {
-    case "primary":
-      return "primary-btn";
+    case "primarybutton":
+      return "cta-btn";
 
-    case "primaryghost":
-      return "primary-ghost";
+    case "borderbutton":
+      return "border-btn";
 
-    case "primaryborder":
-      return "primary-border";
+    case "ghostbutton":
+      return "ghost-btn";
 
-    case "secondarybtn":
-      return "secondary-btn";
-
-    case "secondaryghost":
-      return "secondary-ghost";
-
-    case "secondaryborder":
-      return "secondary-border";
-
-    case "secondarytext":
-      return "secondary-text";
+    case "textbutton":
+      return "text-btn";
 
     default:
       return "";
@@ -29,14 +20,13 @@ function getClassName(type) {
 }
 
 const Button = ({
-  type = "primary",
+  type = "primarybutton",
   icon = null,
   children,
   className = "",
   ...others
 }) => {
   const btnClassName = getClassName(type);
-  console.log(btnClassName);
 
   return (
     <button

@@ -34,15 +34,15 @@ const Footer = () => {
   const navigate = useNavigate();
 
   return (
-    <div className=" bg-neutral-200 mt-[75px] ">
+    <div className=" bg-neutral-50 mt-[75px] ">
       <PageView className="pt-[120px] px-[20px]  py-[25px]">
         {/* Contact Me Setion */}
-        <section className=" grid grid-col bg-secondary-light text-secondary-main rounded-[32px] justify-items-center text-center py-[56px] gap-[8px]">
+        <section className=" grid grid-col bg-brand-light text-brand-main rounded-[32px] justify-items-center text-center py-[56px] gap-[8px]">
           <span className="label-1-low">GOT AN IDEA?</span>
           <h1 className="heading-2-r">Let's Build the Product Together.</h1>
           <span>
             <Button
-              type="secondaryborder"
+              type="borderbutton"
               icon={<IconMessageChatbot stroke={1.5} />}
               onClick={() => navigate("/contact")}
             >
@@ -61,7 +61,7 @@ const Footer = () => {
                 href={item.link}
                 target="_blank"
                 rel="noreferrer"
-                className="display-2 hover:text-secondary-main"
+                className="display-2 text-neutral-600 hover:text-brand-main"
               >
                 {item.name}
               </a>
@@ -78,10 +78,10 @@ const Footer = () => {
                 <img src={logo} alt="kiran banstola logo" width="64px" />
               </Link>
             </div>
-            <div className="flex items-center label-1-low gap-[4px] text-neutral-500">
+            <div className="flex items-center label-1-low gap-[4px] text-neutral-400">
               Copyright
               <IconCopyright size={16} stroke={1.5} />
-              2022 Kiran Banstola.
+              2023 Kiran Banstola.
             </div>
           </span>
         </section>
