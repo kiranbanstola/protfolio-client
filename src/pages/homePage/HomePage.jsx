@@ -2,22 +2,30 @@ import PageView from "../../components/pageView/PageView";
 import { useNavigate } from "react-router-dom";
 import WorkDone from "../../components/ui/WorkDone";
 import Button from "../../components/ui/Button";
-import { IconChevronRight, IconArrowNarrowRight } from "@tabler/icons";
+import { IconChevronRight } from "@tabler/icons";
 import BlogCard from "../../components/ui/BlogCard";
-import pokharabuzz from "../../assets/image/work/pokharabuzz.png";
+import everestbuzz from "../../assets/image/work/pokharabuzz.png";
 import trippybug from "../../assets/image/work/trippybug.png";
-// import ReviewCard from "../../components/ui/ReviewCard";
 import ReviewSection from "../../components/ui/ReviewSection";
+// import SEO from "../../components/seo/SEO";
 
 const HomePage = () => {
   const navigate = useNavigate();
 
   return (
     <div className="my-[160px]">
+      {/* <SEO
+        title="Homepage"
+        description="Welcome to my portfolio homepage"
+        keywords="UI Design,UX Design, Web Design, Mobile Design, User Experience,User Interface,Interaction Design,
+        Responsive Design,Wireframing,Prototyping,Design Systems,User Research,User Testing,Accessibility,UI/UX Portfolio,
+        UI/UX Process,Design Thinking,Creative Problem Solving,Design Trends,UI/UX Designer in Nepal,UI/UX designer in Pokhara,
+        Website Designer in Pokhara,Professional UIUX in Pokhara,Hire UI/UX designer"
+      /> */}
       <PageView>
         {/* Hero Section */}
         <section className=" max-w-[580px]   ">
-          <span className="display-2 text-neutral-800">
+          <span className="display-one text-neutral-800">
             <span> Hi! I am </span>
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#fd746c] to-[#ffd89b] ">
               Kiran,
@@ -29,7 +37,7 @@ const HomePage = () => {
             <span> based on Nepal.</span>
           </span>
           <br />
-          <span className="body-2-r text-neutral-600">
+          <span className="body-one text-neutral-600">
             With over 2 year of experience, passionate about creating designs
             that not only look good, but also feel good to use and help create
             memorable and enjoyable experiences for users.
@@ -48,20 +56,20 @@ const HomePage = () => {
         {/* Recent Project Section */}
         <section className=" w-full  my-[160px] ">
           <div className="text-left pt-[64px] ">
-            <span className="text-brand-main label-1-low">Works.</span>
-            <p className="display-2 text-neutral-800">My Recent Work</p>
-            <span className="text-center md:text-left body-1-r text-neutral-600">
+            <span className="text-brand-main caption-one">Works.</span>
+            <p className="heading-one text-neutral-800">My Recent Work</p>
+            <span className="body-one text-center md:text-left text-neutral-600">
               I am fortunate to have had the opportunity to work with clients on
               various projects. Some of my recent work includes...
             </span>
-            <div className="grid grid-rows-1 md:grid-cols-2 my-[48px]  gap-[16px]">
+            <div className="flex flex-col my-[48px] gap-[16px]">
               <WorkDone
-                cardBackground="#2C250F"
-                projectName="Pokhara Buzz"
-                projectWork="UI Design · Research · Documentation"
-                imageUrl={pokharabuzz}
-                alt="Pokharabuzz Home Page"
-                projectLink="https://pokharabuzz.com/"
+                projectName="Everest Buzz"
+                projectDescription="Everestbuzz is the best source for trekking and travel information in Nepal. We specialize in providing custom itineraries, tips and information to make your trip the best it can be."
+                worklabelList={["UI Design", "UX Research", "Documentation"]}
+                imageUrl={everestbuzz}
+                alt="everest buzz Home Page"
+                projectLink="https://everestbuzz.com/"
               />
               <WorkDone
                 cardBackground="#ED881C"
@@ -75,28 +83,19 @@ const HomePage = () => {
               />
             </div>
           </div>
-          <span className=" flex flex-col  justify-center mt-[48px]">
-            <p className="body-1-r text-neutral-800">
-              Want to see more of my work?
-            </p>
-            <span>
-              <Button
-                type="borderbutton"
-                icon={<IconArrowNarrowRight />}
-                onClick={() => navigate("/works")}
-              >
-                Explore More
-              </Button>
-            </span>
+          <span className=" flex justify-center mt-[48px]">
+            <Button type="borderbutton" onClick={() => navigate("/works")}>
+              Explore More...
+            </Button>
           </span>
         </section>
 
         {/* Blog Section Section */}
         <section className=" w-full  my-[160px] ">
           <div className="text-left pt-[64px] ">
-            <span className="text-brand-main label-1-low">Blogs.</span>
-            <p className="display-2 text-neutral-800">Recent Blog</p>
-            <span className="text-center md:text-left body-1-r text-neutral-600">
+            <span className="text-brand-main caption-one">Blogs.</span>
+            <p className="heading-one text-neutral-800">Recent Blog</p>
+            <span className="text-center md:text-left body-one text-neutral-600">
               Exploring and sharing my thoughts, insights, and tutorials on
               design, development, case studies, and personal experiences
               through writing.
@@ -123,13 +122,33 @@ const HomePage = () => {
         {/* Review Section */}
         <section className=" w-full  my-[160px] ">
           <div className="text-left pt-[64px] ">
-            <span className="text-brand-main label-1-low">Review.</span>
-            <p className="display-2 text-neutral-800">
+            <span className="text-brand-main caption-one">Review.</span>
+            <p className="heading-one text-neutral-800">
               Hear form the Client I have worked with.
             </p>
 
-            <div className="grid grid-rows my-[48px] gap-[48px]">
-              <ReviewSection />
+            <div className="mt-[40px] flex flex-row-1 md-flex-row-3 gap-[16px]  ">
+              <div className="flex flex-row w-1/2 ">
+                <ReviewSection
+                  name="Fiverr Client"
+                  country="Australia"
+                  review="I had recently designed my portfolio with Kiran and was
+                  impressed by his understanding of UI/UX principles and attention to
+                  detail. His work showed a wide range of design talents as well as the
+                  ability to create attractive, functional designs. Kiran clearly enjoys
+                  his work and wants to deliver the best outcomes for his clients. I
+                  highly recommended Kiran for any UI/UX design."
+                  link="https://www.fiverr.com/kiranbanstola?public_mode=true"
+                />
+              </div>
+              <div className="w-1/2">
+                <ReviewSection
+                  name="Upwork Client"
+                  country="Australia"
+                  review="High quality work, fast turnaround and great communication. Highly recommended."
+                  link="https://www.upwork.com/freelancers/~014e14af4f0d472369"
+                />
+              </div>
             </div>
           </div>
         </section>

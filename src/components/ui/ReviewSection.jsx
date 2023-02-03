@@ -1,26 +1,14 @@
-import { IconQuote } from "@tabler/icons";
-
-const ReviewSection = () => {
+const ReviewSection = ({ review, name, link, country }) => {
   return (
-    <div className="bg-neutral-200 p-[48px] rounded-[32px]">
-      <div className="relative">
-        <IconQuote className="  text-neutral-600  " size={48} />
-        <p className="text-neutral-600">
-          I had recently designed my portfolio with Kiran and was impressed by
-          his understanding of UI/UX principles and attention to detail. His
-          work showed a wide range of design talents as well as the ability to
-          create attractive, functional designs. Kiran clearly enjoys his work
-          and wants to deliver the best outcomes for his clients. I highly
-          recommended Kiran for any UI/UX design.
-        </p>
-      </div>
-
-      <div className="flex items-center mt-4">
-        <div>
-          <p className="text-neutral-700 font-medium">Ajayakce</p>
+    <a href={link}>
+      <div className="bg-neutral-50  mt-[16px] p-[16px] rounded-[8px] cursor-pointer transition-all duration-300 hover:scale-105 relative">
+        <div className="flex flex-col">
+          <span className="text-neutral-800 heading-three">{name}</span>
+          <span className="text-neutral-600 caption-one">{country}</span>
         </div>
+        <div className="body-three text-neutral-800 mt-[8px]">{review}</div>
       </div>
-    </div>
+    </a>
   );
 };
 

@@ -5,12 +5,12 @@ const BlogPage = () => {
   return (
     <PageView>
       <div className="text-left py-[64px]  ">
-        <span className="text-brand-main label-1-low ">Blog.</span>
+        <span className="text-brand-main body-one ">Blog.</span>
         <br />
-        <span className="flex gap-[16px] display-2 text-neutal-800">
+        <span className="flex gap-[16px] heading-1 text-neutal-800">
           Read My Blogs
         </span>
-        <div className=" text-center md:text-left  justify-start body-1-r text-neutral-600">
+        <div className=" text-center md:text-left  justify-start body-one text-neutral-600">
           Exploring and sharing my thoughts, insights, and tutorials on design,
           development, case studies, and personal experiences through writing.
         </div>

@@ -17,12 +17,12 @@ const BlogCard = ({
             <Chip key={i} chiplabel={item} />
           ))}
         </span>
-        <span className="heading-2-m text-neutral-800  ">{blogTitle}</span>
-        <span className="flex label-1-low text-neutral-600 gap-[8px]">
+        <span className="heading-three text-neutral-800  ">{blogTitle}</span>
+        <span className="flex caption-one text-neutral-600 gap-[8px]">
           <span>{blogDate}</span> | <span>{blogRead}</span>
         </span>
-        <span className="label-1-low text-neutral-600">{blogDescription}</span>
-        <span className="flex gap-[8px] w-fit items-center CTA-small text-secondary-main ">
+        <span className="body-two text-neutral-700">{blogDescription}</span>
+        <span className="flex gap-[8px] w-fit items-center button-text text-brand-main ">
           Continue Reading
           <IconExternalLink size={16} stroke={1.5} />
         </span>

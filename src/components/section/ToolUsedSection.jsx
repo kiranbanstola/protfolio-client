@@ -9,9 +9,9 @@ const ToolUsedSection = () => {
   return (
     <div>
       <div className="text-left py-[64px]  ">
-        <span className="text-brand-main label-1-low ">Tools.</span>
-        <p className="display-2 text-neutral-800">Things I use in life.</p>
-        <div className=" text-center md:text-left  justify-start body-1-r text-neutral-600">
+        <span className="text-brand-main caption-one ">Tools.</span>
+        <p className="heading-one text-neutral-800">Things I use in life.</p>
+        <div className=" text-center md:text-left justify-start body-one text-neutral-600 mt-[24px]">
           Tools that I use for my daily works from Requirement Gathering,
           Brainstroming, Interviewing, Survey, Wireframing, Prototyping.
         </div>

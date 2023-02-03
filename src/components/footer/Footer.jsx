@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import Button from "../../components/ui/Button";
 import logo from "../../assets/image/logo.png";
 
-import { IconMessageChatbot, IconCopyright } from "@tabler/icons";
+import { IconCopyright } from "@tabler/icons";
 import PageView from "../pageView/PageView";
 
 const followLinks = [
@@ -37,13 +37,13 @@ const Footer = () => {
     <div className=" bg-neutral-50 mt-[75px] ">
       <PageView className="pt-[120px] px-[20px]  py-[25px]">
         {/* Contact Me Setion */}
-        <section className=" grid grid-col bg-brand-light text-brand-main rounded-[32px] justify-items-center text-center py-[56px] gap-[8px]">
-          <span className="label-1-low">GOT AN IDEA?</span>
-          <h1 className="heading-2-r">Let's Build the Product Together.</h1>
-          <span>
+        <section className="flex flex-col bg-brand-light text-brand-main rounded-[32px] justify-items-center text-center py-[56px] gap-[8px]">
+          <span className="caption-one">GOT AN IDEA?</span>
+          <h1 className="heading-two">Let's Build the Product Together.</h1>
+          <span className="mt-[16px]">
             <Button
               type="borderbutton"
-              icon={<IconMessageChatbot stroke={1.5} />}
+              // icon={<IconMessageChatbot stroke={1.5} />}
               onClick={() => navigate("/contact")}
             >
               Get in Touch
@@ -53,15 +53,15 @@ const Footer = () => {
 
         {/* Follow Me Setion */}
         <section className="grid grid-col justify-items-center text-center py-[56px] gap-[8px]">
-          <span className="label-1-low">FOLLOW ME ON</span>
-          <div className="flex flex-col items-center mt-[16px] gap-[60px] md:flex-row">
+          <span className="caption-one">FOLLOW ME ON</span>
+          <div className="flex flex-col items-center mt-[16px] gap-[48px] md:flex-row">
             {followLinks.map((item) => (
               <a
                 key={item.id}
                 href={item.link}
                 target="_blank"
                 rel="noreferrer"
-                className="display-2 text-neutral-600 hover:text-brand-main"
+                className="heading-two text-neutral-600 hover:text-brand-main"
               >
                 {item.name}
               </a>
@@ -78,7 +78,7 @@ const Footer = () => {
                 <img src={logo} alt="kiran banstola logo" width="64px" />
               </Link>
             </div>
-            <div className="flex items-center label-1-low gap-[4px] text-neutral-400">
+            <div className="flex items-center caption-two gap-[4px] text-neutral-400">
               Copyright
               <IconCopyright size={16} stroke={1.5} />
               2023 Kiran Banstola.

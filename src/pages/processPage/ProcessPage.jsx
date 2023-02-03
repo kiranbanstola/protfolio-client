@@ -5,10 +5,10 @@ const ProcessPage = () => {
   return (
     <PageView className="flex flex-col gap-[120px]">
       <section className="flex flex-col gap-[48px]">
-        <span className="text-left pt-[64px] text-brand-main label-1-low ">
+        <span className="text-left pt-[64px] text-brand-main body-one ">
           1. Design Process.
           <hr className="my-[16px]" />
-          <div className=" text-center md:text-left  justify-start body-1-r text-neutral-600 max-w-[680px]">
+          <div className=" text-center md:text-left  justify-start body-one text-neutral-600 max-w-[680px]">
             At the start of a project, I hold a <u>brainstorming</u> session and
             create a mood board to establish the overall direction and style.
             The mood board is a collection of visual elements that help to

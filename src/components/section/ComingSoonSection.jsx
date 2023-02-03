@@ -10,11 +10,8 @@ const ComingSoonSection = () => {
         />
       </span>
       <div className="text-left   ">
-        <span className="text-secondary-main label-1-low ">Coming Soon.</span>
-        <p className="display-2">Follow me to get Notify when Published.</p>
-      </div>
-      <div className="gap-10 pt-[40px]">
-        <div className=" w-full grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 items-center justify-center gap-6 "></div>
+        <span className="text-secondary-main caption-one ">Coming Soon.</span>
+        <p className="heading-two">Follow me to get Notify when Published.</p>
       </div>
     </div>
   );

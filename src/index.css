@@ -2,198 +2,99 @@
 @tailwind components;
 @tailwind utilities;
 
+/*Font Face  */
 
-/*Font Face JOST*/
 @font-face {
-  font-family: "Jost Bold";
-  src: url("/public/Jost/Jost-Bold.ttf");
-}
-@font-face {
-  font-family: "Jost SemiBold";
-  src: url("/public/Jost/Jost-SemiBold.ttf");
+  font-family: "Product-Sans-Black";
+  src: url("/public/ProductSans/ProductSans-Black.ttf");
 }
 @font-face {
-  font-family: "Jost Medium";
-  src: url("/public/Jost/Jost-Medium.ttf");
+  font-family: "Product-Sans-Bold";
+  src: url("/public/ProductSans/ProductSans-Bold.ttf");
 }
 @font-face {
-  font-family: "Jost Regular";
-  src: url("/public/Jost/Jost-Regular.ttf");
+  font-family: "Product-Sans-Medium";
+  src: url("/public/ProductSans/ProductSans-Medium.ttf");
 }
 @font-face {
-  font-family: "Jost Light";
-  src: url("/public/Jost/Jost-Light.ttf");
+  font-family: "Product-Sans-Regular";
+  src: url("/public/ProductSans/ProductSans-Regular.ttf");
 }
-.display-1{
-  font-family: 'Jost Regular';
-  font-size: 56px;
-  line-height: 150%;
-  letter-spacing: -0.05em;
+@font-face {
+  font-family: "Product-Sans-Light";
+  src: url("/public/ProductSans/ProductSans-Light.ttf");
 }
-
-.display-2{
-  font-family: 'Jost Medium';
-  font-size: 40px;
-  line-height: 150%;
-  letter-spacing: -0.05em;
+@font-face {
+  font-family: "Product-Sans-Thin";
+  src: url("/public/ProductSans/ProductSans-Thin.ttf");
 }
-
-.display-3{
-  font-family: 'Jost Medium';
-  font-size: 32px;
-  line-height: 150%;
-  letter-spacing: -0.05em;
-}
-
-.heading-1-m{
-  font-family: 'Jost Medium';
-  font-size: 32px;
-  line-height: 150%;
-  letter-spacing: -0.02em;
-}
-
-.heading-1-r{
-  font-family: 'Jost Regular';
-  font-size: 32px;
-  line-height: 150%;
-  letter-spacing: -0.02em;
-}
-
-.heading-2-m{
-  font-family: 'Jost Medium';
-  font-size: 24px;
-  line-height: 150%;
-  letter-spacing: -0.02em;
-}
-  
-.heading-2-r{
-  font-family: 'Jost Regular';
-  font-size: 24px;
-  line-height: 150%;
-  letter-spacing: -0.02em;
-}
-
-.body-1-m{
-  font-family: 'Jost Medium';
-  font-size: 18px;
-  line-height: 150%;
-}
-
-.body-1-r{
-  font-family: 'Jost Regular';
-  font-size: 18px;
-  line-height: 180%;
-}
-
-
-.body-2-m{
-  font-family: 'Jost Medium';
-  font-size: 16px;
-  line-height: 150%;
-}
-
-.body-2-r{
-  font-family: 'Jost Regular';
-  font-size: 16px;
-  line-height: 150%;
-}
-
-.CTA-large{
-  font-family: 'Jost Medium';
-  font-size: 16px;
-  line-height: 150%;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.CTA-medium{
-  font-family: 'Jost Medium';
-  font-size: 14px;
-  line-height: 150%;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.CTA-small{
-  font-family: 'Jost Regular';
-  font-size: 12px;
-  line-height: 150%;
-  letter-spacing: 0.0625em;
-  text-transform: uppercase;
-}
-
-.label-1-upper{
-  font-family: 'Jost Regular';
-  font-size: 14px;
-  line-height: 150%;
-  letter-spacing: 0.0625em;
-  text-transform: uppercase;
-}
-
-.label-1-low{
-  font-family: 'Jost Regular';
-  font-size: 14px;
-  line-height: 150%;
-  
-}
-
-.label-2-small{
-  font-family: 'Jost Regular';
-  font-size: 10px;
-  line-height: 150%;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-}
-
-.caption-medium{
-  font-family: 'Jost Medium';
-  font-size: 12px;
-  line-height: 150%;
-  letter-spacing: 0.02em;
-}
-
-.caption-regular{
-  font-family: 'Jost Regular';
-  font-size: 12px;
-  line-height: 150%;
-  letter-spacing: 0.02em;
-}
-
-
-
 
 @layer components {
-  .mobileBoldText {
-    @apply text-9xl font-bold;
+  /*Font*/
+  .display-one {
+    @apply font-psblack text-[32px] lg:text-[48px] leading-[150%] ;
   }
 
-  .boldText {
-    @apply text-6xl lg:text-9xl font-bold;
+  .heading-one {
+    @apply font-psbold text-[28px] md:text-[40px];
   }
-  .cta-btn{
-    @apply px-[16px] py-[8px] CTA-medium rounded-full
+  .heading-two {
+    @apply font-psbold text-[24px];
+  }
+  .heading-three {
+    @apply font-psbold text-[20px];
+  }
+  .body-one {
+    @apply font-psregular text-[16px] leading-[175%];
+  }
+  .body-two {
+    @apply font-psregular text-[14px];
+  }
+  .body-three {
+    @apply font-psregular text-[12px];
+  }
+  .button-text {
+    @apply font-psmedium text-[14px] md:text-[16px];
+  }
+  .caption-one {
+    @apply font-pslight text-[14px]  leading-[150%] tracking-[0.02em] uppercase;
+  }
+  .caption-two {
+    @apply font-pslight text-[12px]  leading-[150%] tracking-[0.05em];
+  }
+
+  /*Animation Typw*/
+  .hoverstate{
+    @apply hover:scale-105 transition ease-in-out delay-150 duration-700
+  }
+
+  /*card details*/
+  .card-24{
+    @apply bg-neutral-0 border-[1px] border-neutral-200 p-[24px] rounded-[24px]
+  }
+  .card-16{
+    @apply bg-neutral-0 border-[1px] border-neutral-200 p-[16px] rounded-[16px]
+  }
+
+  /*Button*/
+  .cta-btn {
+    @apply px-[16px] py-[8px] button-text rounded-full
      bg-brand-main text-neutral-100 hover:bg-brand-dark  
-     transition ease-in-out delay-150 duration-300 hover:scale-90
+     transition ease-in-out delay-150 duration-300 hover:scale-90;
   }
-  .border-btn{
-    @apply px-[16px] py-[8px] border-[2px] rounded-full CTA-medium
+  .border-btn {
+    @apply px-[16px] py-[8px] border-[2px] rounded-full button-text
      border-brand-main text-brand-main  hover:bg-brand-main hover:text-neutral-100
-     transition ease-in-out delay-150 duration-300 hover:scale-90
+     transition ease-in-out delay-150 duration-300 hover:scale-90;
   }
-  .ghost-btn{
-    @apply px-[16px] py-[8px] border-[2px] rounded-full CTA-medium
+  .ghost-btn {
+    @apply px-[16px] py-[8px] border-[2px] rounded-full button-text
      border-neutral-200 text-neutral-800 bg-neutral-100  hover:bg-neutral-200 hover:text-neutral-900
-     transition ease-in-out delay-150 duration-300 hover:scale-90
+     transition ease-in-out delay-150 duration-300 hover:scale-90;
   }
-  .text-btn{
-    @apply px-[16px] py-[8px] border-[2px] rounded-full CTA-medium
+  .text-btn {
+    @apply px-[16px] py-[8px] border-[2px] rounded-full button-text
       text-neutral-800   hover:bg-neutral-50 hover:text-neutral-900
-     transition ease-in-out delay-150 duration-300 hover:scale-90
+     transition ease-in-out delay-150 duration-300 hover:scale-90;
   }
-
- 
-  
-
-  
-
 }

@@ -8,25 +8,31 @@ const WorkExperience = ({
   workAddress,
 }) => {
   return (
-    <div className="flex w-full gap-[16px] ">
-      <div className="flex flex-none items-center justify-center h-[50px] w-[50px] rounded-full bg-neutral-0 shadow-sm border-[2px] border-neutral-200">
-        <img src={companyLogo} alt="" />
-      </div>
-      <div className=" flex flex-col gap-[8px]">
-        <div className="body-2-r text-neutral-600">
-          <a href={companyLink} target="_blank" rel="noreferrer">
+    <div className="flex flex-col w-full gap-[16px] card-24">
+      <div className="flex justify-between items-center">
+        <div className="flex flex-row gap-[16px] items-center">
+          <img
+            src={companyLogo}
+            alt=""
+            className="rounded-full h-[50px] w-[50px] shadow-[0_12px_35px_-8px_rgba(0,0,0,0.12)] "
+          />
+          <a
+            href={companyLink}
+            target="_blank"
+            rel="noreferrer"
+            className="body-one font-psmedium text-neutral-600 "
+          >
             {companyName}
           </a>
         </div>
-        <div className="flex items-center gap-[8px]">
-          <p className="body-1-m text-neutral-800">{position}</p>
-          <p className="CTA-small px-[8px] bg-secondary-light text-secondary-main rounded-[8px]">
-            {jobType}
-          </p>
+        <div className="caption-two px-[8px] py-[4px] bg-brand-light text-brand-main rounded-full">
+          {jobType}
         </div>
-        <div className="flex body-2-r text-neutral-600 gap-[4px]">
-          <p>{workTime}</p>·<p>{workAddress}</p>
-        </div>
+      </div>
+
+      <div className="flex flex-col  justify-between">
+        <div className="body-one font-psbold text-neutral-800">{position}</div>
+        <div className=" body-two text-neutral-600">{workTime}</div>
       </div>
     </div>
   );

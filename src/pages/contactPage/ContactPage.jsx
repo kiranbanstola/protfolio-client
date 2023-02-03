@@ -3,7 +3,7 @@ import { useEffect, useRef } from "react";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import emailjs from "@emailjs/browser";
-import { IconSend, IconCircleCheck } from "@tabler/icons";
+import { IconCircleCheck } from "@tabler/icons";
 import Text from "../../components/textField/Text";
 import Textarea from "../../components/textField/Textarea";
 import Button from "../../components/ui/Button";
@@ -40,11 +40,11 @@ const ContactPage = () => {
       <section className="grid row-auto md:grid-cols-2 gap-10 lg:justify-between md:flex-row my-[140px]">
         <section className=" flex flex-col gap-[32px]">
           <span>
-            <span className="text-brand-main label-1-low">Contact.</span>
-            <p className="display-2 text-neutral-800">
+            <span className="text-brand-main body-one">Contact.</span>
+            <p className="heading-one text-neutral-800">
               Have a Cool idea in Mind?
             </p>
-            <span className=" text-center md:text-left  justify-start body-1-r text-neutral-600">
+            <span className=" text-center md:text-left  justify-start body-one text-neutral-600">
               <p>
                 I'm always happy to hear about exciting opportunities, join in
                 interesting conversations, and build valuable connections. Let's
@@ -96,9 +96,7 @@ const ContactPage = () => {
 
               <div className="mt-[16px]">
                 <button type="submit">
-                  <Button type="primarybutton" icon={<IconSend stroke={1.5} />}>
-                    Send Email
-                  </Button>
+                  <Button type="primarybutton">Send Email</Button>
                   <ToastContainer
                     bodyClassName="text-neutral-600"
                     position="top-right"
