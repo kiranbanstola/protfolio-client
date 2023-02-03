@@ -5,9 +5,9 @@ const BlogPage = () => {
   return (
     <PageView>
       <div className="text-left py-[64px]  ">
-        <span className="text-brand-main body-one ">Blog.</span>
+        <span className="text-brand-main caption-one ">Blog.</span>
         <br />
-        <span className="flex gap-[16px] heading-1 text-neutal-800">
+        <span className="flex gap-[16px] heading-one text-neutal-800">
           Read My Blogs
         </span>
         <div className=" text-center md:text-left  justify-start body-one text-neutral-600">

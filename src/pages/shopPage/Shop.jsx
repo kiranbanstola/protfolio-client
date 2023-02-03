@@ -4,7 +4,7 @@ const Shop = () => {
   return (
     <PageView>
       <div className="text-left py-[64px]  ">
-        <span className="text-brand-main body-one ">Shop.</span>
+        <span className="text-brand-main caption-one">Shop.</span>
         <br />
         <span className="flex gap-[16px] heading-one text-neutral-800">
           Buy Resources Helpful for you
