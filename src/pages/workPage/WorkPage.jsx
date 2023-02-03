@@ -14,7 +14,7 @@ const WorkPage = () => {
     <PageView>
       {/* About Me Section */}
       <div className="text-left py-[64px]  ">
-        <span className="text-brand-main body-one ">Work.</span>
+        <span className="text-brand-main caption-one ">Work.</span>
         <br />
         <span className="flex gap-[16px] heading-one text-neutral-800">
           Project I have Done

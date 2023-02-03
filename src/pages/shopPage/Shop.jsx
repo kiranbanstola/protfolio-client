@@ -1,4 +1,5 @@
 import PageView from "../../components/pageView/PageView";
+import ShopCard from "../../components/ui/ShopCard";
 
 const Shop = () => {
   return (
@@ -14,7 +15,13 @@ const Shop = () => {
           development, case studies, and personal life.
         </div>
       </div>
-      <div className="grid grid-rows md:grid-cols-2 gap-[48px]"></div>
+      <div className="grid grid-rows  md:grid-cols-3  gap-[48px]">
+        <ShopCard />
+        <ShopCard />
+        <ShopCard />
+        <ShopCard />
+        <ShopCard />
+      </div>
     </PageView>
   );
 };
