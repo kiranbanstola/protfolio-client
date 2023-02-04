@@ -11,7 +11,7 @@ module.exports = {
         },
 
         neutral: {
-          0: "FFFFFF",
+          0: "#FFFFFF",
           50: "#F8F8FA",
           100: "#F1F2F5",
           200: "#E9EAEF",
