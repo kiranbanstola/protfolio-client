@@ -1,6 +1,6 @@
 import { IconDownload } from "@tabler/icons";
 
-const ItemCart = ({
+const ItemCard = ({
   productlink,
   imglink,
   imgalt,
@@ -27,4 +27,4 @@ const ItemCart = ({
   );
 };
 
-export default ItemCart;
+export default ItemCard;
