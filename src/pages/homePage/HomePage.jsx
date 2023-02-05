@@ -4,10 +4,11 @@ import WorkDone from "../../components/ui/WorkDone";
 import Button from "../../components/ui/Button";
 import { IconChevronRight } from "@tabler/icons";
 import BlogCard from "../../components/ui/BlogCard";
-import everestbuzz from "../../assets/image/work/pokharabuzz.png";
-import trippybug from "../../assets/image/work/trippybug.png";
-import ReviewSection from "../../components/ui/ReviewSection";
-// import SEO from "../../components/seo/SEO";
+import everestbuzz from "../../assets/image/work/oldpokharabuzz.png";
+import homestay from "../../assets/image/work/homestay.png";
+import ReviewCard from "../../components/ui/ReviewCard";
+import CircleEffect from "../../components/circleEffect/CircleEffect";
+import myGif from "../../assets/gif/scroll.gif";
 
 const HomePage = () => {
   const navigate = useNavigate();
@@ -53,6 +54,16 @@ const HomePage = () => {
           </div>
         </section>
 
+        {/*Circular Efferct Scroll Down*/}
+        <div className="absolute top-[600px] right-[24px] sm:right-[48px] md:right-[96px] lg:right-[240px] ">
+          <CircleEffect
+            name="SCROLL DOWN SCROLL DOWN"
+            imageUrl={myGif}
+            imageClassName="w-[150px]"
+            rotateValue={15}
+          />
+        </div>
+
         {/* Recent Project Section */}
         <section className=" w-full  my-[160px] ">
           <div className="text-left pt-[64px] ">
@@ -66,20 +77,18 @@ const HomePage = () => {
               <WorkDone
                 projectName="Everest Buzz"
                 projectDescription="Everestbuzz is the best source for trekking and travel information in Nepal. We specialize in providing custom itineraries, tips and information to make your trip the best it can be."
-                worklabelList={["UI Design", "UX Research", "Documentation"]}
+                workList="UI Design · Research "
                 imageUrl={everestbuzz}
                 alt="everest buzz Home Page"
                 projectLink="https://everestbuzz.com/"
               />
               <WorkDone
-                cardBackground="#ED881C"
-                projectName="TrippyBug"
-                projectWork=" 
-          UI/UX · Ecommerce · Documentation
-          "
-                imageUrl={trippybug}
-                alt="TrippyBug Home Page"
-                projectLink="https://www.trippybug.com/"
+                projectName="Mero Homestay"
+                workList="UI Design · Research "
+                projectDescription="MeroHomestay provides all the information you need to find the perfect homestay for your next trip. You can search for homestays by location, amenities, and price, and read reviews from previous guests to help you make your decision."
+                imageUrl={homestay}
+                alt="Homestay Home Page"
+                projectLink="https://merohomestay.com/"
               />
             </div>
           </div>
@@ -129,7 +138,7 @@ const HomePage = () => {
 
             <div className="mt-[40px] flex flex-row-1 md-flex-row-3 gap-[16px]  ">
               <div className="flex flex-row w-1/2 ">
-                <ReviewSection
+                <ReviewCard
                   name="Fiverr Client"
                   country="Australia"
                   review="I had recently designed my portfolio with Kiran and was
@@ -142,7 +151,7 @@ const HomePage = () => {
                 />
               </div>
               <div className="w-1/2">
-                <ReviewSection
+                <ReviewCard
                   name="Upwork Client"
                   country="Australia"
                   review="High quality work, fast turnaround and great communication. Highly recommended."

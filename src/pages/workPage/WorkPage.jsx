@@ -7,7 +7,7 @@ import trippybug from "../../assets/image/work/trippybug.png";
 import harnessscreen from "../../assets/image/work/harnessscreen.png";
 import ordering from "../../assets/image/work/ordering.png";
 import homestay from "../../assets/image/work/homestay.png";
-import everestbuzz from "../../assets/image/work/pokharabuzz.png";
+import everestbuzz from "../../assets/image/work/oldpokharabuzz.png";
 
 const WorkPage = () => {
   return (

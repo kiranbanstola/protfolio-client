@@ -40,7 +40,7 @@ const ContactPage = () => {
       <section className="grid row-auto md:grid-cols-2 gap-10 lg:justify-between md:flex-row my-[140px]">
         <section className=" flex flex-col gap-[32px]">
           <span>
-            <span className="text-brand-main body-one">Contact.</span>
+            <span className="text-brand-main caption-one">Contact.</span>
             <p className="heading-one text-neutral-800">
               Have a Cool idea in Mind?
             </p>
