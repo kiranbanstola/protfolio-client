@@ -1,28 +1,36 @@
-import { IconTags } from "@tabler/icons";
+import Button from "./Button";
 
 const WorkDone = ({
-  imageUrl,
-  alt,
+  projectLogo,
+  logoalt,
   projectName,
   workList,
+  projectImage,
+  projectImagealt,
   projectDescription,
   projectLink,
 }) => {
   return (
     <a href={projectLink} target="_blank" rel="noreferrer">
-      <div className="flex flex-col md:flex-row gap-[8px] card-24 hoverstate">
-        <img
-          src={imageUrl}
-          alt={alt}
-          className=" w-[100%] md:w-[50%] aspect-[25/16] "
-        />
-        <span className="flex flex-col gap-[8px] mt-[16px]">
+      <div className="flex flex-col md:flex-row gap-[8px] card hoverstate md:items-center ">
+        <div className="flex flex-col p-[24px] gap-[24px]">
+          <img
+            src={projectLogo}
+            alt={logoalt}
+            className="max-h-[32px] object-contain object-left"
+          ></img>
           <p className="text-neutral-800 heading-two">{projectName}</p>
-          <p className="text-neutral-700 caption-two flex gap-[4px] items-center">
-            <IconTags size={16} /> {workList}
-          </p>
+          <p className="text-neutral-600 body-three">{workList}</p>
           <p className="text-neutral-600 body-two">{projectDescription}</p>
-        </span>
+          <span>
+            <Button type="ghostbutton">View Project</Button>
+          </span>
+        </div>
+        <img
+          src={projectImage}
+          alt={projectImagealt}
+          className=" max-h-[375px]  aspect-[32/25] "
+        />
       </div>
     </a>
   );

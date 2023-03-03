@@ -24,7 +24,6 @@ const Shop = () => {
           imgalt="iphone 14 mockup"
           title="iPhone 14 Mockup in Figma"
           productlink="https://www.figma.com/community/file/1156219938430013840"
-          amount="Free"
           download="1.5k"
         />
         <ItemCard
@@ -32,7 +31,6 @@ const Shop = () => {
           imgalt="Login Screen for Mobile"
           title="Figma Design for login screen in mobile"
           productlink="https://www.figma.com/community/file/1123832309722458855"
-          amount="Free"
           download="1.4k"
         />
         <ItemCard
@@ -40,7 +38,6 @@ const Shop = () => {
           imgalt="Login Screen for Web"
           title="Figma Design for login screen in web"
           productlink="https://www.figma.com/community/file/1127692152903259483"
-          amount="Free"
           download="435"
         />
         <ItemCard
@@ -48,7 +45,6 @@ const Shop = () => {
           imgalt="Website Design"
           title="Single Page Protfolio Website"
           productlink="https://www.figma.com/community/file/1189609659019562411"
-          amount="Free"
           download="137"
         />
       </div>

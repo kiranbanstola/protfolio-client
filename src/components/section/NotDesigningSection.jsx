@@ -1,3 +1,5 @@
+import TextBrush from "../ui/textBrush/TextBrush";
+
 const NotDesigningSection = () => {
   return (
     <div>
@@ -9,7 +11,7 @@ const NotDesigningSection = () => {
         <div className="text-center w-full md:text-left justify-start body-one text-neutral-600 mt-[24px] ">
           During my free time I love to{" "}
           <span className="text-neutral-600 caption font-bold hover:underline">
-            Travel
+            <TextBrush text="Travel" />
           </span>{" "}
           and{" "}
           <span className="text-neutral-600 font-bold hover:underline">

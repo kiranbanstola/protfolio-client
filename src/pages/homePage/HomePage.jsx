@@ -4,8 +4,10 @@ import WorkDone from "../../components/ui/WorkDone";
 import Button from "../../components/ui/Button";
 import { IconChevronRight } from "@tabler/icons";
 import BlogCard from "../../components/ui/BlogCard";
-import everestbuzz from "../../assets/image/work/oldpokharabuzz.png";
 import homestay from "../../assets/image/work/homestay.png";
+import homestayLogo from "../../assets/image/work/homestayLogo.png";
+import everestbuzz from "../../assets/image/work/everestbuzz.png";
+import everestbuzzLogo from "../../assets/image/work/everestbuzzLogo.png";
 import ReviewCard from "../../components/ui/ReviewCard";
 import CircleEffect from "../../components/circleEffect/CircleEffect";
 import myGif from "../../assets/gif/scroll.gif";
@@ -53,7 +55,6 @@ const HomePage = () => {
             </Button>
           </div>
         </section>
-
         {/*Circular Efferct Scroll Down*/}
         <div className="absolute top-[600px] right-[24px] sm:right-[48px] md:right-[96px] lg:right-[240px] ">
           <CircleEffect
@@ -63,7 +64,6 @@ const HomePage = () => {
             rotateValue={15}
           />
         </div>
-
         {/* Recent Project Section */}
         <section className=" w-full  my-[160px] ">
           <div className="text-left pt-[64px] ">
@@ -76,17 +76,19 @@ const HomePage = () => {
             <div className="flex flex-col my-[48px] gap-[16px]">
               <WorkDone
                 projectName="Everest Buzz"
-                projectDescription="Everestbuzz is the best source for trekking and travel information in Nepal. We specialize in providing custom itineraries, tips and information to make your trip the best it can be."
-                workList="UI Design · Research "
-                imageUrl={everestbuzz}
+                projectDescription="Everestbuzz is the best source for trekking and travel information in Nepal."
+                workList="UI Design · UX Research · Documentation"
+                projectLogo={everestbuzzLogo}
+                projectImage={everestbuzz}
                 alt="everest buzz Home Page"
                 projectLink="https://everestbuzz.com/"
               />
               <WorkDone
                 projectName="Mero Homestay"
                 workList="UI Design · Research "
-                projectDescription="MeroHomestay provides all the information you need to find the perfect homestay for your next trip. You can search for homestays by location, amenities, and price, and read reviews from previous guests to help you make your decision."
-                imageUrl={homestay}
+                projectDescription="MeroHomestay provides all the information you need to find the perfect homestay for your next trip."
+                projectLogo={homestayLogo}
+                projectImage={homestay}
                 alt="Homestay Home Page"
                 projectLink="https://merohomestay.com/"
               />
@@ -98,7 +100,6 @@ const HomePage = () => {
             </Button>
           </span>
         </section>
-
         {/* Blog Section Section */}
         <section className=" w-full  my-[160px] ">
           <div className="text-left pt-[64px] ">
@@ -127,13 +128,12 @@ const HomePage = () => {
             </Button>
           </div>
         </section>
-
         {/* Review Section */}
         <section className=" w-full  my-[160px] ">
           <div className="text-left pt-[64px] ">
             <span className="text-brand-main caption-one">Review.</span>
             <p className="heading-one text-neutral-800">
-              Hear form the Client I have worked with.
+              Kind words from the people who hired me.
             </p>
 
             <div className="mt-[40px] flex flex-row-1 md-flex-row-3 gap-[16px]  ">

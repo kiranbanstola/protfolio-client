@@ -1,33 +1,80 @@
 import PageView from "../../components/pageView/PageView";
-// import Card from "./Card";
-// import DesignProcessCard from "../../components/ui/DesignProcessCard";
+import line from "../../assets/image/process/line.svg";
 
 const ProcessPage = () => {
   return (
     <PageView>
-      <div className="text-left py-[64px]  ">
-        <span className="text-brand-main caption-one ">Design Process.</span>
-        <br />
+      <div className="py-[64px] text-left">
+        <span className="text-brand-main caption-one">Design Process.</span>
         <span className="flex gap-[16px] heading-one text-neutal-800">
           My Design Process
         </span>
-        <div className=" text-center md:text-left  justify-start body-one text-neutral-600">
-          At the start of a project, I hold a <u>brainstorming</u> session and
-          create a mood board to establish the overall direction and style. The
-          mood board is a collection of visual elements that help to convey the
-          desired mood and aesthetic. Then, I conduct <u>user research</u> and{" "}
-          <u>competitive analysis</u> to understand the needs and preferences of
-          the target audience, and to identify any problems or pain points. I
-          also research the competition to see how we can differentiate
-          ourselves. After gaining a good understanding of the project and
-          audience, I create rough drafts called <u>wireframes</u> and{" "}
-          <u>prototypes</u> to test the design and get feedback. Finally, I use
-          a <u>design system</u> to create a cohesive final design that is
-          consistent and visually appealing, with elements like typography and
-          color palettes used consistently across different products or
-          platforms.
+      </div>
+      <div className="flex flex-col gap-[16px] relative ">
+        <img
+          src={line}
+          alt="line"
+          className="absolute top-[420px] left-1/2 transform -translate-x-1/2 -translate-y-1/2   "
+        />
+        <div className="flex flex-row z-1">
+          {/* Image */}
+          <div className="w-full hidden sm:flex "></div>
+          {/* Contain */}
+          <div className="w-full rounded-[16px] bg-neutral-50 p-[32px] gap-[8px]">
+            <div className="text-brand-main heading-three">Step 1</div>
+            At the start of a project, I hold a <b>Brainstorming</b> session and
+            create a <b>Moodboard</b> to establish the overall direction and
+            style.
+          </div>
         </div>
-        {/* <Card title="Brainstroming" /> */}
+
+        <div className="flex flex-row z-0">
+          {/* Contain */}
+          <div className="w-full rounded-[16px] bg-neutral-50 p-[32px] gap-[8px]">
+            <div className="text-brand-main heading-three">Step 2</div>
+            Then, I will do <b>Research</b> to understand the needs and
+            preferences of the target audience, and to identify any problems or
+            pain points.
+          </div>
+          {/* Image */}
+          <div className="w-full hidden sm:flex "></div>
+        </div>
+
+        <div className="flex flex-row z-0">
+          {/* Image */}
+          <div className="w-full hidden sm:flex "></div>
+          {/* Contain */}
+          <div className="w-full rounded-[16px] bg-neutral-50 p-[32px] gap-[8px]">
+            <div className="text-brand-main heading-three">Step 3</div>
+            After gaining a good understanding of the project and audience, I
+            create rough drafts called of <b>Wireframes</b> and
+            <b>Prototypes</b> to test the design and get feedback.
+          </div>
+        </div>
+
+        <div className="flex flex-row z-0">
+          {/* Contain */}
+          <div className="w-full rounded-[16px] bg-neutral-50 p-[32px] gap-[8px]">
+            <div className="text-brand-main heading-three">Step 4</div>
+            Then, I will then create a <b>Style Guide</b> to create a cohesive
+            final design that is consistent and visually appealing, which solves
+            the user need and problem.
+          </div>
+          {/* Image */}
+          <div className="w-full hidden sm:flex "></div>
+        </div>
+
+        <div className="flex flex-row z-1">
+          {/* Image */}
+          <div className="w-full hidden sm:flex "></div>
+          {/* Contain */}
+          <div className="w-full rounded-[16px] bg-neutral-50 p-[32px] gap-[8px]">
+            <div className="text-brand-main heading-three">Step 5</div>
+            Finally, I will also attach <b>Developer Handoff</b> which will
+            contain the user flow and information that will help developer know
+            the system and build it.
+          </div>
+        </div>
       </div>
     </PageView>
   );

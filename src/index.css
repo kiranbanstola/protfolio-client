@@ -5,62 +5,62 @@
 /*Font Face  */
 
 @font-face {
-  font-family: "Product-Sans-Black";
-  src: url("/public/ProductSans/ProductSans-Black.ttf");
+  font-family: "Sofia-Pro-Black";
+  src: url("/public/Sofia Pro/Sofia Pro Black.otf");
 }
 @font-face {
-  font-family: "Product-Sans-Bold";
-  src: url("/public/ProductSans/ProductSans-Bold.ttf");
+  font-family: "Sofia-Pro-Bold";
+  src: url("/public/Sofia Pro/Sofia Pro Bold.otf");
 }
 @font-face {
-  font-family: "Product-Sans-Medium";
-  src: url("/public/ProductSans/ProductSans-Medium.ttf");
+  font-family: "Sofia-Pro-Medium";
+  src: url("/public/Sofia Pro/Sofia Pro Medium.otf");
 }
 @font-face {
-  font-family: "Product-Sans-Regular";
-  src: url("/public/ProductSans/ProductSans-Regular.ttf");
+  font-family: "Sofia-Pro-Regular";
+  src: url("/public/Sofia Pro/Sofia Pro Regular.otf");
 }
 @font-face {
-  font-family: "Product-Sans-Light";
-  src: url("/public/ProductSans/ProductSans-Light.ttf");
+  font-family: "Sofia-Pro-Light";
+  src: url("/public/Sofia Pro/Sofia Pro Light.otf");
 }
 @font-face {
-  font-family: "Product-Sans-Thin";
-  src: url("/public/ProductSans/ProductSans-Thin.ttf");
+  font-family: "Sofia-Pro-Thin";
+  src: url("/public/Sofia Pro/Sofia Pro ExtraLight.otf");
 }
 
 @layer components {
   /*Font*/
   .display-one {
-    @apply font-psblack text-[32px] lg:text-[48px] leading-[150%] ;
+    @apply font-spblack text-[32px] lg:text-[48px] leading-[150%] ;
   }
 
   .heading-one {
-    @apply font-psbold text-[28px] md:text-[40px];
+    @apply font-spbold text-[28px] md:text-[40px];
   }
   .heading-two {
-    @apply font-psbold text-[24px];
+    @apply font-spbold text-[24px];
   }
   .heading-three {
-    @apply font-psbold text-[20px];
+    @apply font-spbold text-[20px];
   }
   .body-one {
-    @apply font-psregular text-[16px] leading-[175%];
+    @apply font-spregular text-[16px] leading-[175%];
   }
   .body-two {
-    @apply font-psregular text-[14px];
+    @apply font-spregular text-[14px];
   }
   .body-three {
-    @apply font-psregular text-[12px];
+    @apply font-spregular text-[12px];
   }
   .button-text {
-    @apply font-psmedium text-[14px] md:text-[16px];
+    @apply font-spmedium text-[14px] md:text-[16px];
   }
   .caption-one {
-    @apply font-pslight text-[14px]  leading-[150%] tracking-[0.02em] uppercase;
+    @apply font-splight text-[14px]  leading-[150%] tracking-[0.02em] uppercase;
   }
   .caption-two {
-    @apply font-pslight text-[12px]  leading-[150%] tracking-[0.05em];
+    @apply font-splight text-[12px]  leading-[150%] tracking-[0.05em];
   }
 
   /*Animation Typw*/
@@ -70,31 +70,33 @@
 
   /*card details*/
   .card-24{
-    @apply bg-neutral-0 border-[1px] border-neutral-300 p-[24px] rounded-[24px]
+    @apply bg-neutral-0 border-[1.25px] border-neutral-200 p-[24px] rounded-[24px]
+    hover:bg-neutral-50 hover:shadow-sm
   }
   .card-16{
-    @apply bg-neutral-0 border-[1px] border-neutral-300 p-[16px] rounded-[16px]
+    @apply bg-neutral-0 border-[1.25px] border-neutral-200 p-[16px] rounded-[16px]
+  }
+
+  .card{
+    @apply bg-neutral-0 border-[1.25px] border-neutral-200 rounded-[24px]
+    hover:bg-neutral-50 hover:shadow-sm
   }
 
   /*Button*/
   .cta-btn {
-    @apply px-[16px] py-[8px] button-text rounded-full
+    @apply px-[24px] py-[16px] button-text rounded-[12px]
      bg-brand-main text-neutral-100 hover:bg-brand-dark  
-     transition ease-in-out delay-150 duration-300 hover:scale-90;
   }
   .border-btn {
-    @apply px-[16px] py-[8px] border-[2px] rounded-full button-text
+    @apply px-[24px] py-[16px] border-[2px] rounded-[12px] button-text
      border-brand-main text-brand-main  hover:bg-brand-main hover:text-neutral-100
-     transition ease-in-out delay-150 duration-300 hover:scale-90;
   }
   .ghost-btn {
-    @apply px-[16px] py-[8px] border-[2px] rounded-full button-text
-     border-neutral-200 text-neutral-800 bg-neutral-100  hover:bg-neutral-200 hover:text-neutral-900
-     transition ease-in-out delay-150 duration-300 hover:scale-90;
+    @apply px-[24px] py-[16px] border-[2px] rounded-[12px] button-text
+     border-neutral-300 text-neutral-800 bg-neutral-0  hover:bg-neutral-100 hover:text-neutral-900
   }
   .text-btn {
-    @apply px-[16px] py-[8px] border-[2px] rounded-full button-text
+    @apply px-[24px] py-[16px] border-[2px] rounded-[12px] button-text
       text-neutral-800   hover:bg-neutral-50 hover:text-neutral-900
-     transition ease-in-out delay-150 duration-300 hover:scale-90;
   }
 }

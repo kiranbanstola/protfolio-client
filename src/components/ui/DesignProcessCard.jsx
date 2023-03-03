@@ -1,17 +1,9 @@
-const DesignProcessCard = ({
-  designNumber,
-  designTitle,
-  designDescription,
-}) => {
+const DesignProcessCard = ({ step, designDescription }) => {
   return (
-    <section className="flex flex-col p-[16px]">
-      <span className="label-1-low text-secondary-main">{designNumber}</span>
-      <hr className="my-[8px]" />
-      <span className="flex heading-2-m text-neutral-900">{designTitle}</span>
-      <span className="body-2-r text-neutral-600 text-justify">
-        {designDescription}
-      </span>
-    </section>
+    <div class="relative rounded-[16px] bg-neutral-50 p-[32px] gap-[8px]">
+      <div className="text-brand-main heading-three">{step}</div>
+      {designDescription}
+    </div>
   );
 };
 
