@@ -10,6 +10,8 @@ import homestay from "../../assets/image/work/homestay.png";
 import homestayLogo from "../../assets/image/work/homestayLogo.png";
 import everestbuzz from "../../assets/image/work/everestbuzz.png";
 import everestbuzzLogo from "../../assets/image/work/everestbuzzLogo.png";
+import meropadhai from "../../assets/image/work/meropadhai.png";
+import meropadhaiLogo from "../../assets/image/work/meropadhaiLogo.png";
 
 const WorkPage = () => {
   return (
@@ -28,6 +30,15 @@ const WorkPage = () => {
         </div>
       </div>
       <div className="flex flex-col gap-[24px]">
+        {/* <WorkDone
+          projectName="West Valley Clinic"
+          projectDescription=" Turn this IMPOSSIBLE to POSSIBLE with us because,padhai सम्भव छ!"
+          workList="UI/UX Design"
+          projectLogo={meropadhaiLogo}
+          projectImage={meropadhai}
+          alt="West Valley Home Page"
+          projectLink="https://westvalleyclinics.com/"
+        /> */}
         <WorkDone
           projectName="Everest Buzz"
           projectDescription="Everestbuzz is the best source for trekking and travel information in Nepal."

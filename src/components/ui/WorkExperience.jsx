@@ -8,7 +8,7 @@ const WorkExperience = ({
   workAddress,
 }) => {
   return (
-    <div className="flex flex-col w-full gap-[16px] card-24">
+    <div className="flex flex-col w-full gap-[16px] card-24 p-[24px]">
       <div className="flex justify-between items-center">
         <div className="flex flex-row gap-[16px] items-center">
           <img

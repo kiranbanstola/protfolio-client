@@ -12,7 +12,7 @@ const WorkDone = ({
 }) => {
   return (
     <a href={projectLink} target="_blank" rel="noreferrer">
-      <div className="flex flex-col md:flex-row gap-[8px] card hoverstate md:items-center ">
+      <div className="flex flex-col md:flex-row gap-[8px] card-24 hoverstate md:items-center ">
         <div className="flex flex-col p-[24px] gap-[24px]">
           <img
             src={projectLogo}
