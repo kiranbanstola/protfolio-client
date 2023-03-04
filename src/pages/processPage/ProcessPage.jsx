@@ -1,5 +1,5 @@
 import PageView from "../../components/pageView/PageView";
-import line from "../../assets/image/process/line.svg";
+import line from "../../assets/svg/line.svg";
 
 const ProcessPage = () => {
   return (
@@ -14,7 +14,7 @@ const ProcessPage = () => {
         <img
           src={line}
           alt="line"
-          className="absolute top-[420px] left-1/2 transform -translate-x-1/2 -translate-y-1/2   "
+          className="absolute top-[400px] invisible md:visible left-1/2 transform -translate-x-1/2 -translate-y-1/2   "
         />
         <div className="flex flex-row z-1">
           {/* Image */}
@@ -47,7 +47,7 @@ const ProcessPage = () => {
           <div className="w-full rounded-[16px] bg-neutral-50 p-[32px] gap-[8px]">
             <div className="text-brand-main heading-three">Step 3</div>
             After gaining a good understanding of the project and audience, I
-            create rough drafts called of <b>Wireframes</b> and
+            create rough drafts called of <b>Wireframes</b> and{" "}
             <b>Prototypes</b> to test the design and get feedback.
           </div>
         </div>

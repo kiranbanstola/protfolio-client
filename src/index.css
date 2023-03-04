@@ -70,17 +70,14 @@
 
   /*card details*/
   .card-24{
-    @apply bg-neutral-0 border-[1.25px] border-neutral-200 p-[24px] rounded-[24px]
+    @apply bg-neutral-0 border-[1.25px] border-neutral-200  rounded-[24px]
     hover:bg-neutral-50 hover:shadow-sm
   }
   .card-16{
-    @apply bg-neutral-0 border-[1.25px] border-neutral-200 p-[16px] rounded-[16px]
+    @apply bg-neutral-0 border-[1.25px] border-neutral-200  rounded-[16px]
   }
 
-  .card{
-    @apply bg-neutral-0 border-[1.25px] border-neutral-200 rounded-[24px]
-    hover:bg-neutral-50 hover:shadow-sm
-  }
+  
 
   /*Button*/
   .cta-btn {

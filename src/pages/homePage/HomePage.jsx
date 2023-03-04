@@ -17,24 +17,16 @@ const HomePage = () => {
 
   return (
     <div className="my-[160px]">
-      {/* <SEO
-        title="Homepage"
-        description="Welcome to my portfolio homepage"
-        keywords="UI Design,UX Design, Web Design, Mobile Design, User Experience,User Interface,Interaction Design,
-        Responsive Design,Wireframing,Prototyping,Design Systems,User Research,User Testing,Accessibility,UI/UX Portfolio,
-        UI/UX Process,Design Thinking,Creative Problem Solving,Design Trends,UI/UX Designer in Nepal,UI/UX designer in Pokhara,
-        Website Designer in Pokhara,Professional UIUX in Pokhara,Hire UI/UX designer"
-      /> */}
       <PageView>
         {/* Hero Section */}
         <section className=" max-w-[580px]   ">
           <span className="display-one text-neutral-800">
             <span> Hi! I am </span>
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#fd746c] to-[#ffd89b] ">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#FFA723] via-[#EC394B] to-[#FB3CCC] ">
               Kiran,
             </span>
             <br />
-            <span className="bg-clip-text text-transparent bg-gradient-to-r  from-[#ffd89b]  to-[#fd746c]">
+            <span className="bg-clip-text text-transparent bg-gradient-to-l  from-[#FFA723] via-[#EC394B] to-[#FB3CCC]">
               Product Designer
             </span>
             <span> based on Nepal.</span>

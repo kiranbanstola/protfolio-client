@@ -7,6 +7,7 @@ import { IconBrandFigma, IconBrandLinkedin, IconEqual } from "@tabler/icons";
 import logo from "../../assets/image/logo.png";
 import headerData from "./headerData";
 import NavDrawer from "../navDrawer/NavDrawer.jsx";
+// import Button from "../ui/Button";
 
 const socialLinks = [
   {
@@ -73,6 +74,13 @@ const Header = () => {
               ))}
             </div>
             <div className="flex items-center space-x-5">
+              {/* <a
+                href="https://read.cv/kiranbanstola"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Button type="borderbutton">Resume</Button>
+              </a> */}
               {socialLinks.map((link) => {
                 const Icon = link.icon;
                 return (
