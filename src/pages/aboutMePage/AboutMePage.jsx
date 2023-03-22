@@ -8,7 +8,6 @@ import NotDesigningSection from "../../components/section/NotDesigningSection";
 const AboutMePage = () => {
   return (
     <PageView>
-      {/* <div></div> */}
       {/* <NepalTime /> */}
       <AboutMeSection />
       <NotDesigningSection />
