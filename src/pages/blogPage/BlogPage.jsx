@@ -17,12 +17,9 @@ const BlogPage = () => {
       </div>
       <div className="grid grid-rows gap-[48px]">
         <BlogCard
-          // blogLink="https://medium.com/@kiranbanstola/building-a-strong-brand-identity-with-a-design-system-51a72e40ca05"
           chiplabelList={["ChatGPT"]}
           blogTitle="Unleashing the Potential of ChatGPT in Your UI/UX Design Workflow"
-          blogDate="Coming Soon..."
-          // blogRead="3 min Read"
-          // blogDescription="Design system as the name tells, it is the set of components and pattern that is used to maintain the system design consistency."
+          buttonLabel="Comming Soon..."
         />
         <BlogCard
           blogLink="https://medium.com/@kiranbanstola/building-a-strong-brand-identity-with-a-design-system-51a72e40ca05"
@@ -31,6 +28,7 @@ const BlogPage = () => {
           blogDate="31 Dec, 2022"
           blogRead="3 min Read"
           blogDescription="Design system as the name tells, it is the set of components and pattern that is used to maintain the system design consistency."
+          buttonLabel="Read full Article"
         />
       </div>
     </PageView>

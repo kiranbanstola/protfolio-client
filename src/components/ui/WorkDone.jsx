@@ -1,4 +1,4 @@
-import Button from "./Button";
+import MyButton from "./MyButton";
 
 const WorkDone = ({
   projectLogo,
@@ -23,13 +23,13 @@ const WorkDone = ({
           <p className="text-neutral-600 body-three">{workList}</p>
           <p className="text-neutral-600 body-two">{projectDescription}</p>
           <span>
-            <Button type="ghostbutton">View Project</Button>
+            <MyButton type="ghostbutton">View Project</MyButton>
           </span>
         </div>
         <img
           src={projectImage}
           alt={projectImagealt}
-          className=" max-h-[375px]  aspect-[32/25] "
+          className=" max-w-[768px] md:max-w-[480px]  aspect-[32/25] "
         />
       </div>
     </a>

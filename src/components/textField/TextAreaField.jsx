@@ -1,4 +1,4 @@
-const Textarea = ({ inputName, header, placeHolder }) => {
+const TextAreaField = ({ inputName, header, placeHolder }) => {
   return (
     <div className="flex flex-col gap-[8px]">
       <label className="text-neutral-800 body-one font-bold">{header}</label>
@@ -19,4 +19,4 @@ const Textarea = ({ inputName, header, placeHolder }) => {
   );
 };
 
-export default Textarea;
+export default TextAreaField;

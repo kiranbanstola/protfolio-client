@@ -4,10 +4,9 @@ import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import emailjs from "@emailjs/browser";
 import { IconCircleCheck } from "@tabler/icons";
-import Text from "../../components/textField/Text";
-import Textarea from "../../components/textField/Textarea";
-import Button from "../../components/ui/Button";
-import illustrationimage from "../../assets/image/contact/illustrationimage.png";
+import InputField from "../../components/textField/InputField";
+import TextAreaField from "../../components/textField/TextAreaField";
+import MyButton from "../../components/ui/MyButton";
 
 const ContactPage = () => {
   const form = useRef();
@@ -41,62 +40,61 @@ const ContactPage = () => {
         <section className=" flex flex-col gap-[32px]">
           <span>
             <span className="text-brand-main caption-one">Contact.</span>
-            <p className="heading-one text-neutral-800">
+            <div className="heading-one text-neutral-800">
               Have a Cool idea in Mind?
-            </p>
-            <span className=" text-center md:text-left  justify-start body-one text-neutral-600">
-              <p>
+            </div>
+            <span className=" flex flex-col text-center md:text-left  justify-start body-one text-neutral-600 gap-[48px]">
+              <div>
                 I'm always happy to hear about exciting opportunities, join in
                 interesting conversations, and build valuable connections. Let's
-                connect! Alternatively, you can email me at
-              </p>
-              <p
-                onClick={() =>
-                  (window.location = "mailto:work@kiranbanstola.com")
-                }
-                className="cursor-pointer text-secondary-main"
-              >
-                <u>work@kiranbanstola.com</u>
-              </p>
+                connect!
+              </div>
+              <div>
+                If you don't want to fill up this form, simply send me an{" "}
+                <span
+                  onClick={() =>
+                    (window.location = "mailto:banstolakiran11@gmail.com")
+                  }
+                  className=" hover:animated-underline"
+                >
+                  email.
+                </span>
+              </div>
             </span>
-          </span>
-          <span>
-            <img src={illustrationimage} alt="" className="aspect-[2/1]" />
           </span>
         </section>
         <section className=" w-full md:max-w-[520px]  border-[1px] border-neutral-300 p-[24px] rounded-[8px] shadow-sm">
           <form name="contactform" ref={form} onSubmit={sendEmail}>
             <div className="flex flex-col gap-[16px]">
-              <Text
+              <InputField
+                type="text"
                 inputName="user_name"
-                header="Hi Kiran, I am..."
-                inputType="text"
-                placeHolder="Your Name"
+                header="Your name"
+                placeHolder="Enter your name"
+              />
+              <InputField
+                type="email"
+                InputField="from_email"
+                header="You email address"
+                placeHolder="eg. you@example.com"
               />
 
-              <Text
+              <InputField
+                type="text"
                 inputName="about"
                 header="I'd like to talk to you regarding..."
-                inputType="textarea"
-                placeHolder="Subject"
+                placeHolder="eg. Interface Design"
               />
 
-              <Textarea
+              <TextAreaField
                 inputName="message"
-                header="My Message is..."
-                placeHolder="Your Message"
-              />
-
-              <Text
-                inputName="from_email"
-                header="You can response me through..."
-                inputType="email"
-                placeHolder="Your Email"
+                header="Your Message to me..."
+                placeHolder="Write the message"
               />
 
               <div className="mt-[16px]">
                 <button type="submit">
-                  <Button type="primarybutton">Send Email</Button>
+                  <MyButton type="primarybutton">Send Email</MyButton>
                   <ToastContainer
                     bodyClassName="text-neutral-600"
                     position="top-right"

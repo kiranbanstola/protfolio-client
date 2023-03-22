@@ -29,6 +29,23 @@
   src: url("/public/Sofia Pro/Sofia Pro ExtraLight.otf");
 }
 
+@layer utilities {
+    .masonry-3-col {
+      column-count: 3;
+    }
+    .masonry-2-col {
+      column-count: 2;
+
+    }
+    .masonry-1-col {
+      column-count: 1;
+
+    }
+    .break-inside {
+      break-inside: avoid;
+  }
+}
+
 @layer components {
   /*Font*/
   .display-one {
@@ -57,15 +74,19 @@
     @apply font-spmedium text-[14px] md:text-[16px];
   }
   .caption-one {
-    @apply font-splight text-[14px]  leading-[150%] tracking-[0.02em] uppercase;
+    @apply font-splight text-[14px] leading-[150%] tracking-[0.02em] uppercase;
   }
   .caption-two {
-    @apply font-splight text-[12px]  leading-[150%] tracking-[0.05em];
+    @apply font-splight text-[12px] leading-[150%] tracking-[0.05em];
   }
 
   /*Animation Typw*/
   .hoverstate{
-    @apply hover:scale-105 transition ease-in-out delay-150 duration-700
+    @apply hover:scale-105 transition ease-in-out duration-[600ms]
+  }
+
+  .texthover{
+    @apply underline decoration-solid decoration-[gradient-one] underline-offset-1 decoration-[2px]
   }
 
   /*card details*/
@@ -75,6 +96,12 @@
   }
   .card-16{
     @apply bg-neutral-0 border-[1.25px] border-neutral-200  rounded-[16px]
+    hover:bg-neutral-50 hover:shadow-sm
+  }
+
+  /*Background nav abr blor*/
+  .nav-bg{
+    @apply fixed top-0 left-0 right-0 z-10 backdrop-blur-[120px] bg-neutral-0/10
   }
 
   
@@ -96,4 +123,20 @@
     @apply px-[24px] py-[16px] border-[2px] rounded-[12px] button-text
       text-neutral-800   hover:bg-neutral-50 hover:text-neutral-900
   }
+
+  .gradiant-one{
+    @apply bg-clip-text  text-transparent bg-gradient-to-r from-[#f9d423]/60  to-[#ff4e50]/100
+  }
+  .gradiant-two{
+    @apply bg-clip-text  text-transparent bg-gradient-to-l from-[#adf1e0] via-[#8075ff]/50  to-[#ff7171]/80 
+  }
+
+  .text-shadow{
+    @apply inset 0 -.5em 0 0 #3cffd0;
+  }
+
+
+  
+
+  
 }

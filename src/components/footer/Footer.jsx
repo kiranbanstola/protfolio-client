@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
-import Button from "../../components/ui/Button";
+import MyButton from "../../components/ui/MyButton";
 import logo from "../../assets/image/logo.png";
 
 import { IconCopyright } from "@tabler/icons";
@@ -37,17 +37,13 @@ const Footer = () => {
     <div className=" bg-neutral-50 mt-[75px] ">
       <PageView className="pt-[120px] px-[20px]  py-[25px]">
         {/* Contact Me Setion */}
-        <section className="flex flex-col bg-brand-light text-brand-main rounded-[32px] justify-items-center text-center py-[56px] gap-[8px]">
+        <section className="flex flex-col bg-brand-light text-brand-main rounded-[32px] justify-items-center text-center px-[16px] py-[48px] gap-[8px]">
           <span className="caption-one">GOT AN IDEA?</span>
           <h1 className="heading-two">Let's Build the Product Together.</h1>
           <span className="mt-[16px]">
-            <Button
-              type="borderbutton"
-              // icon={<IconMessageChatbot stroke={1.5} />}
-              onClick={() => navigate("/contact")}
-            >
+            <MyButton type="borderbutton" onClick={() => navigate("/contact")}>
               Get in Touch
-            </Button>
+            </MyButton>
           </span>
         </section>
 

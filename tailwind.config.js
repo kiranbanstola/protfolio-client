@@ -33,6 +33,10 @@ module.exports = {
         spthin: ["Sofia-Pro-Thin", "sans-serif"],
       },
     },
+    backgroundSize: {
+      1: "0%",
+      100: "100%",
+    },
   },
   plugins: [],
 };
