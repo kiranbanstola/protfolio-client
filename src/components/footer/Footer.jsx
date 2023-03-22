@@ -1,5 +1,4 @@
-import { useNavigate } from "react-router-dom";
-import { Link } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import MyButton from "../../components/ui/MyButton";
 import logo from "../../assets/image/logo.png";
 

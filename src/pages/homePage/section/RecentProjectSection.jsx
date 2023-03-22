@@ -4,9 +4,11 @@ import homestayLogo from "../../../assets/image/work/homestayLogo.png";
 import everestbuzz from "../../../assets/image/work/everestbuzz.png";
 import everestbuzzLogo from "../../../assets/image/work/everestbuzzLogo.png";
 import MyButton from "../../../components/ui/MyButton";
-import { Navigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 const RecentProjectSection = () => {
+  const navigate = useNavigate();
+
   return (
     <section className=" w-full  my-[160px] ">
       <div className="text-left pt-[64px] ">
@@ -38,7 +40,7 @@ const RecentProjectSection = () => {
         </div>
       </div>
       <span className=" flex justify-center mt-[48px]">
-        <MyButton type="borderbutton" onClick={() => Navigate("/works")}>
+        <MyButton type="borderbutton" onClick={() => navigate("/works")}>
           Explore More...
         </MyButton>
       </span>
