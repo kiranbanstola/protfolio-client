@@ -1,8 +1,10 @@
-import { Navigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
+
 import BlogCard from "../../../components/ui/BlogCard";
 import MyButton from "../../../components/ui/MyButton";
 
 const BlogSection = () => {
+  const navigate = useNavigate();
   return (
     <section className=" w-full  my-[160px] ">
       <div className="text-left pt-[64px] ">
@@ -26,7 +28,7 @@ const BlogSection = () => {
       </div>
 
       <div className=" flex justify-center mt-[48px]">
-        <MyButton type="borderbutton" onClick={() => Navigate("/blogs")}>
+        <MyButton type="borderbutton" onClick={() => navigate("/blogs")}>
           Explore More blogs...
         </MyButton>
       </div>
