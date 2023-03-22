@@ -3,28 +3,27 @@ import { Link, useLocation } from "react-router-dom";
 import cn from "classnames";
 import useWindowSize from "../../utils/useWindowSize";
 import PageView from "../pageView/PageView";
-import { IconBrandFigma, IconBrandLinkedin, IconEqual } from "@tabler/icons";
+import { IconEqual } from "@tabler/icons";
 import logo from "../../assets/image/logo.png";
 import headerData from "./headerData";
 import NavDrawer from "../navDrawer/NavDrawer.jsx";
-// import Button from "../ui/Button";
 
-const socialLinks = [
-  {
-    icon: IconBrandLinkedin,
-    link: "https://www.linkedin.com/in/kiranbanstola",
-  },
-  { icon: IconBrandFigma, link: "https://www.figma.com/@kiranbanstola" },
-];
+// const socialLinks = [
+//   {
+//     icon: IconBrandLinkedin,
+//     link: "https://www.linkedin.com/in/kiranbanstola",
+//   },
+//   { icon: IconBrandFigma, link: "https://www.figma.com/@kiranbanstola" },
+// ];
 
 const Header = () => {
   const { pathname } = useLocation();
   const { width } = useWindowSize();
   const [isNavDrawerOpened, setIsNavDrawerOpened] = useState(false);
 
-  const handleLinkVisit = (link) => {
-    window.open(link);
-  };
+  // const handleLinkVisit = (link) => {
+  //   window.open(link);
+  // };
   if (width < 786) {
     return (
       <>
@@ -53,7 +52,7 @@ const Header = () => {
   return (
     <div className="py-[32px]">
       <PageView>
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between  ">
           <Link to="/">
             <img src={logo} alt="logo" className="h-[48px] aspect-auto" />
           </Link>
@@ -74,14 +73,16 @@ const Header = () => {
               ))}
             </div>
             <div className="flex items-center space-x-5">
-              {/* <a
-                href="https://read.cv/kiranbanstola"
-                target="_blank"
-                rel="noreferrer"
+              <Link
+                to="/contact"
+                className="caption-two text-brand-main font-spmedium hover:texthover
+
+              "
               >
-                <Button type="borderbutton">Resume</Button>
-              </a> */}
-              {socialLinks.map((link) => {
+                Let's Talk
+              </Link>
+
+              {/* {socialLinks.map((link) => {
                 const Icon = link.icon;
                 return (
                   <div
@@ -91,8 +92,7 @@ const Header = () => {
                   >
                     <Icon size={24} />
                   </div>
-                );
-              })}
+                ); */}
             </div>
           </div>
         </div>

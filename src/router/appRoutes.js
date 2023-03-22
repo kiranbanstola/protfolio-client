@@ -5,7 +5,7 @@ import WorkPage from "../pages/workPage/WorkPage";
 import BlogPage from "../pages/blogPage/BlogPage";
 import ContactPage from "../pages/contactPage/ContactPage";
 import CasestudyPage from "../pages/workPage/casestudyPage/CasestudyPage";
-import Shop from "../pages/shopPage/Shop";
+import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
 
 const appRoutes = [
   {
@@ -37,10 +37,10 @@ const appRoutes = [
   },
 
   {
-    id: "shop",
-    path: "/shop",
+    id: "resources",
+    path: "/resources",
     exact: true,
-    component: Shop,
+    component: ResourcesPage,
   },
 
   {

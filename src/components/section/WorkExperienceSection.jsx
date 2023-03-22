@@ -10,7 +10,7 @@ const WorkExpereinceSection = () => {
         <span className="text-brand-main caption-one ">Experience.</span>
         <p className="heading-one text-neutral-800">Professional Experience</p>
       </div>
-      <div className="flex flex-col md:flex-row items-center gap-[56px] lg:justify-between">
+      <div className="flex flex-col md:flex-row items-top gap-[56px] lg:justify-between">
         <div className="text-center md:text-left justify-start body-one text-neutral-600">
           During my work experience, I had the opportunity to work with small
           and large groups of people, where I learnt many things from the bottom

@@ -1,8 +1,9 @@
-const Text = ({ inputName, header, inputType, placeHolder }) => {
+const InputField = ({ inputName, header, type, placeHolder }) => {
   return (
     <div className="flex flex-col gap-[8px]">
       <label className="text-neutral-800 body-one font-bold">{header}</label>
       <input
+        type={type}
         name={inputName}
         placeholder={placeHolder}
         className="
@@ -18,4 +19,4 @@ const Text = ({ inputName, header, inputType, placeHolder }) => {
   );
 };
 
-export default Text;
+export default InputField;

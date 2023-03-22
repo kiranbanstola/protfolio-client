@@ -19,7 +19,7 @@ function getClassName(type) {
   }
 }
 
-const Button = ({
+const MyButton = ({
   type = "primarybutton",
   icon = null,
   children,
@@ -41,4 +41,4 @@ const Button = ({
   );
 };
 
-export default Button;
+export default MyButton;
