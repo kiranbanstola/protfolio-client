@@ -10,8 +10,8 @@ const HomePage = () => {
       <PageView>
         <HeroSection />
         <RecentProjectSection />
-        <BlogSection />
         <ReviewSection />
+        <BlogSection />
       </PageView>
     </div>
   );

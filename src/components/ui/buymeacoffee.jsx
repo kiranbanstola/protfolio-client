@@ -1,18 +1,24 @@
-import React from "react";
 import coffee from "../../assets/svg/buymeacoffee.svg";
 
-const Buymeacoffee = () => {
+const Buymeacoffee = ({ label }) => {
   return (
-    <a
-      href="https://www.buymeacoffee.com/kiranbanstola"
-      target="_blank"
-      rel="noreferrer"
-    >
-      <div className="flex flex-row gap-[8px] px-[24px] py-[16px] bg-brand-main text-neutral-0 rounded-[12px] button-text ">
-        <img src={coffee} alt="Buy me a Coffee" />
-        Buy me a Coffee
+    <div className="flex text-center flex-col md:flex-row md:text-left justify-between items-center p-[12px] gap-[16px] card-16 rounded-full  ">
+      <div className="flex flex-row gap-[8px]">
+        <div className=" text-neutral-800 body-one ml-[16px]">{label}</div>
       </div>
-    </a>
+      <a
+        href="https://www.buymeacoffee.com/kiranbanstola"
+        target="_blank"
+        rel="noreferrer"
+      >
+        <div className="flex flex-row gap-[8px] px-[16px] py-[12px] border-[1px] bg-brand-main rounded-full">
+          <img src={coffee} alt="Buy me a Coffee" />
+          <div className=" text-neutral-0 cookiefont text-[20px]">
+            Buy me a Coffee
+          </div>
+        </div>
+      </a>
+    </div>
   );
 };
 

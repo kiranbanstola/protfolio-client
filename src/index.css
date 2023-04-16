@@ -2,6 +2,8 @@
 @tailwind components;
 @tailwind utilities;
 
+
+
 /*Font Face  */
 
 @font-face {
@@ -74,10 +76,14 @@
     @apply font-spmedium text-[14px] md:text-[16px];
   }
   .caption-one {
-    @apply font-splight text-[14px] leading-[150%] tracking-[0.02em] uppercase;
+    @apply font-spthin text-[14px] leading-[150%] tracking-[0.02em] uppercase;
   }
   .caption-two {
-    @apply font-splight text-[12px] leading-[150%] tracking-[0.05em];
+    @apply font-spthin text-[12px] leading-[150%] tracking-[0.05em];
+  }
+  .cookiefont{
+    font-family: "Cookie", cursive;
+  
   }
 
   /*Animation Typw*/

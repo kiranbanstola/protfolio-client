@@ -11,17 +11,20 @@ const ReviewSection = () => {
 
         <div className=" mt-[40px] masonry-1-col sm:masonry-2-col md:masonry-3-col ">
           <ReviewCard
+            name="Jakuubkoo"
+            country="Czech Republic"
+            review="This is really amazing work, cheap price, fast service, Kiran Banstola is very friendly and understand everything what I wanted and ofcourse done it."
+            // link=" "
+          />
+          <ReviewCard
             name="Fiverr Client"
             country="Australia"
             review="I had recently designed my portfolio with Kiran and was
                   impressed by his understanding of UI/UX principles and attention to
                   detail. His work showed a wide range of design talents as well as the
-                  ability to create attractive, functional designs. Kiran clearly enjoys
-                  his work and wants to deliver the best outcomes for his clients. I
-                  highly recommended Kiran for any UI/UX design."
+                  ability to create attractive, functional designs. Highly recommended Kiran for any UI/UX design."
             link="https://www.fiverr.com/kiranbanstola?public_mode=true"
           />
-
           <ReviewCard
             name="Upwork Client"
             country="Australia"

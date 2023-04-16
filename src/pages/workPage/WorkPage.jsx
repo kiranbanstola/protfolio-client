@@ -12,8 +12,8 @@ import everestbuzz from "../../assets/image/work/everestbuzz.png";
 import everestbuzzLogo from "../../assets/image/work/everestbuzzLogo.png";
 import meropadhai from "../../assets/image/work/meropadhai.png";
 import meropadhaiLogo from "../../assets/image/work/meropadhaiLogo.png";
-import sizan from "../../assets/image/work/sizanportfolio.png";
-import sizanLogo from "../../assets/image/work/sizanportfolioLogo.png";
+// import sizan from "../../assets/image/work/sizanportfolio.png";
+// import sizanLogo from "../../assets/image/work/sizanportfolioLogo.png";
 
 const WorkPage = () => {
   return (
@@ -32,7 +32,7 @@ const WorkPage = () => {
         </div>
       </div>
       <div className="flex flex-col gap-[24px]">
-        <WorkDone
+        {/* <WorkDone
           projectName="Sizan Rana"
           projectDescription=" Portfolio Design for a Software Design."
           workList="UI/UX Design · Website Design"
@@ -40,10 +40,10 @@ const WorkPage = () => {
           projectImage={sizan}
           alt="Sizan Rana Homepage"
           projectLink="https://sizanrana.com"
-        />
+        /> */}
         <WorkDone
           projectName="Mero Padhai"
-          projectDescription=" Turn this IMPOSSIBLE to POSSIBLE with us because,padhai सम्भव छ!"
+          projectDescription=" Turn this IMPOSSIBLE to POSSIBLE with us because, padhai सम्भव छ!"
           workList="UI/UX Design"
           projectLogo={meropadhaiLogo}
           projectImage={meropadhai}

@@ -1,18 +1,15 @@
 import PageView from "../../components/pageView/PageView";
 import AboutMeSection from "../../components/section/AboutMeSection";
-import ToolUsedSection from "../../components/section/ToolUsedSection";
 import WorkExpereinceSection from "../../components/section/WorkExperienceSection";
-import NotDesigningSection from "../../components/section/NotDesigningSection";
-// import NepalTime from "../../components/ui/NepalTime";
+import ThinksILikeSection from "../../components/section/ThinksILikeSection";
 
 const AboutMePage = () => {
   return (
     <PageView>
-      {/* <NepalTime /> */}
       <AboutMeSection />
-      <NotDesigningSection />
       <WorkExpereinceSection />
-      <ToolUsedSection />
+      <ThinksILikeSection />
+      {/* <ToolUsedSection /> */}
     </PageView>
   );
 };

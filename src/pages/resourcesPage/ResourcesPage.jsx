@@ -2,6 +2,7 @@ import PageView from "../../components/pageView/PageView";
 import ResourcesCard from "../../components/ui/ResourcesCard";
 import loginmobile from "../../assets/image/shop/loginmobile.png";
 import iphone14screen from "../../assets/image/shop/iphone14mockup.png";
+import Buymeacoffee from "../../components/ui/buymeacoffee";
 
 const ResourcesPage = () => {
   return (
@@ -12,11 +13,11 @@ const ResourcesPage = () => {
         <span className="flex gap-[16px] heading-one text-neutral-800">
           Get Resources Helpful for you
         </span>
-        <div className=" text-center md:text-left  justify-start body-one text-neutral-600">
+        <div className=" text-center md:text-left justify-start body-one text-neutral-600">
           Sharing the files that will be helpful for you.
         </div>
       </div>
-      <div className="grid grid-rows  sm:grid-cols-2 lg:grid-cols-3 gap-[24px]">
+      <div className="grid grid-rows sm:grid-cols-2 lg:grid-cols-3  gap-[24px]">
         <ResourcesCard
           imglink={iphone14screen}
           imgalt="iphone 14 mockup"
@@ -29,8 +30,11 @@ const ResourcesPage = () => {
           imgalt="Login Screen for Mobile"
           title="Figma Design for login screen in mobile"
           productlink="https://www.figma.com/community/file/1123832309722458855"
-          download="1.6k"
+          download="1.7k"
         />
+      </div>
+      <div className="mt-[32px]">
+        <Buymeacoffee label="Like the resources? You can support me." />
       </div>
     </PageView>
   );
