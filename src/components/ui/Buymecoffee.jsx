@@ -1,8 +1,8 @@
 import coffee from "../../assets/svg/buymeacoffee.svg";
 
-const Buymeacoffee = ({ label }) => {
+const Buymecoffee = ({ label }) => {
   return (
-    <div className="flex text-center flex-col md:flex-row md:text-left justify-between items-center p-[12px] gap-[16px] card-16 rounded-full  ">
+    <div className="flex text-center flex-col md:flex-row md:text-left justify-between items-center p-[12px] gap-[16px] card-16 rounded-full">
       <div className="flex flex-row gap-[8px]">
         <div className=" text-neutral-800 body-one ml-[16px]">{label}</div>
       </div>
@@ -22,4 +22,4 @@ const Buymeacoffee = ({ label }) => {
   );
 };
 
-export default Buymeacoffee;
+export default Buymecoffee;
