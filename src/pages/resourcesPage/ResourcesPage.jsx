@@ -2,8 +2,7 @@ import PageView from "../../components/pageView/PageView";
 import ResourcesCard from "../../components/ui/ResourcesCard";
 import loginmobile from "../../assets/image/shop/loginmobile.png";
 import iphone14screen from "../../assets/image/shop/iphone14mockup.png";
-// import Buymeacoffee from "../../components/ui/Buymeacoffee";
-import coffee from "../../assets/svg/buymeacoffee.svg";
+import Buymeacoffee from "../../components/ui/Buymeacoffee";
 
 const ResourcesPage = () => {
   return (
@@ -35,24 +34,7 @@ const ResourcesPage = () => {
         />
       </div>
       <div className="mt-[32px]">
-        <div className="flex text-center flex-col md:flex-row md:text-left justify-between items-center p-[12px] gap-[16px] card-16 rounded-full  ">
-          <div className="flex flex-row gap-[8px]">
-            <div className=" text-neutral-800 body-one ml-[16px]">Heloo</div>
-          </div>
-          <a
-            href="https://www.buymeacoffee.com/kiranbanstola"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <div className="flex flex-row gap-[8px] px-[16px] py-[12px] border-[1px] bg-brand-main rounded-full">
-              <img src={coffee} alt="Buy me a Coffee" />
-              <div className=" text-neutral-0 cookiefont text-[20px]">
-                Buy me a Coffee
-              </div>
-            </div>
-          </a>
-        </div>
-        {/* <Buymeacoffee label="Like the resources? You can support me." /> */}
+        <Buymeacoffee label="Like the resources? You can support me." />
       </div>
     </PageView>
   );
