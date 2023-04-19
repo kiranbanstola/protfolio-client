@@ -3,6 +3,7 @@ import HeroSection from "./section/HeroSection";
 import RecentProjectSection from "./section/RecentProjectSection";
 import BlogSection from "./section/BlogSection";
 import ReviewSection from "./section/ReviewSection";
+import FactSection from "./section/FactSection";
 
 const HomePage = () => {
   return (
@@ -12,6 +13,7 @@ const HomePage = () => {
         <RecentProjectSection />
         <ReviewSection />
         <BlogSection />
+        <FactSection />
       </PageView>
     </div>
   );

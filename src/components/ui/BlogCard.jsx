@@ -1,4 +1,4 @@
-import { IconExternalLink } from "@tabler/icons";
+import { IconExternalLink } from "@tabler/icons-react";
 import MyButton from "./MyButton";
 import Chip from "./Chip";
 

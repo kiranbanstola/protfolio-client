@@ -3,7 +3,7 @@ import { useEffect, useRef } from "react";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import emailjs from "@emailjs/browser";
-import { IconCircleCheck } from "@tabler/icons";
+import { IconCircleCheck } from "@tabler/icons-react";
 import InputField from "../../components/textField/InputField";
 import TextAreaField from "../../components/textField/TextAreaField";
 import MyButton from "../../components/ui/MyButton";

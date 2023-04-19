@@ -4,7 +4,7 @@ import Footer from "../components/footer/Footer";
 import appRoutes from "./appRoutes";
 import { useEffect, useState } from "react";
 import ScrollToTop from "./scroll-to-top";
-import { IconChevronUp } from "@tabler/icons";
+import { IconChevronUp } from "@tabler/icons-react";
 const scrolltoTop = () => {
   document.body.scrollTop = 0;
   document.documentElement.scrollTop = 0;

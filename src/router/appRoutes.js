@@ -6,6 +6,7 @@ import BlogPage from "../pages/blogPage/BlogPage";
 import ContactPage from "../pages/contactPage/ContactPage";
 import CasestudyPage from "../pages/workPage/casestudyPage/CasestudyPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
+import NowPage from "../pages/nowPage/NowPage";
 
 const appRoutes = [
   {
@@ -48,6 +49,12 @@ const appRoutes = [
     path: "/blogs",
     exact: true,
     component: BlogPage,
+  },
+  {
+    id: "now",
+    path: "/now",
+    exact: true,
+    component: NowPage,
   },
 
   {

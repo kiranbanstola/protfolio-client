@@ -17,6 +17,12 @@ const ReviewSection = () => {
             // link=" "
           />
           <ReviewCard
+            name="Upwork Client"
+            country="Australia"
+            review="High quality work, fast turnaround and great communication. Highly recommended."
+            link="https://www.upwork.com/freelancers/~014e14af4f0d472369"
+          />
+          <ReviewCard
             name="Fiverr Client"
             country="Australia"
             review="I had recently designed my portfolio with Kiran and was
@@ -24,12 +30,6 @@ const ReviewSection = () => {
                   detail. His work showed a wide range of design talents as well as the
                   ability to create attractive, functional designs. Highly recommended Kiran for any UI/UX design."
             link="https://www.fiverr.com/kiranbanstola?public_mode=true"
-          />
-          <ReviewCard
-            name="Upwork Client"
-            country="Australia"
-            review="High quality work, fast turnaround and great communication. Highly recommended."
-            link="https://www.upwork.com/freelancers/~014e14af4f0d472369"
           />
         </div>
       </div>

@@ -2,7 +2,7 @@ import { useNavigate, Link } from "react-router-dom";
 import MyButton from "../../components/ui/MyButton";
 import logo from "../../assets/image/logo.png";
 
-import { IconCopyright } from "@tabler/icons";
+import { IconCopyright } from "@tabler/icons-react";
 import PageView from "../pageView/PageView";
 
 const followLinks = [

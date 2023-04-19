@@ -1,5 +1,5 @@
 import TiltComponent from "../../components/card/TiltComponent";
-import profile from "../../assets/image/about/aboutMe/profile.png";
+import profile from "../../assets/image/about/aboutMe/profilenew.jpg";
 
 const AboutMeSection = () => {
   return (
@@ -19,6 +19,7 @@ const AboutMeSection = () => {
           cross-functional teams to bring projects to life.
         </div>
         <div className="md:w-5/12">
+          {/* <TiltComponent imageUrl={profile} alt="Kiran Bantola Image" /> */}
           <TiltComponent imageUrl={profile} alt="Kiran Bantola Image" />
         </div>
       </div>

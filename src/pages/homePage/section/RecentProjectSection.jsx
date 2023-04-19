@@ -1,8 +1,8 @@
 import WorkDone from "../../../components/ui/WorkDone";
-import homestay from "../../../assets/image/work/homestay.png";
-import homestayLogo from "../../../assets/image/work/homestayLogo.png";
 import everestbuzz from "../../../assets/image/work/everestbuzz.png";
 import everestbuzzLogo from "../../../assets/image/work/everestbuzzLogo.png";
+import meropadhai from "../../../assets/image/work/meropadhai.png";
+import meropadhaiLogo from "../../../assets/image/work/meropadhaiLogo.png";
 import MyButton from "../../../components/ui/MyButton";
 import { useNavigate } from "react-router-dom";
 
@@ -20,6 +20,15 @@ const RecentProjectSection = () => {
         </span>
         <div className="flex flex-col my-[48px] gap-[16px]">
           <WorkDone
+            projectName="Mero Padhai"
+            projectDescription=" Turn this IMPOSSIBLE to POSSIBLE with us because, padhai सम्भव छ!"
+            workList="UI/UX Design"
+            projectLogo={meropadhaiLogo}
+            projectImage={meropadhai}
+            alt="West Valley Home Page"
+            projectLink="https://meropadhai.com/"
+          />
+          <WorkDone
             projectName="Everest Buzz"
             projectDescription="Everestbuzz is the best source for trekking and travel information in Nepal."
             workList="UI Design · UX Research · Documentation"
@@ -27,15 +36,6 @@ const RecentProjectSection = () => {
             projectImage={everestbuzz}
             alt="everest buzz Home Page"
             projectLink="https://everestbuzz.com/"
-          />
-          <WorkDone
-            projectName="Mero Homestay"
-            workList="UI Design · Research "
-            projectDescription="MeroHomestay provides all the information you need to find the perfect homestay for your next trip."
-            projectLogo={homestayLogo}
-            projectImage={homestay}
-            alt="Homestay Home Page"
-            projectLink="https://merohomestay.com/"
           />
         </div>
       </div>

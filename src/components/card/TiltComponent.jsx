@@ -9,8 +9,8 @@ const TiltComponent = ({ imageUrl, alt }) => {
       perspective={1000}
       gyroscope={true}
     >
-      <div className=" p-4 rounded-xl shadow max-w-full ">
-        <img src={imageUrl} alt="" className="rounded-2xl " />
+      <div className=" p-[16px] rounded-[16px] shadow max-w-full ">
+        <img src={imageUrl} alt="" className="rounded-[16px] " />
       </div>
     </Tilt>
   );

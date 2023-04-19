@@ -1,4 +1,4 @@
-import { IconDownload } from "@tabler/icons";
+import { IconDownload } from "@tabler/icons-react";
 
 const ResourcesCard = ({ productlink, imglink, imgalt, title, download }) => {
   return (

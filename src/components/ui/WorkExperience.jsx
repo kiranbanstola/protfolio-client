@@ -31,7 +31,7 @@ const WorkExperience = ({
       </div>
 
       <div className="flex flex-col  justify-between">
-        <div className="body-one font-psbold text-neutral-800">{position}</div>
+        <div className="body-one font-spbold text-neutral-800">{position}</div>
         <div className=" body-two text-neutral-600">{workTime}</div>
       </div>
     </div>

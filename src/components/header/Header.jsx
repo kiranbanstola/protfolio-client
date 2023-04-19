@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import cn from "classnames";
 import useWindowSize from "../../utils/useWindowSize";
 import PageView from "../pageView/PageView";
-import { IconEqual } from "@tabler/icons";
+import { IconEqual } from "@tabler/icons-react";
 import logo from "../../assets/image/logo.png";
 import headerData from "./headerData";
 import NavDrawer from "../navDrawer/NavDrawer.jsx";

@@ -1,6 +1,6 @@
 import "react-modern-drawer/dist/index.css";
 import { Link } from "react-router-dom";
-import { IconBrandFigma, IconBrandLinkedin, IconX } from "@tabler/icons";
+import { IconBrandFigma, IconBrandLinkedin, IconX } from "@tabler/icons-react";
 import Drawer from "react-modern-drawer";
 import cn from "classnames";
 import headerData from "../header/headerData";

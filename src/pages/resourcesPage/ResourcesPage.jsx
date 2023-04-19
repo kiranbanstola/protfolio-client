@@ -2,7 +2,7 @@ import PageView from "../../components/pageView/PageView";
 import ResourcesCard from "../../components/ui/ResourcesCard";
 import loginmobile from "../../assets/image/shop/loginmobile.png";
 import iphone14screen from "../../assets/image/shop/iphone14mockup.png";
-import Buymeacoffee from "../../components/ui/buymeacoffee";
+import Buymeacoffee from "../../components/ui/Buymeacoffee";
 
 const ResourcesPage = () => {
   return (

@@ -55,7 +55,7 @@
   }
 
   .heading-one {
-    @apply font-spbold text-[28px] md:text-[40px];
+    @apply font-spbold text-[28px] md:text-[32px];
   }
   .heading-two {
     @apply font-spbold text-[24px];
@@ -136,6 +136,8 @@
   .gradiant-two{
     @apply bg-clip-text  text-transparent bg-gradient-to-l from-[#adf1e0] via-[#8075ff]/50  to-[#ff7171]/80 
   }
+
+
 
   .text-shadow{
     @apply inset 0 -.5em 0 0 #3cffd0;
