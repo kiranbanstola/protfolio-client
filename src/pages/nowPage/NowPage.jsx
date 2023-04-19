@@ -38,12 +38,6 @@ const NowPage = () => {
             />
           </span>
         </div>
-        {/* Reading Section */}
-        <div>
-          <p className="heading-two text-neutral-800">Reading</p>
-          {/* Currently Reading */}
-          <span className=" mt-[24px] ml-0 mx-auto ">Hello</span>
-        </div>
       </section>
     </PageView>
   );
