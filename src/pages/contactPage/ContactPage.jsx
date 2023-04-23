@@ -1,5 +1,5 @@
 import PageView from "../../components/pageView/PageView";
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import emailjs from "@emailjs/browser";
@@ -28,42 +28,35 @@ const ContactPage = () => {
       });
   };
 
-  useEffect(() => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
-  }, []);
   return (
     <PageView>
-      <section className="grid row-auto md:grid-cols-2 gap-10 lg:justify-between md:flex-row my-[140px]">
-        <section className=" flex flex-col gap-[32px]">
-          <span>
-            <span className="text-brand-main caption-one">Contact.</span>
-            <div className="heading-one text-neutral-800">
-              Have a Cool idea in Mind?
+      <section className="flex flex-col md:flex-row gap-[24px]  my-[140px]">
+        <section className=" w-full flex flex-col gap-[24px]">
+          <span className="text-brand-main caption-one">Contact.</span>
+          <div className="heading-one text-neutral-800">
+            Have a Cool idea in Mind?
+          </div>
+          <span className=" flex flex-col text-center md:text-left  justify-start body-one text-neutral-600 gap-[48px]">
+            <div>
+              I'm always happy to hear about exciting opportunities, join in
+              interesting conversations, and build valuable connections. Let's
+              connect!
             </div>
-            <span className=" flex flex-col text-center md:text-left  justify-start body-one text-neutral-600 gap-[48px]">
-              <div>
-                I'm always happy to hear about exciting opportunities, join in
-                interesting conversations, and build valuable connections. Let's
-                connect!
-              </div>
-              <div>
-                If you don't want to fill up this form, simply send me an{" "}
-                <span
-                  onClick={() =>
-                    (window.location = "mailto:banstolakiran11@gmail.com")
-                  }
-                  className=" hover:animated-underline"
-                >
-                  email.
-                </span>
-              </div>
-            </span>
+            <div>
+              If you don't want to fill up this form, simply send me an{" "}
+              <a
+                href="mailto:banstolakiran11@gmail.com"
+                target="_blank"
+                rel="noreferrer"
+                className="underline text-brand-main"
+              >
+                {" "}
+                email.
+              </a>
+            </div>
           </span>
         </section>
-        <section className=" w-full md:max-w-[520px]  border-[1px] border-neutral-300 p-[24px] rounded-[8px] shadow-sm">
+        <section className=" w-full md:max-w-[920px]  border-[1px] border-neutral-300 p-[24px] rounded-[8px] shadow-sm">
           <form name="contactform" ref={form} onSubmit={sendEmail}>
             <div className="flex flex-col gap-[16px]">
               <InputField

@@ -1,5 +1,5 @@
 import PageView from "../../components/pageView/PageView";
-import Buymecoffee from "../../components/ui/Buymecoffee";
+// import Buymecoffee from "../../components/ui/Buymecoffee";
 import ResourcesCard from "../../components/ui/ResourcesCard";
 import loginmobile from "../../assets/image/shop/loginmobile.png";
 import iphone14screen from "../../assets/image/shop/iphone14mockup.png";
@@ -33,9 +33,9 @@ const ResourcesPage = () => {
           download="1.7k"
         />
       </div>
-      <div className="mt-[32px]">
+      {/* <div className="mt-[32px]">
         <Buymecoffee label="Like the resources? You can support me." />
-      </div>
+      </div> */}
     </PageView>
   );
 };
