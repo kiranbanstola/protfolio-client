@@ -12,8 +12,7 @@ import everestbuzz from "../../assets/image/work/everestbuzz.png";
 import everestbuzzLogo from "../../assets/image/work/everestbuzzLogo.png";
 import meropadhai from "../../assets/image/work/meropadhai.png";
 import meropadhaiLogo from "../../assets/image/work/meropadhaiLogo.png";
-// import sizan from "../../assets/image/work/sizanportfolio.png";
-// import sizanLogo from "../../assets/image/work/sizanportfolioLogo.png";
+import CaseStudyCard from "../../components/ui/CaseStudyCard";
 
 const WorkPage = () => {
   return (
@@ -32,15 +31,10 @@ const WorkPage = () => {
         </div>
       </div>
       <div className="flex flex-col gap-[24px]">
-        {/* <WorkDone
-          projectName="Sizan Rana"
-          projectDescription=" Portfolio Design for a Software Design."
-          workList="UI/UX Design · Website Design"
-          projectLogo={sizanLogo}
-          projectImage={sizan}
-          alt="Sizan Rana Homepage"
-          projectLink="https://sizanrana.com"
-        /> */}
+        {/* Sainty components */}
+        <CaseStudyCard />
+
+        {/* Project Card */}
         <WorkDone
           projectName="Mero Padhai"
           projectDescription=" Turn this IMPOSSIBLE to POSSIBLE with us because, padhai सम्भव छ!"
@@ -49,6 +43,7 @@ const WorkPage = () => {
           projectImage={meropadhai}
           alt="West Valley Home Page"
           projectLink="https://meropadhai.com/"
+          buttonlabel="View Project"
         />
         <WorkDone
           projectName="Everest Buzz"
@@ -58,6 +53,7 @@ const WorkPage = () => {
           projectImage={everestbuzz}
           alt="everest buzz Home Page"
           projectLink="https://everestbuzz.com/"
+          buttonlabel="View Project"
         />
         <WorkDone
           projectName="Mero Homestay"
@@ -67,6 +63,7 @@ const WorkPage = () => {
           projectImage={homestay}
           alt="Homestay Home Page"
           projectLink="https://merohomestay.com/"
+          buttonlabel="View Project"
         />
         <WorkDone
           projectName="TrippyBug"
@@ -78,6 +75,7 @@ const WorkPage = () => {
           projectImage={trippybug}
           alt="TrippyBug Home Page"
           projectLink="https://www.trippybug.com/"
+          buttonlabel="View Project"
         />
         <WorkDone
           projectName="Book Lifter"
@@ -89,8 +87,8 @@ const WorkPage = () => {
           projectImage={booklifter}
           alt="Book Lifter Logo"
           projectLink="https://booklifter.com/"
+          buttonlabel="View Project"
         />
-
         <WorkDone
           projectName="RestroX"
           workList=" 
@@ -101,9 +99,8 @@ const WorkPage = () => {
           projectImage={restroX}
           alt="RestroX Screen"
           projectLink="https://www.restrox.co/"
+          buttonlabel="View Project"
         />
-
-        <span></span>
       </div>
     </PageView>
   );

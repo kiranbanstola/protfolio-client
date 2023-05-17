@@ -27,6 +27,7 @@ const RecentProjectSection = () => {
             projectImage={meropadhai}
             alt="West Valley Home Page"
             projectLink="https://meropadhai.com/"
+            buttonlabel="View Project"
           />
           <WorkDone
             projectName="Everest Buzz"
@@ -36,6 +37,7 @@ const RecentProjectSection = () => {
             projectImage={everestbuzz}
             alt="everest buzz Home Page"
             projectLink="https://everestbuzz.com/"
+            buttonlabel="View Project"
           />
         </div>
       </div>

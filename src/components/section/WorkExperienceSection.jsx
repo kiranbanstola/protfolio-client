@@ -18,6 +18,14 @@ const WorkExpereinceSection = () => {
         </div>
         <div className="flex flex-col w-full gap-[24px] ">
           <WorkExperience
+            companyLogo={upwork}
+            companyName="Upwork"
+            position="UI/UX Designer"
+            companyLink="https://www.upwork.com/freelancers/~014e14af4f0d472369"
+            jobType="Freelance"
+            workTime="Jan 2021 - Current"
+          />
+          <WorkExperience
             companyLogo={clinchtech}
             companyName="Clinch Tech"
             companyLink="https://www.clinchtech.net/"
@@ -25,14 +33,6 @@ const WorkExpereinceSection = () => {
             jobType="Full-Time"
             workTime="Nov 2022 - Current"
             workAddress="Pokhara, Nepal"
-          />
-          <WorkExperience
-            companyLogo={upwork}
-            companyName="Upwork"
-            position="UI/UX Designer"
-            companyLink="https://www.upwork.com/freelancers/~014e14af4f0d472369"
-            jobType="Freelance"
-            workTime="Jan 2021 - Current"
           />
 
           <WorkExperience

@@ -4,9 +4,9 @@ import ProcessPage from "../pages/processPage/ProcessPage";
 import WorkPage from "../pages/workPage/WorkPage";
 import BlogPage from "../pages/blogPage/BlogPage";
 import ContactPage from "../pages/contactPage/ContactPage";
-import CasestudyPage from "../pages/workPage/casestudyPage/CasestudyPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
 import NowPage from "../pages/nowPage/NowPage";
+import PostDetails from "../pages/workPage/PostDetails";
 
 const appRoutes = [
   {
@@ -66,9 +66,9 @@ const appRoutes = [
 
   {
     id: "casestudy",
-    path: "/casestudy",
+    path: "/:slug",
     exact: true,
-    component: CasestudyPage,
+    component: PostDetails,
   },
 ];
 

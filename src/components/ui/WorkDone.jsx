@@ -9,6 +9,7 @@ const WorkDone = ({
   projectImagealt,
   projectDescription,
   projectLink,
+  buttonlabel,
 }) => {
   return (
     <a href={projectLink} target="_blank" rel="noreferrer">
@@ -23,7 +24,7 @@ const WorkDone = ({
           <p className="text-neutral-600 body-three">{workList}</p>
           <p className="text-neutral-600 body-two">{projectDescription}</p>
           <span>
-            <MyButton type="ghostbutton">View Project</MyButton>
+            <MyButton type="ghostbutton">{buttonlabel}</MyButton>
           </span>
         </div>
         <img
