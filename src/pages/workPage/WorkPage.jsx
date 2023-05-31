@@ -13,23 +13,20 @@ import everestbuzzLogo from "../../assets/image/work/everestbuzzLogo.png";
 import meropadhai from "../../assets/image/work/meropadhai.png";
 import meropadhaiLogo from "../../assets/image/work/meropadhaiLogo.png";
 import CaseStudyCard from "../../components/ui/CaseStudyCard";
+import SectionTitle from "../../components/ui/SectionTitle";
 
 const WorkPage = () => {
   return (
     <PageView>
       {/* About Me Section */}
-      <div className="text-left py-[64px]  ">
-        <span className="text-brand-main caption-one ">Work.</span>
-        <br />
-        <span className="flex gap-[16px] heading-one text-neutral-800">
-          Project I have Done
-        </span>
-        <div className=" text-center md:text-left justify-start body-one text-neutral-600">
-          During my work experience, I had the opportunity to work with small
-          and large groups of people, where I learnt many things from the bottom
-          up.
-        </div>
-      </div>
+
+      <SectionTitle
+        title="Project I have Done"
+        description="During my work experience, I had the opportunity to work with small
+      and large groups of people, where I learnt many things from the bottom
+      up."
+      />
+
       <div className="flex flex-col gap-[24px]">
         {/* Sainty components */}
         <CaseStudyCard />

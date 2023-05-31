@@ -7,6 +7,7 @@ import ContactPage from "../pages/contactPage/ContactPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
 import NowPage from "../pages/nowPage/NowPage";
 import PostDetails from "../pages/workPage/PostDetails";
+import ResumePage from "../pages/aboutMePage/resumePage/ResumePage";
 
 const appRoutes = [
   {
@@ -69,6 +70,13 @@ const appRoutes = [
     path: "/:slug",
     exact: true,
     component: PostDetails,
+  },
+
+  {
+    id: "resume",
+    path: "/resume",
+    exact: true,
+    component: ResumePage,
   },
 ];
 

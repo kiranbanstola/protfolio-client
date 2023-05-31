@@ -32,15 +32,14 @@ const ContactPage = () => {
     <PageView>
       <section className="flex flex-col md:flex-row gap-[24px]  my-[140px]">
         <section className=" w-full flex flex-col gap-[24px]">
-          <span className="text-brand-main caption-one">Contact.</span>
           <div className="heading-one text-neutral-800">
             Have a Cool idea in Mind?
           </div>
           <span className=" flex flex-col text-center md:text-left  justify-start body-one text-neutral-600 gap-[48px]">
             <div>
-              I'm always happy to hear about exciting opportunities, join in
-              interesting conversations, and build valuable connections. Let's
-              connect!
+              I'm open to freelance opportunities or remote position. Also feel
+              free to reach out if you need a hand on your project. I'd would
+              love to help.
             </div>
             <div>
               If you don't want to fill up this form, simply send me an{" "}
@@ -85,21 +84,21 @@ const ContactPage = () => {
                 placeHolder="Write the message"
               />
 
-              <div className="mt-[16px]">
-                <button type="submit">
-                  <MyButton type="primarybutton">Send Email</MyButton>
-                  <ToastContainer
-                    bodyClassName="text-neutral-600"
-                    position="top-right"
-                    autoClose={4000}
-                    hideProgressBar={false}
-                    closeOnClick
-                    draggable
-                    limit={1}
-                    theme="light"
-                  />
-                </button>
-              </div>
+              <button type="submit" className=" mt-[16px]">
+                <MyButton type="primarybutton" className="w-full">
+                  Send Email
+                </MyButton>
+                <ToastContainer
+                  bodyClassName="text-neutral-600"
+                  position="top-right"
+                  autoClose={4000}
+                  hideProgressBar={false}
+                  closeOnClick
+                  draggable
+                  limit={1}
+                  theme="light"
+                />
+              </button>
             </div>
           </form>
         </section>

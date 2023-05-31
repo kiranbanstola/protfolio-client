@@ -1,26 +1,24 @@
 import PageView from "../../components/pageView/PageView";
 import BlogCard from "../../components/ui/BlogCard";
+import SectionTitle from "../../components/ui/SectionTitle";
 
 const BlogPage = () => {
   return (
     <PageView>
-      <div className="text-left py-[64px]  ">
-        <span className="text-brand-main caption-one ">Blog.</span>
-        <br />
-        <span className="flex gap-[16px] heading-one text-neutal-800">
-          Read My Blogs
-        </span>
-        <div className=" text-center md:text-left  justify-start body-one text-neutral-600">
-          Exploring and sharing my thoughts, insights, and tutorials on design,
-          development, case studies, and personal experiences through writing.
-        </div>
-      </div>
+      <SectionTitle
+        title="Read My Blogs"
+        description="Exploring and sharing my thoughts, insights, and tutorials on design,
+      development, case studies, and personal experiences through writing."
+      />
+
       <div className="grid grid-rows gap-[48px]">
-        <BlogCard
+        {/* <BlogCard
           chiplabelList={["ChatGPT"]}
           blogTitle="Unleashing the Potential of ChatGPT in Your UI/UX Design Workflow"
-          buttonLabel="Comming Soon..."
-        />
+          buttonLabel="Coming Soon"
+
+          
+        /> */}
         <BlogCard
           blogLink="https://medium.com/@kiranbanstola/building-a-strong-brand-identity-with-a-design-system-51a72e40ca05"
           chiplabelList={["Design System"]}

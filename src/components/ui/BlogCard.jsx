@@ -1,4 +1,4 @@
-import { IconExternalLink } from "@tabler/icons-react";
+
 import MyButton from "./MyButton";
 import Chip from "./Chip";
 
@@ -25,9 +25,11 @@ const BlogCard = ({
         </span>
         <span className="body-two text-neutral-600">{blogDescription}</span>
         <span>
+
+          
           <MyButton
-            type="ghostbutton"
-            icon={<IconExternalLink size={14} stroke={2} />}
+            type="secondarybutton"
+            
           >
             {buttonLabel}
           </MyButton>

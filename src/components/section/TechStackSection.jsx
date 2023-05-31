@@ -15,10 +15,7 @@ const TechStackSection = () => {
   return (
     <PageView>
       <div className="text-left py-[64px] ">
-        <span className="text-brand-main caption-one ">Tech Stack.</span>
-        <p className="heading-one text-neutral-800">
-          Technology I Use for Designing.
-        </p>
+        <p className="heading-one text-neutral-800">Teck Stacks.</p>
       </div>
       <div className="grid md:grid-cols-2 grid-cols-1 gap-[32px]">
         <TechStackCard

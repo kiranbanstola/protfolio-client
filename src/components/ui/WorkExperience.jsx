@@ -5,7 +5,6 @@ const WorkExperience = ({
   position,
   jobType,
   workTime,
-  workAddress,
 }) => {
   return (
     <div className="flex flex-col w-full gap-[16px] card-24 p-[24px]">

@@ -40,7 +40,7 @@ const Footer = () => {
           <span className="caption-one">GOT AN IDEA?</span>
           <h1 className="heading-two">Let's Build the Product Together.</h1>
           <span className="mt-[16px]">
-            <MyButton type="borderbutton" onClick={() => navigate("/contact")}>
+            <MyButton type="ctabutton" onClick={() => navigate("/contact")}>
               Get in Touch
             </MyButton>
           </span>
@@ -66,7 +66,7 @@ const Footer = () => {
         <hr />
 
         {/* Copyright */}
-        <section className="mt-[24px] ">
+        <section className="mt-[24px] mb-[96px] ">
           <span className="flex justify-between  ">
             <div>
               <Link to="/">

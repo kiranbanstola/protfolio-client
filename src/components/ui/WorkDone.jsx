@@ -24,7 +24,7 @@ const WorkDone = ({
           <p className="text-neutral-600 body-three">{workList}</p>
           <p className="text-neutral-600 body-two">{projectDescription}</p>
           <span>
-            <MyButton type="ghostbutton">{buttonlabel}</MyButton>
+            <MyButton type="secondarybutton">{buttonlabel}</MyButton>
           </span>
         </div>
         <img

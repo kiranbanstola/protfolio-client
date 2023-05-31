@@ -2,8 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-
-
 /*Font Face  */
 
 @font-face {
@@ -13,6 +11,10 @@
 @font-face {
   font-family: "Sofia-Pro-Bold";
   src: url("/public/Sofia Pro/Sofia Pro Bold.otf");
+}
+@font-face {
+  font-family: "Averta-Bold";
+  src: url("/public/Averta/Averta Bold.woff2");
 }
 @font-face {
   font-family: "Sofia-Pro-Medium";
@@ -32,36 +34,34 @@
 }
 
 @layer utilities {
-    .masonry-3-col {
-      column-count: 3;
-    }
-    .masonry-2-col {
-      column-count: 2;
-
-    }
-    .masonry-1-col {
-      column-count: 1;
-
-    }
-    .break-inside {
-      break-inside: avoid;
+  .masonry-3-col {
+    column-count: 3;
+  }
+  .masonry-2-col {
+    column-count: 2;
+  }
+  .masonry-1-col {
+    column-count: 1;
+  }
+  .break-inside {
+    break-inside: avoid;
   }
 }
 
 @layer components {
   /*Font*/
   .display-one {
-    @apply font-spblack text-[32px] lg:text-[48px] leading-[150%] ;
+    @apply font-abold font-black text-[32px] lg:text-[48px] leading-[150%];
   }
 
   .heading-one {
-    @apply font-spbold text-[28px] md:text-[32px];
+    @apply font-abold text-[28px] md:text-[32px];
   }
   .heading-two {
-    @apply font-spbold text-[24px];
+    @apply font-abold text-[24px];
   }
   .heading-three {
-    @apply font-spbold text-[20px];
+    @apply font-abold text-[20px];
   }
   .body-one {
     @apply font-spregular text-[16px] leading-[175%];
@@ -76,75 +76,65 @@
     @apply font-spmedium text-[14px] md:text-[16px];
   }
   .caption-one {
-    @apply font-spthin text-[14px] leading-[150%] tracking-[0.02em] uppercase;
+    @apply font-splight text-[14px] leading-[150%] tracking-[0.02em] uppercase;
   }
   .caption-two {
-    @apply font-spthin text-[12px] leading-[150%] tracking-[0.05em];
+    @apply font-splight text-[12px] leading-[150%] tracking-[0.05em];
   }
-  .cookiefont{
+  .cookiefont {
     font-family: "Cookie", cursive;
-  
   }
 
   /*Animation Typw*/
-  .hoverstate{
-    @apply hover:scale-105 transition ease-in-out duration-[600ms]
+  .hoverstate {
+    @apply hover:scale-105 transition ease-in-out duration-[600ms];
   }
 
-  .texthover{
-    @apply underline decoration-solid decoration-[gradient-one] underline-offset-1 decoration-[2px]
+  .texthover {
+    @apply underline decoration-solid decoration-[gradient-one] underline-offset-1 decoration-[2px];
   }
 
   /*card details*/
-  .card-24{
+  .card-24 {
     @apply bg-neutral-0 border-[1.25px] border-neutral-200  rounded-[24px]
-    hover:bg-neutral-50 hover:shadow-sm
+    hover:bg-neutral-50 hover:shadow-sm;
   }
-  .card-16{
+  .card-16 {
     @apply bg-neutral-0 border-[1.25px] border-neutral-200  rounded-[16px]
-    hover:bg-neutral-50 hover:shadow-sm
+    hover:bg-neutral-50 hover:shadow-sm;
   }
 
   /*Background nav abr blor*/
-  .nav-bg{
-    @apply fixed top-0 left-0 right-0 z-10 backdrop-blur-[120px] bg-neutral-0/10
+  .nav-bg {
+    @apply fixed top-0 left-0 right-0 z-10 backdrop-blur-[120px] bg-neutral-0/10;
   }
-
-  
 
   /*Button*/
   .cta-btn {
-    @apply px-[24px] py-[16px] button-text rounded-[12px]
-     bg-brand-main text-neutral-100 hover:bg-brand-dark  
+    @apply px-[24px] py-[16px] button-text rounded-[12px] button-text
+     bg-brand-main text-neutral-50 hover:bg-brand-dark;
   }
-  .border-btn {
+  .primary-btn {
+    @apply px-[24px] py-[16px] button-text rounded-[12px] button-text
+     bg-neutral-800 text-neutral-100 hover:bg-neutral-700;
+  }
+  .secondary-btn {
     @apply px-[24px] py-[16px] border-[2px] rounded-[12px] button-text
-     border-brand-main text-brand-main  hover:bg-brand-main hover:text-neutral-100
+     border-neutral-800  text-neutral-800 hover:text-neutral-0  hover:bg-neutral-800;
   }
-  .ghost-btn {
-    @apply px-[24px] py-[16px] border-[2px] rounded-[12px] button-text
-     border-neutral-300 text-neutral-800 bg-neutral-0  hover:bg-neutral-100 hover:text-neutral-900
-  }
-  .text-btn {
-    @apply px-[24px] py-[16px] border-[2px] rounded-[12px] button-text
-      text-neutral-800   hover:bg-neutral-50 hover:text-neutral-900
+  .tertiary-btn {
+    @apply px-[24px] py-[16px] button-text
+      text-neutral-800 hover:bg-neutral-50 underline;
   }
 
-  .gradiant-one{
-    @apply bg-clip-text  text-transparent bg-gradient-to-r from-[#f9d423]/60  to-[#ff4e50]/100
+  .gradiant-one {
+    @apply bg-clip-text  text-transparent bg-gradient-to-r from-[#f9d423]/60  to-[#ff4e50]/100;
   }
-  .gradiant-two{
-    @apply bg-clip-text  text-transparent bg-gradient-to-l from-[#adf1e0] via-[#8075ff]/50  to-[#ff7171]/80 
+  .gradiant-two {
+    @apply bg-clip-text  text-transparent bg-gradient-to-l from-[#adf1e0] via-[#8075ff]/50  to-[#ff7171]/80;
   }
 
-
-
-  .text-shadow{
+  .text-shadow {
     @apply inset 0 -.5em 0 0 #3cffd0;
   }
-
-
-  
-
-  
 }

@@ -2,17 +2,17 @@ import cn from "classnames";
 
 function getClassName(type) {
   switch (type) {
-    case "primarybutton":
+    case "ctabutton":
       return "cta-btn";
 
-    case "borderbutton":
-      return "border-btn";
+    case "primarybutton":
+      return "primary-btn";
 
-    case "ghostbutton":
-      return "ghost-btn";
+    case "secondarybutton":
+      return "secondary-btn";
 
-    case "textbutton":
-      return "text-btn";
+    case "tertiarybutton":
+      return "tertiary-btn";
 
     default:
       return "";
@@ -20,7 +20,7 @@ function getClassName(type) {
 }
 
 const MyButton = ({
-  type = "primarybutton",
+  type = "ctabutton",
   icon = null,
   children,
   className = "",

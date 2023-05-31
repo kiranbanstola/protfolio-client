@@ -6,8 +6,8 @@ module.exports = {
       colors: {
         brand: {
           main: "#EB2151",
-          light: "#FCE8ED",
-          dark: "#80283C",
+          light: "#ffe3e6",
+          dark: "#c50b3b",
         },
 
         neutral: {
@@ -27,6 +27,7 @@ module.exports = {
       fontFamily: {
         spblack: ["Sofia-Pro-Black", "sans-serif"],
         spbold: ["Sofia-Pro-Bold", "sans-serif"],
+        abold: ["Averta-Bold", "sans-serif"],
         spmedium: ["Sofia-Pro-Medium", "sans-serif"],
         spregular: ["Sofia-Pro-Regular", "sans-serif"],
         splight: ["Sofia-Pro-Light", "sans-serif"],

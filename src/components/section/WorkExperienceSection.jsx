@@ -7,7 +7,6 @@ const WorkExpereinceSection = () => {
   return (
     <div>
       <div className="text-left py-[64px] ">
-        <span className="text-brand-main caption-one ">Experience.</span>
         <p className="heading-one text-neutral-800">Professional Experience</p>
       </div>
       <div className="flex flex-col md:flex-row items-top gap-[56px] lg:justify-between">

@@ -53,7 +53,7 @@ const CaseStudyCard = () => {
                     {post.description}
                   </p>
                   <span>
-                    <MyButton type="ghostbutton">View Case Study</MyButton>
+                    <MyButton type="secondarybutton">View Case Study</MyButton>
                   </span>
                 </div>
                 <img

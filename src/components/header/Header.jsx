@@ -3,27 +3,16 @@ import { Link, useLocation } from "react-router-dom";
 import cn from "classnames";
 import useWindowSize from "../../utils/useWindowSize";
 import PageView from "../pageView/PageView";
-import { IconEqual } from "@tabler/icons-react";
+import { IconBaselineDensityMedium } from "@tabler/icons-react";
 import logo from "../../assets/image/logo.png";
 import headerData from "./headerData";
 import NavDrawer from "../navDrawer/NavDrawer.jsx";
-
-// const socialLinks = [
-//   {
-//     icon: IconBrandLinkedin,
-//     link: "https://www.linkedin.com/in/kiranbanstola",
-//   },
-//   { icon: IconBrandFigma, link: "https://www.figma.com/@kiranbanstola" },
-// ];
 
 const Header = () => {
   const { pathname } = useLocation();
   const { width } = useWindowSize();
   const [isNavDrawerOpened, setIsNavDrawerOpened] = useState(false);
 
-  // const handleLinkVisit = (link) => {
-  //   window.open(link);
-  // };
   if (width < 786) {
     return (
       <>
@@ -32,7 +21,7 @@ const Header = () => {
             <Link to="/">
               <img src={logo} alt="logo" className="h-16" />
             </Link>
-            <IconEqual
+            <IconBaselineDensityMedium
               size={25}
               className="cursor-pointer"
               onClick={() => setIsNavDrawerOpened((state) => !state)}
@@ -62,8 +51,8 @@ const Header = () => {
                 <Link
                   key={header.id}
                   to={header.link}
-                  className={cn("hover:text-brand-main caption-two", {
-                    "text-brand-main border-b-[2px] border-brand-main ":
+                  className={cn("hover:text-neutral-900 caption-two", {
+                    "text-neutral-900 border-b-[2px] border-neutral-900 ":
                       header.link === pathname,
                     "text-neutral-500": header.link !== pathname,
                   })}
@@ -81,18 +70,6 @@ const Header = () => {
               >
                 Let's Talk
               </Link>
-
-              {/* {socialLinks.map((link) => {
-                const Icon = link.icon;
-                return (
-                  <div
-                    onClick={() => handleLinkVisit(link.link)}
-                    className="cursor-pointer"
-                    key={link.link}
-                  >
-                    <Icon size={24} />
-                  </div>
-                ); */}
             </div>
           </div>
         </div>
