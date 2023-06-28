@@ -45,32 +45,26 @@ const Header = () => {
           <Link to="/">
             <img src={logo} alt="logo" className="h-[48px] aspect-auto" />
           </Link>
-          <div className="flex items-center space-x-[32px]">
-            <div className="flex items-center space-x-10">
-              {headerData.map((header) => (
-                <Link
-                  key={header.id}
-                  to={header.link}
-                  className={cn("hover:text-neutral-900 caption-two", {
-                    "text-neutral-900 border-b-[2px] border-neutral-900 ":
-                      header.link === pathname,
-                    "text-neutral-500": header.link !== pathname,
-                  })}
-                >
-                  {header.title}
-                </Link>
-              ))}
-            </div>
-            <div className="flex items-center space-x-5">
+          <div className="flex items-center gap-[28px]">
+            {headerData.map((header) => (
               <Link
-                to="/contact"
-                className="caption-two text-brand-main font-spmedium hover:texthover
-
-              "
+                key={header.id}
+                to={header.link}
+                className={cn("hover:text-neutral-900 caption-two", {
+                  "text-neutral-900 border-b-[2px] border-neutral-900 ":
+                    header.link === pathname,
+                  "text-neutral-500": header.link !== pathname,
+                })}
               >
-                Let's Talk
+                {header.title}
               </Link>
-            </div>
+            ))}
+            <Link
+              to="/contact"
+              className="caption-two text-brand-main font-spmedium hover:texthover"
+            >
+              Say "Hi"
+            </Link>
           </div>
         </div>
       </PageView>

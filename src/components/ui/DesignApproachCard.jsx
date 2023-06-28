@@ -1,8 +1,8 @@
-const DesignProcessCard = ({ step, title, description }) => {
+const DesignApproachCard = ({ step, title, description }) => {
   return (
     <div className="flex flex-col gap-[24px] ">
       <p
-        className=" bg-neutral-900 text-neutral-0 hover:bg-neutral-0 hover:border-[2px] hover:text-neutral-900
+        className=" bg-neutral-900 text-neutral-0 hover:bg-neutral-800 
                     h-[64px] w-[64px] px-[16px] py-[24px] rounded-[8px] rounded-tr-[24px] 
                     heading-three"
       >
@@ -16,4 +16,4 @@ const DesignProcessCard = ({ step, title, description }) => {
   );
 };
 
-export default DesignProcessCard;
+export default DesignApproachCard;

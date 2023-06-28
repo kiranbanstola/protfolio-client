@@ -2,7 +2,7 @@ const ProblemStatement = ({ problemStatement }) => {
   return (
     <div className="justify-center mx-auto">
       <div className="flex flex-col max-w-[540px] p-[24px] card-24 gap-[8px]">
-        <div className="flex caption-one font-spbold text-neutral-800">
+        <div className="flex caption-one font-bold text-neutral-800">
           Problem
         </div>
         <div className="flex body-one text-neutral-600">

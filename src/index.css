@@ -5,14 +5,6 @@
 /*Font Face  */
 
 @font-face {
-  font-family: "Sofia-Pro-Black";
-  src: url("/public/Sofia Pro/Sofia Pro Black.otf");
-}
-@font-face {
-  font-family: "Sofia-Pro-Bold";
-  src: url("/public/Sofia Pro/Sofia Pro Bold.otf");
-}
-@font-face {
   font-family: "Averta-Bold";
   src: url("/public/Averta/Averta Bold.woff2");
 }
@@ -128,7 +120,7 @@
   }
 
   .gradiant-one {
-    @apply bg-clip-text  text-transparent bg-gradient-to-r from-[#f9d423]/60  to-[#ff4e50]/100;
+    @apply bg-clip-text  text-transparent bg-gradient-to-r from-[#8075ff]/60  to-[#adf1e0]/100;
   }
   .gradiant-two {
     @apply bg-clip-text  text-transparent bg-gradient-to-l from-[#adf1e0] via-[#8075ff]/50  to-[#ff7171]/80;

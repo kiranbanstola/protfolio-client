@@ -11,12 +11,12 @@ const NavDrawer = ({ pathname, isOpened, toggleDrawer }) => {
       open={isOpened}
       onClose={toggleDrawer}
       direction="right"
-      size="full"
+      size="100%"
       className="rounded-l-[14px]"
     >
       <div className="p-[16px]">
-        <div className="flex justify-end">
-          <IconX className="cursor-pointer" onClick={toggleDrawer} />
+        <div className="flex justify-end mt-[16px] p-[8px]">
+          <IconX size={32} onClick={toggleDrawer} />
         </div>
 
         <div className="flex flex-col gap-[48px] mt-[32px]">
@@ -24,7 +24,7 @@ const NavDrawer = ({ pathname, isOpened, toggleDrawer }) => {
             <Link
               key={item.id}
               to={item.link}
-              className={cn(" button-text text-center", {
+              className={cn(" heading-two text-center", {
                 "text-neutral-800 underline ": item.link === pathname,
                 "text-neutral-400 ": item.link !== pathname,
               })}
@@ -33,7 +33,6 @@ const NavDrawer = ({ pathname, isOpened, toggleDrawer }) => {
               {item.title}
             </Link>
           ))}
-          <div className="flex items-center justify-center gap-[48px] mt-[32px]"></div>
         </div>
       </div>
     </Drawer>

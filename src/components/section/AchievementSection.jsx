@@ -6,7 +6,7 @@ const AchievementSection = () => {
     <section>
       <SectionTitle
         title="My Achievement"
-        description="I have been working as a freelance web developer for 2 years. I have completed 10+ projects. I have worked with many clients and they are very satisfied with my work."
+        description="My achievements are showcasing commitment to excellence "
       />
     </section>
   );

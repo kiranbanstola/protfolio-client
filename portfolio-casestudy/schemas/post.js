@@ -41,29 +41,37 @@ export default defineType({
     }),
     defineField({
       name: 'mainImage',
-      title: 'Main image',
+      title: 'Card image',
       type: 'image',
       options: {
         hotspot: true,
       },
     }),
     defineField({
-      name: 'roles',
-      title: 'Roles',
+      name: 'role',
+      title: 'Role',
       type: 'array',
-      of: [{type: 'reference', to: {type: 'roles'}}],
+      of: [{type: 'reference', to: {type: 'role'}}],
     }),
     defineField({
-      name: 'tools',
-      title: 'Tools',
+      name: 'tool',
+      title: 'Tool',
       type: 'array',
-      of: [{type: 'reference', to: {type: 'tools'}}],
+      of: [{type: 'reference', to: {type: 'tool'}}],
     }),
     defineField({
       name: 'responsibility',
       title: 'Responsibility',
       type: 'array',
       of: [{type: 'reference', to: {type: 'responsibility'}}],
+    }),
+    defineField({
+      name: 'introImage',
+      title: 'Project Introduction Image',
+      type: 'image',
+      options: {
+        hotspot: true,
+      },
     }),
   ],
 

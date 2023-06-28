@@ -1,6 +1,5 @@
 import PageView from "../../components/pageView/PageView";
-import book from "../../assets/image/herosection/book.jpg";
-import CurrentlyReading from "../../components/ui/CurrentlyReading";
+import NowCard from "../../components/ui/NowCard";
 import SectionTitle from "../../components/ui/SectionTitle";
 
 const NowPage = () => {
@@ -8,24 +7,19 @@ const NowPage = () => {
     <PageView>
       <SectionTitle
         title="What I am Doing Now"
-        description="Updated on Tuesday 18th April 2023 from Pokhara, Nepal. Inspired by"
+        description="This is a now page, and if you have your own site, you should make one, too. Updated on Tuesday 28th June 2023 from Pokhara, Nepal. Inspired by"
         link="https://sive.rs/now"
         text="Derek Silvers"
       />
-      <section className=" flex flex-col gap-[64px]">
-        {/* Reading Section */}
-        <section className="flex flex-col">
-          <p className="heading-three text-neutral-800">Reading</p>
-          {/* Currently Reading */}
-          <CurrentlyReading
-            link={
-              "https://www.goodreads.com/book/show/17290807-the-design-of-everyday-things"
-            }
-            BookName="The Design of Everyday Things"
-            BookImage={book}
-          />
-        </section>
-        {/* Reading Section */}
+      <section className=" flex flex-col gap-[24px]">
+        <NowCard
+          heading="Figma New Update"
+          description="Figma recently launch new update about variable and currently I am learning to implement it and trying to make a SUDOKU using the variable feature."
+        />
+        <NowCard
+          heading="Google Figma UX Course"
+          description="I am currently in Google UX 5th Course which is creating HI-FI Prototypes in Figma. My project for this course is to create a Pet Adopting App and I amd currently working to make the Hi-Fidelity design of the app."
+        />
       </section>
     </PageView>
   );

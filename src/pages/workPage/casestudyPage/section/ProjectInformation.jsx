@@ -43,7 +43,7 @@ const ProjectInformation = ({
           <div className="flex flex-col gap-[16px] w-full ">
             {/* Roles Section  */}
             <div className="gap-[8px] flex flex-col">
-              <div className="caption-one font-spbold text-neutral-800">
+              <div className="caption-one font-bold text-neutral-800">
                 Roles
               </div>
               <div className="body-one text-neutral-600">
@@ -53,7 +53,7 @@ const ProjectInformation = ({
             </div>
             {/* Tools Used Section */}
             <div className=" gap-[8px] flex flex-col">
-              <div className="caption-one font-spbold text-neutral-800">
+              <div className="caption-one font-bold text-neutral-800">
                 Tools
               </div>
               <div className="body-one text-neutral-600">
@@ -66,7 +66,7 @@ const ProjectInformation = ({
           </div>
           {/* Responsibility Section */}
           <div className="flex flex-col gap-[8px]  w-full">
-            <div className="caption-one font-spbold text-neutral-800">
+            <div className="caption-one font-bold text-neutral-800">
               Responsibility
             </div>
             <div className="body-one text-neutral-600">

@@ -7,7 +7,7 @@ const WorkExperience = ({
   workTime,
 }) => {
   return (
-    <div className="flex flex-col w-full gap-[16px] card-24 p-[24px]">
+    <div className="flex flex-col min-w-[320px] gap-[16px] card-24 p-[24px]">
       <div className="flex justify-between items-center">
         <div className="flex flex-row gap-[16px] items-center">
           <img
@@ -30,7 +30,7 @@ const WorkExperience = ({
       </div>
 
       <div className="flex flex-col  justify-between">
-        <div className="body-one font-spbold text-neutral-800">{position}</div>
+        <div className="body-one font-bold text-neutral-800">{position}</div>
         <div className=" body-two text-neutral-600">{workTime}</div>
       </div>
     </div>

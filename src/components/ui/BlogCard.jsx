@@ -1,4 +1,3 @@
-
 import MyButton from "./MyButton";
 import Chip from "./Chip";
 
@@ -21,18 +20,11 @@ const BlogCard = ({
         </span>
         <span className="heading-three text-neutral-800  ">{blogTitle}</span>
         <span className="flex caption-two text-neutral-600 gap-[8px]">
-          <span>{blogDate}</span> <span>{blogRead}</span>
+          <span>{blogDate}</span> · <span>{blogRead}</span>
         </span>
         <span className="body-two text-neutral-600">{blogDescription}</span>
         <span>
-
-          
-          <MyButton
-            type="secondarybutton"
-            
-          >
-            {buttonLabel}
-          </MyButton>
+          <MyButton type="secondarybutton">{buttonLabel}</MyButton>
         </span>
       </section>
     </a>

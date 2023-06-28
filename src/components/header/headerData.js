@@ -6,33 +6,43 @@ const headerData = [
   },
   {
     id: 2,
-    title: "About Me",
+    title: "About",
     link: "/about",
   },
   {
     id: 3,
-    title: "My Process",
-    link: "/process",
-  },
-  {
-    id: 4,
     title: "Works",
     link: "/works",
   },
-
+  {
+    id: 4,
+    title: "Approach",
+    link: "/approach",
+  },
   {
     id: 5,
+    title: "Tech Stack",
+    link: "/techstack",
+  },
+
+  {
+    id: 6,
     title: "Now",
     link: "/now",
   },
   {
-    id: 6,
+    id: 7,
     title: "Resources",
     link: "/resources",
   },
+  {
+    id: 8,
+    title: "BookShelf",
+    link: "/bookshelf",
+  },
 
   {
-    id: 7,
+    id: 9,
     title: "Blog",
     link: "/blogs",
   },

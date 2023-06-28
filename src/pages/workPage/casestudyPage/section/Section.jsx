@@ -1,7 +1,7 @@
 const Section = ({ heading }) => {
   return (
     <div className="justify-center flex flex-col  mx-auto gap-[16px]">
-      <div className="flex caption-one font-spbold text-neutral-800">
+      <div className="flex caption-one font-bold text-neutral-800">
         {heading}
       </div>
       <div className="flex flex-col max-w-[540px] p-[24px] card-24 gap-[8px]">

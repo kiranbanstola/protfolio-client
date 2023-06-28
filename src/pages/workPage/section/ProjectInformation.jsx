@@ -1,13 +1,15 @@
 import { IconExternalLink } from "@tabler/icons-react";
+import ImageViewer from "../../../components/ui/ImageViewer";
 
 const ProjectInformation = ({
   projectName,
   projectTime,
   projectDescription,
   projectLink,
-  roles,
-  toolsUsed,
+  role,
+  tool,
   responsibility,
+  src,
 }) => {
   return (
     <div className="flex flex-col">
@@ -20,44 +22,52 @@ const ProjectInformation = ({
           <span className="body-one text-neutral-600">{projectTime}</span>
         </div>
         <a href={projectLink}>
-          <div className="p-[16px]  text-neutral-800 hover:text-neutral-600 ">
+          <div className="p-[16px] bg-neutral-50 text-neutral-800 hover:text-neutral-600 rounded-full">
             <IconExternalLink size={24} />
           </div>
         </a>
       </div>
-      <div className="flex flex-col w-full md:flex-row justify-between gap-[48px] mt-[16px]">
-        <div className="body-one text-neutral-600 w-full md:w-1/2 ">
-          {projectDescription}
+      {/* Overview, Roles, Tools, Responsibility */}
+      <div className="flex flex-col w-full md:flex-row justify-between gap-[48px] mt-[32px]">
+        <div className="gap-[8px] flex flex-col w-full md:w-1/2 ">
+          <div className="caption-one font-bold text-neutral-800">Overview</div>
+          <div className="body-one text-neutral-600">{projectDescription}</div>
         </div>
         <div className="flex flex-row w-full md:w-1/2 gap-[16px] justify-between">
           <div className="flex flex-col gap-[16px] w-full ">
             {/* Roles Section  */}
             <div className="gap-[8px] flex flex-col">
-              <div className="caption-one font-spbold text-neutral-800">
+              <div className="caption-one font-bold text-neutral-800">
                 Roles
               </div>
-              {roles.map((role) => (
+              {role.map((role) => (
                 <div className="body-one text-neutral-600">{role}</div>
               ))}
             </div>
             {/* Tools Used Section */}
             <div className=" gap-[8px] flex flex-col">
-              <div className="caption-one font-spbold text-neutral-800">
+              <div className="caption-one font-bold text-neutral-800">
                 Tools
               </div>
-              {toolsUsed.map((tool) => (
+              {tool.map((tool) => (
                 <div className="body-one text-neutral-600">{tool}</div>
               ))}
             </div>
           </div>
           {/* Responsibility Section */}
           <div className="flex flex-col gap-[8px]  w-full">
-            <div className="caption-one font-spbold text-neutral-800">
+            <div className="caption-one font-bold text-neutral-800">
               Responsibility
             </div>
-            <div className="body-one text-neutral-600">{responsibility}</div>
+            {responsibility.map((responsibility) => (
+              <div className="body-one text-neutral-600">{responsibility}</div>
+            ))}
           </div>
         </div>
+      </div>
+      {/* Intro Image */}
+      <div className="flex flex-col w-full md:flex-row justify-between gap-[48px] mt-[32px]">
+        <ImageViewer src={src} />
       </div>
     </div>
   );

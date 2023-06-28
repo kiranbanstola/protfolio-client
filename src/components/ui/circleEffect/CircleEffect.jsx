@@ -14,7 +14,7 @@ const CircleEffect = ({ imageUrl, imageClassName = "", name, rotateValue }) => {
             key={i}
             style={{ transform: `rotate(${i * rotateValue}deg)` }}
           >
-            <span className="caption-one text-neutral-600">{item}</span>
+            <span className="body-one font-thin text-brand-main">{item}</span>
           </span>
         ))}
       </p>

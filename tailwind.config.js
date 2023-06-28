@@ -25,8 +25,6 @@ module.exports = {
         },
       },
       fontFamily: {
-        spblack: ["Sofia-Pro-Black", "sans-serif"],
-        spbold: ["Sofia-Pro-Bold", "sans-serif"],
         abold: ["Averta-Bold", "sans-serif"],
         spmedium: ["Sofia-Pro-Medium", "sans-serif"],
         spregular: ["Sofia-Pro-Regular", "sans-serif"],

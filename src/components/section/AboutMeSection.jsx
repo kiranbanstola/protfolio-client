@@ -28,9 +28,17 @@ const AboutMeSection = () => {
               with cross-functional teams to bring projects to life.
             </p>
           </div>
-          {/* <MyButton type="secondarybutton" onClick={() => navigate("/resume")}>
-            View Resume
-          </MyButton> */}
+          {/* <div className="flex flex-row gap-[16px]">
+            <MyButton
+              type="secondarybutton"
+              onClick={() => navigate("/resume")}
+            >
+              View Resume
+            </MyButton>
+            <MyButton type="primarybutton" onClick={() => navigate("/contact")}>
+              Let's Connect
+            </MyButton>
+          </div> */}
         </div>
       </div>
     </PageView>

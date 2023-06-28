@@ -1,13 +1,15 @@
 import HomePage from "../pages/homePage/HomePage";
 import AboutMePage from "../pages/aboutMePage/AboutMePage";
-import ProcessPage from "../pages/processPage/ProcessPage";
+import ApproachPage from "../pages/approachPage/ApproachPage";
 import WorkPage from "../pages/workPage/WorkPage";
+import TechStackPage from "../pages/techstackPage/TechStackPage";
 import BlogPage from "../pages/blogPage/BlogPage";
 import ContactPage from "../pages/contactPage/ContactPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
 import NowPage from "../pages/nowPage/NowPage";
-import PostDetails from "../pages/workPage/PostDetails";
 import ResumePage from "../pages/aboutMePage/resumePage/ResumePage";
+import BookSelfPage from "../pages/bookselfPage/BookSelfPage";
+import PostDetails from "../pages/workPage/PostDetails";
 
 const appRoutes = [
   {
@@ -25,17 +27,24 @@ const appRoutes = [
   },
 
   {
-    id: "process",
-    path: "/process",
-    exact: true,
-    component: ProcessPage,
-  },
-
-  {
     id: "works",
     path: "/works",
     exact: true,
     component: WorkPage,
+  },
+
+  {
+    id: "approach",
+    path: "/approach",
+    exact: true,
+    component: ApproachPage,
+  },
+
+  {
+    id: "techstack",
+    path: "/techstack",
+    exact: true,
+    component: TechStackPage,
   },
 
   {
@@ -46,11 +55,19 @@ const appRoutes = [
   },
 
   {
+    id: "bookshelf",
+    path: "/bookshelf",
+    exact: true,
+    component: BookSelfPage,
+  },
+
+  {
     id: "blogs",
     path: "/blogs",
     exact: true,
     component: BlogPage,
   },
+
   {
     id: "now",
     path: "/now",

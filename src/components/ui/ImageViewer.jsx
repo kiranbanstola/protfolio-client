@@ -11,18 +11,22 @@ const ImageViewer = ({ src }) => {
     <div className="relative ">
       <img
         src={src}
-        className="hover:cursor-zoom-in"
+        alt=""
+        className={`hover:cursor-zoom-in transition ease-in-out delay-150 ${
+          fullscreen ? "hidden" : ""
+        }`}
         onClick={toggleFullscreen}
       />
       {fullscreen && (
         <div
-          className="fixed top-0 left-0 w-full h-full flex justify-center items-center z-50 "
+          className="fixed top-0 left-0 w-screen h-screen flex justify-center items-center z-50 bg-neutral-0/90 transition-opacity duration-300"
           onClick={toggleFullscreen}
           onDrag={toggleFullscreen}
         >
           <img
             src={src}
-            className="max-w-full max-h-full hover:cursor-zoom-out"
+            alt=""
+            className="max-w-full max-h-full hover:cursor-zoom-out "
           />
         </div>
       )}

@@ -1,8 +1,8 @@
 import {defineField, defineType} from 'sanity'
 
 export default defineType({
-  name: 'tools',
-  title: 'Tools',
+  name: 'tool',
+  title: 'Tool',
   type: 'document',
   fields: [
     defineField({

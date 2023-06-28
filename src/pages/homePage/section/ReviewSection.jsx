@@ -4,7 +4,10 @@ import SectionTitle from "../../../components/ui/SectionTitle";
 const ReviewSection = () => {
   return (
     <section className=" w-full  my-[120px] ">
-      <SectionTitle title="Kind words from the people who hired me." />
+      <SectionTitle
+        title="Kind words from the people who hired me."
+        description="I've had the good fortune to work with intelligent, modest, and compassionate individuals who have influenced both my professional and personal lives. Here are some endorsements from clients I've worked with"
+      />
 
       <div className=" mt-[40px] masonry-1-col sm:masonry-2-col md:masonry-3-col ">
         <ReviewCard

@@ -2,14 +2,14 @@ import PageView from "../../components/pageView/PageView";
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import client from "../../client.js";
-import HeadingImage from "./section/HeadingImage";
+// import HeadingImage from "./section/HeadingImage";
 import ProjectInformation from "./section/ProjectInformation";
-import imageUrlBuilder from "@sanity/image-url";
+// import imageUrlBuilder from "@sanity/image-url";
 
-const builder = imageUrlBuilder(client);
-function urlFor(source) {
-  return builder.image(source);
-}
+// const builder = imageUrlBuilder(client);
+// function urlFor(source) {
+//   return builder.image(source);
+// }
 
 const PostDetails = () => {
   const [casestudyDetails, setCasestudyDetails] = useState(null);
@@ -30,9 +30,15 @@ const PostDetails = () => {
           duration,
           link,
           description,
-          "roles": roles[]->title,
-          "tools": tools[]->title,
+          "role": role[]->title,
+          "tool": tool[]->title,
           "responsibility": responsibility[]->title,
+          introImage{
+            asset->{
+            _id,
+            url
+             }
+           },
        }`,
         { slug }
       )
@@ -46,15 +52,16 @@ const PostDetails = () => {
   return (
     <PageView>
       <section className=" flex flex-col mt-[80px] gap-[48px]">
-        <HeadingImage imgurl={casestudyDetails.mainImage.asset.url} />
+        {/* <HeadingImage imgurl={casestudyDetails.mainImage.asset.url} /> */}
         <ProjectInformation
           projectName={casestudyDetails.title}
           projectTime={casestudyDetails.duration}
           projectLink={casestudyDetails.link}
           projectDescription={casestudyDetails.description}
-          roles={casestudyDetails.roles}
-          toolsUsed={casestudyDetails.tools}
+          role={casestudyDetails.role}
+          tool={casestudyDetails.tool}
           responsibility={casestudyDetails.responsibility}
+          src={casestudyDetails.introImage.asset.url}
         />
       </section>
     </PageView>
