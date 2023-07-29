@@ -20,20 +20,20 @@ const ResourcesPage = () => {
           title="Resources Helpful for you"
           description="Sharing the files that will be helpful for you."
         />
-        <div className="grid grid-rows sm:grid-cols-2 lg:grid-cols-3  gap-[24px]">
+        <div className="grid grid-rows lg:grid-cols-2  gap-[24px]">
           <ResourcesCard
             imglink={iphone14screen}
             imgalt="iphone 14 mockup"
             title="iPhone 14 Mockup in Figma"
             productlink="https://www.figma.com/community/file/1156219938430013840"
-            download="2.1k"
+            download="2.3k"
           />
           <ResourcesCard
             imglink={loginmobile}
             imgalt="Login Screen for Mobile"
-            title="Figma Design for login screen in mobile"
+            title="Login screen for mobile"
             productlink="https://www.figma.com/community/file/1123832309722458855"
-            download="2.3k"
+            download="2.6k"
           />
         </div>
       </section>

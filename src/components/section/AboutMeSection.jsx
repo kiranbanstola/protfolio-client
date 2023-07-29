@@ -14,7 +14,7 @@ const AboutMeSection = () => {
         </div>
         <div className=" md:w-7/12 flex flex-col gap-[16px]">
           <p className="heading-one text-neutral-800">Hi, I am Kiran</p>
-          <div className="  text-center md:text-left body-one text-neutral-600 ">
+          <div className="  text-center md:text-left tagline text-neutral-600 ">
             <p>
               Hi there, I'm Kiran Banstola, UX designer who is passionate about
               creating designs that not only look good, but also feel good to

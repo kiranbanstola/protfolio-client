@@ -1,12 +1,13 @@
 import "./MouseHover.css";
+import profilepic from "../../../assets/image/herosection/pp.png";
 
 const MouseHover = () => {
   return (
     <div>
-      <div class="figma-cursor-2">
+      <div class="figma-cursor ">
         <svg
-          width="23"
-          height="26"
+          width="24"
+          height="24"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
@@ -49,7 +50,10 @@ const MouseHover = () => {
             </filter>
           </defs>
         </svg>
-        <span class="figma-name">Kiran</span>
+        <span className="body-one text-neutral-900 bg-neutral-100 rounded-full  px-[10px] py-[8px] flex items-center gap-[8px]">
+          <img src={profilepic} width={32} height={32} alt="" />
+          Hi! I am Kiran
+        </span>
       </div>
     </div>
   );

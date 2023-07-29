@@ -1,12 +1,11 @@
-html{
+html {
   scroll-behavior: smooth;
 }
 
 ::selection {
-  background-color: #EB2151;
-  color: #FCE8ED;
-  }
-
+  background-color: #ced1da;
+  color: #21232a;
+}
 
 /* width */
 ::-webkit-scrollbar {
@@ -16,10 +15,10 @@ html{
 
 /* Handle */
 ::-webkit-scrollbar-thumb {
-  background: #EB2151;
+  background: #21232a;
 }
 
 /* Handle on hover */
 ::-webkit-scrollbar-thumb:hover {
-  background: #80283C;
+  background: #494c57;
 }

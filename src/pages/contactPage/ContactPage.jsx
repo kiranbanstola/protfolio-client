@@ -30,29 +30,24 @@ const ContactPage = () => {
 
   return (
     <PageView>
-      <section className="flex flex-col md:flex-row gap-[24px]  my-[140px]">
-        <section className=" w-full flex flex-col gap-[24px]">
-          <div className="heading-one text-neutral-800">
-            Have a Cool idea in Mind?
+      <section className="flex flex-col gap-[48px] ">
+        <section className=" w-full flex flex-col md:flex-row justify-between">
+          <div className="text-center md:text-left heading-one  text-neutral-800">
+            Have a <br /> Cool Idea?
           </div>
-          <span className=" flex flex-col text-center md:text-left  justify-start body-one text-neutral-600 gap-[48px]">
-            <div>
-              I'm open to freelance opportunities or remote position. Also feel
-              free to reach out if you need a hand on your project. I'd would
-              love to help.
-            </div>
-            <div>
-              If you don't want to fill up this form, simply send me an{" "}
+          <span className=" text-center md:text-left  mt-[16px] body-one text-neutral-600">
+            <span>
+              To contact me, please send me a message through{" "}
               <a
-                href="mailto:banstolakiran11@gmail.com"
+                href="https://www.linkedin.com/in/kiranbanstola/"
                 target="_blank"
                 rel="noreferrer"
-                className="underline text-brand-main"
+                className="text-neutral-800 underline"
               >
-                {" "}
-                email.
-              </a>
-            </div>
+                LinkedIn
+              </a>{" "}
+              , or fill out the form below.
+            </span>
           </span>
         </section>
         <section className=" w-full md:max-w-[920px]  border-[1px] border-neutral-300 p-[24px] rounded-[8px] shadow-sm">

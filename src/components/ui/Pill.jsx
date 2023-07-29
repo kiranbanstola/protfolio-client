@@ -27,13 +27,13 @@ const Pill = ({ text, color }) => {
 
     default:
       bgColorClasses =
-        "bg-gray-100 text-gray-500 border-[1.5px] border-gray-500";
+        "bg-gray-100 text-gray-500 border-[1.5px] border-gray-300";
       break;
   }
 
   return (
     <div
-      className={`px-[8px] py-[4px] rounded-full h-fit w-fit body-two inline-block whitespace-nowrap  ${bgColorClasses}`}
+      className={`px-[10px] py-[4px] rounded-full h-fit w-fit body-two inline-block whitespace-nowrap  ${bgColorClasses}`}
     >
       {text}
     </div>

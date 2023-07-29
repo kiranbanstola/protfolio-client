@@ -14,6 +14,9 @@ function getClassName(type) {
     case "tertiarybutton":
       return "tertiary-btn";
 
+    case "disablebutton":
+      return "disable-btn";
+
     default:
       return "";
   }

@@ -9,6 +9,7 @@ export default defineConfig({
   title: 'portfolio-casestudy',
 
   projectId: 'khjra8wu',
+  // dataset: 'test',
   dataset: 'production',
 
   plugins: [deskTool(), visionTool(), vercelDeployTool()],

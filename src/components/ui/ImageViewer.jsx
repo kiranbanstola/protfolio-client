@@ -16,17 +16,18 @@ const ImageViewer = ({ src }) => {
           fullscreen ? "hidden" : ""
         }`}
         onClick={toggleFullscreen}
+        onScroll={toggleFullscreen}
       />
       {fullscreen && (
         <div
-          className="fixed top-0 left-0 w-screen h-screen flex justify-center items-center z-50 bg-neutral-0/90 transition-opacity duration-300"
+          className="fixed top-0 left-0 w-full h-screen  flex justify-center items-center z-50 bg-neutral-0/90 transition-opacity duration-300"
           onClick={toggleFullscreen}
           onDrag={toggleFullscreen}
         >
           <img
             src={src}
             alt=""
-            className="max-w-full max-h-full hover:cursor-zoom-out "
+            className="min-w-full  hover:cursor-zoom-out "
           />
         </div>
       )}

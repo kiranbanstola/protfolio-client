@@ -1,21 +1,22 @@
 import { useNavigate } from "react-router-dom";
 import profile from "../../assets/image/about/aboutMe/profilenew2.png";
-import PageView from "../pageView/PageView";
 import MyButton from "../ui/MyButton";
 
 const AboutMeSection2 = () => {
   const navigate = useNavigate();
 
   return (
-    <PageView>
-      <div className="max-w-full">
-        <img src={profile} alt="kiran thumbnail" />
-      </div>
+    <div>
+      <img
+        src={profile}
+        alt="kiran thumbnail"
+        className="w-full brightness-[100] "
+      />
       <div className=" flex flex-col mt-[48px] gap-[16px]">
-        <p className="heading-two text-neutral-800">
-          I am Kiran, a product designer from Nepal.
+        <p className="heading-one text-neutral-800">
+          I am Kiran, product designer from Nepal.
         </p>
-        <div className="  text-center md:text-left body-one text-neutral-600 ">
+        <div className="  text-center md:text-left tagline text-neutral-600 ">
           <p>
             Hi there, I'm Kiran Banstola, UX designer who is passionate about
             creating designs that not only look good, but also feel good to use
@@ -38,7 +39,7 @@ const AboutMeSection2 = () => {
           </MyButton>
         </div>
       </div>
-    </PageView>
+    </div>
   );
 };
 

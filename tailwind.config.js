@@ -25,11 +25,10 @@ module.exports = {
         },
       },
       fontFamily: {
-        abold: ["Averta-Bold", "sans-serif"],
-        spmedium: ["Sofia-Pro-Medium", "sans-serif"],
-        spregular: ["Sofia-Pro-Regular", "sans-serif"],
-        splight: ["Sofia-Pro-Light", "sans-serif"],
-        spthin: ["Sofia-Pro-Thin", "sans-serif"],
+        avertabold: ["Averta-Bold", "sans-serif"],
+        avertalight: ["Averta-Light", "sans-serif"],
+        avertaregular: ["Averta-Regular", "sans-serif"],
+        avertasemibold: ["Averta-Semibold", "sans-serif"],
       },
     },
     backgroundSize: {

@@ -1,33 +1,49 @@
-import { useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
 import cn from "classnames";
+import { Link, useLocation } from "react-router-dom";
 import useWindowSize from "../../utils/useWindowSize";
-import PageView from "../pageView/PageView";
 import { IconBaselineDensityMedium } from "@tabler/icons-react";
-import logo from "../../assets/image/logo.png";
-import headerData from "./headerData";
+import logo from "../../assets/logo.svg";
 import NavDrawer from "../navDrawer/NavDrawer.jsx";
+import headerData from "./headerData";
 
 const Header = () => {
   const { pathname } = useLocation();
   const { width } = useWindowSize();
   const [isNavDrawerOpened, setIsNavDrawerOpened] = useState(false);
 
+  const lastScrollPosition = useRef(0);
+  const [isScrollingUp, setIsScrollingUp] = useState(true);
+  useEffect(() => {
+    const checkScroll = (ev) => {
+      if (lastScrollPosition.current > window.scrollY) {
+        setIsScrollingUp(true);
+      } else {
+        setIsScrollingUp(false);
+      }
+      lastScrollPosition.current = window.scrollY;
+    };
+    window.addEventListener("scroll", checkScroll);
+    return () => window.removeEventListener("scroll", checkScroll);
+  }, []);
+
   if (width < 786) {
     return (
       <>
-        <PageView className="py-2">
-          <div className="flex items-center justify-between">
+        <nav className="flex  mt-[24px] mx-[16px] justify-between fixed top-0 left-0 right-0 z-50">
+          <div className="header-bg-square">
             <Link to="/">
-              <img src={logo} alt="logo" className="h-16" />
+              <img src={logo} alt="logo" className="w-[40px]  aspect-auto" />
             </Link>
+          </div>
+          <div className="header-bg-square">
             <IconBaselineDensityMedium
-              size={25}
+              size={24}
               className="cursor-pointer"
               onClick={() => setIsNavDrawerOpened((state) => !state)}
             />
           </div>
-        </PageView>
+        </nav>
 
         <NavDrawer
           pathname={pathname}
@@ -39,36 +55,41 @@ const Header = () => {
   }
 
   return (
-    <div className="py-[32px]">
-      <PageView>
-        <div className="flex items-center justify-between  ">
+    <nav
+      className={`max-w-[960px]  mt-[32px] mx-auto justify-center z-50 fixed top-0 left-0 right-0  ${
+        isScrollingUp ? "translate-y-0" : "-translate-y-[200%]"
+      } transition-transform duration-[180ms] ease-in-out delay-[120ms] `}
+    >
+      <div className="flex mx-[16px] justify-between">
+        <div className="header-bg-square">
           <Link to="/">
-            <img src={logo} alt="logo" className="h-[48px] aspect-auto" />
+            <img src={logo} alt="logo" className="w-[40px]  aspect-auto" />
           </Link>
-          <div className="flex items-center gap-[28px]">
-            {headerData.map((header) => (
-              <Link
-                key={header.id}
-                to={header.link}
-                className={cn("hover:text-neutral-900 caption-two", {
-                  "text-neutral-900 border-b-[2px] border-neutral-900 ":
-                    header.link === pathname,
-                  "text-neutral-500": header.link !== pathname,
-                })}
-              >
-                {header.title}
-              </Link>
-            ))}
-            <Link
-              to="/contact"
-              className="caption-two text-brand-main font-spmedium hover:texthover"
-            >
-              Say "Hi"
-            </Link>
-          </div>
         </div>
-      </PageView>
-    </div>
+
+        <div className="header-bg">
+          {headerData.map((header) => (
+            <Link
+              key={header.id}
+              to={header.link}
+              className={cn("hover:text-neutral-900 ", {
+                "header-active ": header.link === pathname,
+                "header-inactive": header.link !== pathname,
+              })}
+            >
+              {header.title}
+            </Link>
+          ))}
+        </div>
+        {/* <div className="header-bg-square">
+          <IconBaselineDensityMedium
+            size={24}
+            className="cursor-pointer"
+            onClick={() => setIsNavDrawerOpened((state) => !state)}
+          />
+        </div> */}
+      </div>
+    </nav>
   );
 };
 

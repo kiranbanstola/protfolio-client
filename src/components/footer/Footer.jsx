@@ -37,8 +37,8 @@ const Footer = () => {
       <PageView className="pt-[120px] px-[20px]  py-[25px]">
         {/* Contact Me Setion */}
         <section className="flex flex-col bg-brand-light text-brand-main rounded-[32px] justify-items-center text-center px-[16px] py-[48px] gap-[8px]">
-          <span className="caption-one">GOT AN IDEA?</span>
-          <h1 className="heading-two">Let's Build the Product Together.</h1>
+          <span className="body-one">GOT AN IDEA?</span>
+          <h1 className="heading-one">Let's Build the Product Together.</h1>
           <span className="mt-[16px]">
             <MyButton type="ctabutton" onClick={() => navigate("/contact")}>
               Get in Touch
@@ -48,7 +48,7 @@ const Footer = () => {
 
         {/* Follow Me Setion */}
         <section className="grid grid-col justify-items-center text-center py-[56px] gap-[8px]">
-          <span className="caption-one">FOLLOW ME ON</span>
+          <span className="body-one text-neutral-600">FOLLOW ME ON</span>
           <div className="flex flex-col items-center mt-[16px] gap-[48px] md:flex-row">
             {followLinks.map((item) => (
               <a
@@ -56,7 +56,7 @@ const Footer = () => {
                 href={item.link}
                 target="_blank"
                 rel="noreferrer"
-                className="heading-two text-neutral-600 hover:text-brand-main"
+                className="heading-two text-neutral-800 hover:text-brand-main"
               >
                 {item.name}
               </a>
@@ -73,7 +73,7 @@ const Footer = () => {
                 <img src={logo} alt="kiran banstola logo" width="64px" />
               </Link>
             </div>
-            <div className="flex items-center caption-two gap-[4px] text-neutral-400">
+            <div className="flex items-center body-two gap-[4px] text-neutral-600">
               Copyright
               <IconCopyright size={16} stroke={1.5} />
               2023 Kiran Banstola.

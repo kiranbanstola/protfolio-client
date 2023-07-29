@@ -1,30 +1,37 @@
 import MyButton from "./MyButton";
 
 const WorkDone = ({
-  projectLogo,
-  logoalt,
   projectName,
-  workList,
-  projectImage,
-  projectImagealt,
   projectDescription,
+  workList,
+  workYear,
+  projectLogo,
+  projectImage,
+  logoalt,
+  projectImagealt,
   projectLink,
+  buttontype,
   buttonlabel,
 }) => {
   return (
     <a href={projectLink} target="_blank" rel="noreferrer">
-      <div className="flex flex-col md:flex-row gap-[8px] card-24 hoverstate md:items-center ">
+      <div className="flex flex-col md:flex-row card-24 hoverstate md:items-center ">
         <div className="flex flex-col p-[24px] gap-[24px]">
           <img
             src={projectLogo}
             alt={logoalt}
-            className="max-h-[32px] object-contain object-left"
+            className="max-h-[40px] object-contain object-left"
           ></img>
-          <p className="text-neutral-800 heading-two">{projectName}</p>
-          <p className="text-neutral-600 body-three">{workList}</p>
-          <p className="text-neutral-600 body-two">{projectDescription}</p>
+          <div className="flex flex-col gap-[4px]">
+            <p className="text-neutral-900 heading-two">{projectName}</p>
+            <span>
+              <span className="text-neutral-600 body-one">{workList}</span> ·{" "}
+              <span className="text-neutral-600 body-one">{workYear}</span>
+            </span>
+          </div>
+          <p className="text-neutral-600 body-one">{projectDescription}</p>
           <span>
-            <MyButton type="secondarybutton">{buttonlabel}</MyButton>
+            <MyButton type={buttontype}>{buttonlabel}</MyButton>
           </span>
         </div>
         <img

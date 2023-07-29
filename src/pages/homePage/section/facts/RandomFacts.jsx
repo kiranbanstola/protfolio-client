@@ -13,18 +13,18 @@ const RandomFacts = () => {
   return (
     <span className="flex flex-col w-full gap-[8px] card-24 p-[24px]">
       <span className="flex justify-between items-center">
-        <span>
-          <span className="heading-two text-brand-main">#{fact.id}</span>
-          <span className="heading-two text-neutral-400"> /#10</span>
-        </span>
+        <div className="flex flex-row gap-[8px]">
+          <div className="heading-two text-neutral-900">{fact.id}</div>
+          <div className="heading-two text-neutral-500">/ 10</div>
+        </div>
         <span
-          className="p-[8px] text-brand-main border-[2px] border-neutral-200 bg-neutral-50 rounded-full hover:cursor-pointer "
+          className="p-[8px] bg-brand-main text-neutral-0 border-[2px] rounded-full hover:cursor-pointer "
           onClick={handleNextFact}
         >
           <IconArrowsShuffle />
         </span>
       </span>
-      <span className="body-one text-neutral-800">{fact.text}</span>
+      <span className="body-one text-neutral-700">{fact.text}</span>
     </span>
   );
 };

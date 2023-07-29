@@ -5,7 +5,7 @@ import ResumeExperience from "../../../components/ui/ResumeExperience";
 const ResumePage = () => {
   return (
     <PageView className=" flex flex-col my-[120px]  ">
-      <span className="flex gap-[16px] items-center display-one text-neutral-800 mb-[56px]">
+      <span className="flex gap-[16px] items-center display-section text-neutral-800 mb-[56px]">
         Resume
         <div className="card-16 rounded-full  p-[12px]">
           <IconDownload />{" "}

@@ -17,13 +17,7 @@ const BookSelfCard = ({ booklink, bookimage, showPill, text, color }) => {
         onMouseEnter={handleMouseEnter}
       >
         <span className="absolute left-[16px] top-[16px] z-50">
-          {showPill && (
-            <Pill
-              text={text}
-              color={color}
-              className={isHovered ? "hoverstate" : ""}
-            />
-          )}
+          {showPill && <Pill text={text} color={color} />}
         </span>
         <img
           src={bookimage}

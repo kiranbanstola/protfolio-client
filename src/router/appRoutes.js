@@ -9,7 +9,7 @@ import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
 import NowPage from "../pages/nowPage/NowPage";
 import ResumePage from "../pages/aboutMePage/resumePage/ResumePage";
 import BookSelfPage from "../pages/bookselfPage/BookSelfPage";
-import PostDetails from "../pages/workPage/PostDetails";
+import CaseStudyDetails from "../pages/workPage/CaseStudyDetails";
 
 const appRoutes = [
   {
@@ -86,7 +86,7 @@ const appRoutes = [
     id: "casestudy",
     path: "/:slug",
     exact: true,
-    component: PostDetails,
+    component: CaseStudyDetails,
   },
 
   {

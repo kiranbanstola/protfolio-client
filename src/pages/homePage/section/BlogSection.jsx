@@ -16,7 +16,9 @@ const BlogSection = () => {
       <div className="grid grid-rows gap-[48px]">
         <BlogCard
           blogLink="https://medium.com/@kiranbanstola/building-a-strong-brand-identity-with-a-design-system-51a72e40ca05"
-          chiplabelList={["Design System"]}
+          showPill={true}
+          text="Design System"
+          color="gray"
           blogTitle="Building a Strong Brand Identity with a Design System"
           blogDate="31 Dec, 2022"
           blogRead="3 min Read"
