@@ -5,7 +5,7 @@
   "private": true,
   "dependencies": {
     "@emailjs/browser": "^3.9.0",
-    "@sanity/client": "^6.1.1",
+    "@sanity/client": "^6.2.0",
     "@sanity/image-url": "^1.0.2",
     "@tabler/icons-react": "^2.16.0",
     "@testing-library/jest-dom": "^5.16.5",

@@ -15,6 +15,17 @@ const BlogSection = () => {
       />
       <div className="grid grid-rows gap-[48px]">
         <BlogCard
+          blogLink="https://kiranbanstola.medium.com/enhancing-ui-ux-design-with-story-scenarios-and-user-9ce02085ccf2"
+          showPill={true}
+          text="Storytelling"
+          color="gray"
+          blogTitle="Enhancing UI/UX Design with Story Scenarios"
+          blogDate="July 29, 2023"
+          blogRead="2 min Read"
+          blogDescription="Discover how incorporating story scenarios and consulting with users can take your UI/UX design to the next level."
+          buttonLabel="Read full Article"
+        />
+        <BlogCard
           blogLink="https://medium.com/@kiranbanstola/building-a-strong-brand-identity-with-a-design-system-51a72e40ca05"
           showPill={true}
           text="Design System"

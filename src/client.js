@@ -7,6 +7,7 @@ const client = createClient({
   dataset: "production",
   apiVersion: "2021-10-21",
   useCdn: true,
+  erspective: "previewDrafts", // 'raw' | 'published' | 'previewDrafts'
 });
 
 export default client;

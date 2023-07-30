@@ -4,7 +4,7 @@ const HeroSection = () => {
     <section className=" flex flex-col w-full mb-[240px]  gap-[8px]">
       {/* <MouseHover /> */}
       <span className="display-main text-neutral-900">
-        Seamless User-Centered Experience.
+        Empathize <span className="textbg1">User-Centric</span> Experience.
       </span>
       <span className="flex flex-col gap-[24px]">
         <span className="tagline  text-neutral-800">

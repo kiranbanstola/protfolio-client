@@ -1,13 +1,12 @@
-import { useNavigate } from "react-router-dom";
+// import { useNavigate } from "react-router-dom";
 import profile from "../../assets/image/about/aboutMe/profilenew.png";
-import PageView from "../pageView/PageView";
-import MyButton from "../ui/MyButton";
+// import MyButton from "../ui/MyButton";
 
 const AboutMeSection = () => {
-  const navigate = useNavigate();
+  // const navigate = useNavigate();
 
   return (
-    <PageView>
+    <section>
       <div className="flex flex-col md:flex-row items-center gap-[48px] pt-[64px] lg:justify-between">
         <div className="md:w-5/12">
           <img src={profile} alt="kiran thumbnail" />
@@ -41,7 +40,7 @@ const AboutMeSection = () => {
           </div> */}
         </div>
       </div>
-    </PageView>
+    </section>
   );
 };
 
