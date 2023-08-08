@@ -1,5 +1,5 @@
 import {} from "@tabler/icons-react";
-import SectionTitle from "../ui/SectionTitle";
+import SectionTitle from "../../../components/ui/SectionTitle";
 
 const AchievementSection = () => {
   return (

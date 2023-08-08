@@ -29,6 +29,7 @@ module.exports = {
         avertalight: ["Averta-Light", "sans-serif"],
         avertaregular: ["Averta-Regular", "sans-serif"],
         avertasemibold: ["Averta-Semibold", "sans-serif"],
+        kalam: ["Kalam", "handwriting"],
       },
     },
     backgroundSize: {

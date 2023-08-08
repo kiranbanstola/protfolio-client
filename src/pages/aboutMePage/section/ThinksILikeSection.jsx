@@ -1,4 +1,4 @@
-import SectionTitle from "../ui/SectionTitle";
+import SectionTitle from "../../../components/ui/SectionTitle";
 
 const ThinksILikeSection = () => {
   return (

@@ -76,9 +76,7 @@ const AboutProject = ({
         </div>
       </div>
       {/* Intro Image */}
-      <div className="w-full ">
-        <ImageViewer src={src} />
-      </div>
+      <ImageViewer src={src} />
     </div>
   );
 };

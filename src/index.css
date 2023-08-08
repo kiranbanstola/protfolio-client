@@ -20,6 +20,10 @@
   font-family: "Averta-Light";
   src: url("/public/Averta/AvertaStd-Light.woff2");
 }
+@font-face {
+  font-family: "Kalam";
+  src: url("/public/Kalam/Kalam-Regular.woff2");
+}
 
 @layer utilities {
   .masonry-3-col {
@@ -75,6 +79,9 @@
   .cookiefont {
     font-family: "Cookie", cursive;
   }
+  .callout {
+    @apply font-kalam text-[18px];
+  }
 
   /*Animation Typw*/
   .hoverstate {
@@ -93,11 +100,6 @@
   .card-16 {
     @apply bg-neutral-0 border-[1.25px] border-neutral-900/[.12] rounded-[16px]
     hover:bg-neutral-50 hover:shadow-sm;
-  }
-
-  /*Background nav abr blor*/
-  .nav-bg {
-    @apply fixed top-0 left-0 right-0 z-10 backdrop-blur-[120px] bg-neutral-0/10;
   }
 
   /*Button*/
@@ -144,10 +146,10 @@
   }
 
   .header-bg {
-    @apply flex p-[8px] backdrop-blur-[10px] bg-neutral-0/50 rounded-full shadow-[0_24px_48px_8px_rgba(0,0,0,0.1)] opacity-100;
+    @apply flex p-[8px] backdrop-blur-[10px] bg-neutral-50/95  rounded-full shadow-[0_24px_48px_8px_rgba(0,0,0,0.1)] opacity-100;
   }
   .header-bg-square {
-    @apply flex items-center h-[60px] w-[60px] justify-center backdrop-blur-[10px] bg-neutral-0/50 rounded-full shadow-[0_24px_48px_8px_rgba(0,0,0,0.1)] opacity-100 hover:scale-90 transition ease-linear duration-[300ms];
+    @apply flex items-center h-[60px] w-[60px] justify-center backdrop-blur-[10px] bg-neutral-0/50 rounded-full shadow-[0_24px_48px_8px_rgba(0,0,0,0.1)] opacity-100 hover:scale-90 transition ease-linear duration-[300ms] cursor-pointer;
   }
   .header-active {
     @apply body-one py-[8px] px-[16px] bg-neutral-0 rounded-full shadow-[0_8px_16px_0px_rgba(0,0,0,0.1)] opacity-100;

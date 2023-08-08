@@ -12,6 +12,7 @@ import PainPoints from "./section/PainPoints";
 import Wireframe from "./section/Wireframe";
 import RefineDesign from "./section/RefineDesign";
 import Conclusion from "./section/Conclusion";
+import ProgressBar from "../../components/ui/ProgressBar";
 
 // import imageUrlBuilder from "@sanity/image-url";
 
@@ -146,6 +147,8 @@ const CaseStudyDetails = () => {
 
   return (
     <PageView>
+      <ProgressBar triggerSelector="#mySection" />
+
       <section className=" flex flex-col mt-[80px] gap-[48px]">
         {/* <HeadingImage imgurl={casestudyDetails.mainImage.asset.url} /> */}
         <AboutProject

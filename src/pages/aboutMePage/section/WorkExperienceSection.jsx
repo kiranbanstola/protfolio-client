@@ -1,8 +1,8 @@
-import WorkExperience from "../../components/ui/WorkExperience";
-import blacktech from "../../assets/image/about/experienceCompany/blacktech.png";
-import clinchtech from "../../assets/image/about/experienceCompany/clinchtech.png";
-import upwork from "../../assets/image/about/experienceCompany/upwork.png";
-import SectionTitle from "../ui/SectionTitle";
+import WorkExperience from "../../../components/ui/WorkExperience";
+import blacktech from "../../../assets/image/about/experienceCompany/blacktech.png";
+import clinchtech from "../../../assets/image/about/experienceCompany/clinchtech.png";
+import upwork from "../../../assets/image/about/experienceCompany/upwork.png";
+import SectionTitle from "../../../components/ui/SectionTitle";
 import "./WorkExperienceSection.css";
 
 const WorkExpereinceSection = () => {
@@ -15,7 +15,7 @@ const WorkExpereinceSection = () => {
       up."
       />
 
-      <div className="container w-full flex overflow-visible overflow-x-scroll gap-[24px] ">
+      <div className="containers w-full flex overflow-visible overflow-x-scroll gap-[24px] ">
         <WorkExperience
           companyLogo={clinchtech}
           companyName="Clinch Tech"

@@ -4,7 +4,7 @@ import { Link, useLocation } from "react-router-dom";
 import useWindowSize from "../../utils/useWindowSize";
 import { IconBaselineDensityMedium } from "@tabler/icons-react";
 import logo from "../../assets/logo.svg";
-import NavDrawer from "../navDrawer/NavDrawer.jsx";
+import NavDrawer from "../navDrawer/NavDrawer";
 import headerData from "./headerData";
 
 const Header = () => {
@@ -31,17 +31,16 @@ const Header = () => {
     return (
       <>
         <nav className="flex  mt-[24px] mx-[16px] justify-between fixed top-0 left-0 right-0 z-50">
-          <div className="header-bg-square">
-            <Link to="/">
-              <img src={logo} alt="logo" className="w-[40px]  aspect-auto" />
-            </Link>
-          </div>
-          <div className="header-bg-square">
-            <IconBaselineDensityMedium
-              size={24}
-              className="cursor-pointer"
-              onClick={() => setIsNavDrawerOpened((state) => !state)}
-            />
+          <Link to="/">
+            <div className="header-bg-square z-[999]">
+              <img src={logo} alt="logo" className="w-[40px] aspect-auto" />
+            </div>
+          </Link>
+          <div
+            className="header-bg-square"
+            onClick={() => setIsNavDrawerOpened((state) => !state)}
+          >
+            <IconBaselineDensityMedium size={24} />
           </div>
         </nav>
 

@@ -3,9 +3,8 @@ import ImageViewer from "../../../components/ui/ImageViewer";
 
 const PainPoints = ({ painpoint, painpoints }) => {
   return (
-    <div className="flex flex-col  gap-[48px]">
-      <div className="flex flex-col gap-[16px]"></div>
-      {/* Perosna Section */}
+    <section className="flex flex-col  gap-[48px]">
+      {/* Painpoints Section */}
       {painpoints && (
         <div>
           <div className="flex flex-col gap-[16px]">
@@ -15,7 +14,6 @@ const PainPoints = ({ painpoint, painpoints }) => {
           <div className="flex flex-col gap-[8px] ">
             {painpoints.map((map, index) => (
               <div key={index}>
-                <div> Painpoints {index + 1}</div>
                 <ImageViewer src={map.image.asset.url} />
                 <div className="body-one italic text-center text-neutral-600">
                   {map.imgcaption}
@@ -25,7 +23,7 @@ const PainPoints = ({ painpoint, painpoints }) => {
           </div>
         </div>
       )}
-    </div>
+    </section>
   );
 };
 
