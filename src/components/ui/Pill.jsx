@@ -24,6 +24,9 @@ const Pill = ({ text, color }) => {
       bgColorClasses =
         "bg-blue-100 text-blue-500 border-[1.5px] border-blue-500";
       break;
+    case "dark":
+      bgColorClasses = "bg-neutral-800/80 text-neutral-0 ";
+      break;
 
     default:
       bgColorClasses =

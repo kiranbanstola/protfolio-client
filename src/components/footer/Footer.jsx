@@ -1,8 +1,3 @@
-import { useNavigate, Link } from "react-router-dom";
-import MyButton from "../../components/ui/MyButton";
-import logo from "../../assets/image/logo.png";
-
-import { IconCopyright } from "@tabler/icons-react";
 import PageView from "../pageView/PageView";
 
 const followLinks = [
@@ -17,68 +12,65 @@ const followLinks = [
     link: "https://www.figma.com/@kiranbanstola",
   },
   {
-    id: "behance",
-    name: "Behance",
-    link: "https://www.behance.net/kiranbanstola",
+    id: "instagram",
+    name: "Instagram",
+    link: "https://www.instagram.com/design.kiran/",
   },
   {
-    id: "dribbble",
-    name: "Dribbble",
-    link: "https://dribbble.com/Kiranbanstola",
+    id: "x",
+    name: "X (Twitter)",
+    link: "https://twitter.com/kiranbanstola",
   },
 ];
 
 const Footer = () => {
   // Function to handle link visit
-  const navigate = useNavigate();
 
   return (
-    <div className=" bg-neutral-50 mt-[75px] ">
-      <PageView className="pt-[120px] px-[20px]  py-[25px]">
+    <div className=" bg-neutral-50 w-full  ">
+      <PageView className=" flex flex-col gap-[140px] ">
         {/* Contact Me Setion */}
-        <section className="flex flex-col bg-brand-light text-brand-main rounded-[32px] justify-items-center text-center px-[16px] py-[48px] gap-[8px]">
-          <span className="body-one">GOT AN IDEA?</span>
-          <h1 className="heading-one">Let's Build the Product Together.</h1>
-          <span className="mt-[16px]">
-            <MyButton type="ctabutton" onClick={() => navigate("/contact")}>
-              Get in Touch
-            </MyButton>
-          </span>
+        <section className="flex flex-col text-center mt-[120px]  gap-[32px] ">
+          <p className="display-main leading-[100%] text-neutral-800">
+            Let's make something great together.
+          </p>
+          <p className="body-one text-neutral-700">
+            Have a project or want to talk? Say{" "}
+            <span
+              className="underline font-avertasemibold cursor-pointer hover:text-neutral-600"
+              onClick={() =>
+                (window.location = "mailto:banstolakiran11@gmail.com")
+              }
+            >
+              hi@kiranbanstola.com
+            </span>
+          </p>
         </section>
 
         {/* Follow Me Setion */}
-        <section className="grid grid-col justify-items-center text-center py-[56px] gap-[8px]">
-          <span className="body-one text-neutral-600">FOLLOW ME ON</span>
-          <div className="flex flex-col items-center mt-[16px] gap-[48px] md:flex-row">
+        <section className="flex flex-col text-center mt-[120px]  gap-[32px]">
+          <div className="heading-four text-neutral-600">Connect with me</div>
+          <div className="flex flex-col items-center justify-center mt-[16px] gap-[48px] md:flex-row">
             {followLinks.map((item) => (
               <a
                 key={item.id}
                 href={item.link}
                 target="_blank"
                 rel="noreferrer"
-                className="heading-two text-neutral-800 hover:text-brand-main"
+                className="heading-one text-neutral-800 hover:text-brand-main"
               >
                 {item.name}
               </a>
             ))}
           </div>
         </section>
-        <hr />
 
         {/* Copyright */}
-        <section className="mt-[24px] mb-[96px] ">
-          <span className="flex justify-between  ">
-            <div>
-              <Link to="/">
-                <img src={logo} alt="kiran banstola logo" width="64px" />
-              </Link>
-            </div>
-            <div className="flex items-center body-two gap-[4px] text-neutral-600">
-              Copyright
-              <IconCopyright size={16} stroke={1.5} />
-              2023 Kiran Banstola.
-            </div>
-          </span>
+        <section className=" w-full mt-[120px] mb-[120px] flex justify-between text-neutral-00 body-one ">
+          <p className="text-left">© 2023 Kiran Banstola. All Right Reserved</p>
+          <p className="text-right">
+            designed and built myself. Last updated on August 20th, 2023.
+          </p>
         </section>
       </PageView>
     </div>

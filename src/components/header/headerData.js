@@ -22,22 +22,17 @@ const headerData = [
 
   {
     id: 5,
-    title: "Now",
-    link: "/now",
-  },
-  {
-    id: 6,
     title: "Resources",
     link: "/resources",
   },
   {
-    id: 7,
+    id: 6,
     title: "BookShelf",
     link: "/bookshelf",
   },
 
   {
-    id: 8,
+    id: 7,
     title: "Blog",
     link: "/blogs",
   },

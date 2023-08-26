@@ -6,7 +6,6 @@ import TechStackPage from "../pages/techstackPage/TechStackPage";
 import BlogPage from "../pages/blogPage/BlogPage";
 import ContactPage from "../pages/contactPage/ContactPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
-import NowPage from "../pages/nowPage/NowPage";
 import ResumePage from "../pages/aboutMePage/resumePage/ResumePage";
 import BookSelfPage from "../pages/bookselfPage/BookSelfPage";
 import CaseStudyDetails from "../pages/workPage/CaseStudyDetails";
@@ -66,13 +65,6 @@ const appRoutes = [
     path: "/blogs",
     exact: true,
     component: BlogPage,
-  },
-
-  {
-    id: "now",
-    path: "/now",
-    exact: true,
-    component: NowPage,
   },
 
   {

@@ -2,25 +2,25 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Header from "../components/header/Header";
 import Footer from "../components/footer/Footer";
 import appRoutes from "./appRoutes";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
+// import {  useState } from "react";
 import ScrollToTop from "./scroll-to-top";
-import { IconChevronUp } from "@tabler/icons-react";
-const scrolltoTop = () => {
-  document.body.scrollTop = 0;
-  document.documentElement.scrollTop = 0;
-};
+// import { IconChevronUp } from "@tabler/icons-react";
+// const scrolltoTop = () => {
+//   document.body.scrollTop = 0;
+//   document.documentElement.scrollTop = 0;
+// };
 
 const Router = () => {
-  const [displayScrollButton, setDisplayScrollButton] = useState(false);
+  // const [displayScrollButton, setDisplayScrollButton] = useState(false);
 
   useEffect(() => {
-    const scrollEvent = document.addEventListener("scroll", () => {
-      if (document.documentElement.scrollTop >= 800) {
-        setDisplayScrollButton(true);
-      } else setDisplayScrollButton(false);
-    });
-
-    return () => window.removeEventListener("scroll", scrollEvent);
+    // const scrollEvent = document.addEventListener("scroll", () => {
+    //   if (document.documentElement.scrollTop >= 800) {
+    //     setDisplayScrollButton(true);
+    //   } else setDisplayScrollButton(false);
+    // });
+    // return () => window.removeEventListener("scroll", scrollEvent);
   }, []);
   return (
     <BrowserRouter>
@@ -37,7 +37,7 @@ const Router = () => {
                   <Header />
                   <route.component />
                   <Footer />
-                  {displayScrollButton && (
+                  {/* {displayScrollButton && (
                     <button
                       className="fixed bottom-[50px] right-[50px]"
                       onClick={scrolltoTop}
@@ -55,7 +55,7 @@ const Router = () => {
                         />
                       </div>
                     </button>
-                  )}
+                  )} */}
                 </div>
               }
             />

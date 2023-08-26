@@ -1,9 +1,21 @@
-import WorkExperience from "../../../components/ui/WorkExperience";
 import blacktech from "../../../assets/image/about/experienceCompany/blacktech.png";
 import clinchtech from "../../../assets/image/about/experienceCompany/clinchtech.png";
-import upwork from "../../../assets/image/about/experienceCompany/upwork.png";
 import SectionTitle from "../../../components/ui/SectionTitle";
 import "./WorkExperienceSection.css";
+import WorkExperience from "../../../components/ui/WorkExperience";
+
+// const clinchtechProject = [
+//   { name: "1System" },
+//   { name: "Meropadhai", link: "https://meropadhai.com/" },
+//   { name: "Everest Buzz", link: "https://everestbuzz.com/" },
+//   { name: "Mero Homestay", link: "https://www.merohomestay.com/" },
+// ];
+// const blacktechProject = [
+//   { name: "RestroX", link: "https://restrox.co/" },
+//   { name: "Book Lifter", link: "https://booklifter.com/" },
+//   { name: "Trippy Bug", link: "https://www.trippybug.com/" },
+// ];
+// const freelanceProject = [{ name: "Edge Tracker(Ongoing)" }];
 
 const WorkExpereinceSection = () => {
   return (
@@ -15,33 +27,30 @@ const WorkExpereinceSection = () => {
       up."
       />
 
-      <div className="containers w-full flex overflow-visible overflow-x-scroll gap-[24px] ">
+      <div className=" w-full flex flex-col gap-[24px] ">
         <WorkExperience
           companyLogo={clinchtech}
-          companyName="Clinch Tech"
           companyLink="https://www.clinchtech.net/"
-          position="UX Designer"
-          jobType="Full-Time"
-          workTime="Nov 2022 - Current"
-          workAddress="Pokhara, Nepal"
+          companyName="Clinch Tech"
+          role="Product Designer"
+          time="Nov, 2022 - Current"
+          projects="1Sys, Meropadhai, Everest Buzz, Mero Homestay"
         />
         <WorkExperience
-          companyLogo={upwork}
-          companyName="Upwork"
-          position="UI/UX Designer"
-          companyLink="https://www.upwork.com/freelancers/~014e14af4f0d472369"
-          jobType="Freelance"
-          workTime="Jan 2021 - Current"
+          companyName="Freelance"
+          role="UI/UX Designer"
+          time="Mar, 2022 - Current"
+          projects="Edge Tracker, Next Step Funded, Kamoon Creation"
+          // projects={freelanceProject}
         />
-
         <WorkExperience
           companyLogo={blacktech}
-          companyName="Black Tech."
           companyLink="https://www.blacktech.com.np/"
-          position="UI/UX Designer"
-          jobType="Full-Time"
-          workTime="Mar 2022 - Nov 2022"
-          workAddress="Pokhara, Nepal"
+          companyName="Black Tech."
+          role="Junior UI/UX Designer"
+          time="Mar, 2022 - Nov, 2022"
+          projects="RestorX, Book Lifter, Trippy Bug"
+          // projects={blacktechProject}
         />
       </div>
     </section>

@@ -5,8 +5,8 @@ import SectionTitle from "../../components/ui/SectionTitle";
 import thecreativitychallenge from "../../assets/image/bookself/thecreativitychallenge.jpg";
 import steallikeanartist from "../../assets/image/bookself/steallikeanartist.jpg";
 import thedesignofeverydaythings from "../../assets/image/bookself/thedesignofeverydaythings.jpg";
-import hooked from "../../assets/image/bookself/hooked.png";
-import atomichabits from "../../assets/image/bookself/atomichabit.jpg";
+import hooked from "../../assets/image/bookself/Front Hooked.png";
+import atomichabits from "../../assets/image/bookself/Front AH.jpg";
 import compoundeffect from "../../assets/image/bookself/compoundeffect.png";
 
 const BookSelfPage = () => {

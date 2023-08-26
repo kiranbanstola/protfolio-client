@@ -3,11 +3,7 @@ import SplitType from "split-type";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/all";
 
-const ScrollTextReveal = ({
-  children,
-  start = "-100% 20%",
-  end = "bottom 80%",
-}) => {
+const ScrollTextReveal = ({ children, start = "top 80%", end = "top 20%" }) => {
   const revealTypeRef = useRef();
 
   useEffect(() => {
@@ -25,14 +21,14 @@ const ScrollTextReveal = ({
         start: start, // Use the provided start prop
         end: end, // Use the provided end prop
         scrub: 2,
-        // markers: true,
+        markers: true,
         toggleActions: "play play reverse reverse",
       },
     });
   }, [start, end]); // Add start and end to the dependency array
 
   return (
-    <div className="text-neutral-300" ref={revealTypeRef}>
+    <div className="text-neutral-200" ref={revealTypeRef}>
       {children}
     </div>
   );

@@ -1,9 +1,9 @@
 import React, { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
-import { IconX } from "@tabler/icons-react";
 import { gsap } from "gsap";
 import cn from "classnames";
 import headerData from "../header/headerData";
+import { X } from "@phosphor-icons/react";
 
 const NavDrawer = ({ pathname, isOpened, toggleDrawer }) => {
   const drawerRef = useRef(null);
@@ -14,14 +14,14 @@ const NavDrawer = ({ pathname, isOpened, toggleDrawer }) => {
     if (isOpened) {
       gsap.to(drawerElement, {
         x: "0%",
-        duration: 0.3,
-        ease: "power3.in",
+        duration: 0.5,
+        ease: "easeIn",
       });
     } else {
       gsap.to(drawerElement, {
         x: "100%",
-        duration: 0.3,
-        ease: "power3.out", // Corrected easing for closing animation
+        duration: 0.5,
+        ease: "easeIn",
       });
     }
   }, [isOpened]);
@@ -34,10 +34,7 @@ const NavDrawer = ({ pathname, isOpened, toggleDrawer }) => {
     <div
       ref={drawerRef}
       className={cn(
-        "fixed z-50 top-0 left-0 right-0 bg-neutral-0 h-screen w-full ",
-        {
-          hidden: !isOpened,
-        }
+        "fixed z-50 top-0 left-0 right-0 bg-neutral-0 h-screen w-full translate-x-0  "
       )}
     >
       <div className="flex justify-end mx-[16px] my-[24px]">
@@ -47,7 +44,7 @@ const NavDrawer = ({ pathname, isOpened, toggleDrawer }) => {
           </div>
         </Link> */}
         <div className="header-bg-square" onClick={handleIconClick}>
-          <IconX size={24} />
+          <X size={24} />
         </div>
       </div>
 

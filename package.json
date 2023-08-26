@@ -5,6 +5,7 @@
   "private": true,
   "dependencies": {
     "@emailjs/browser": "^3.9.0",
+    "@phosphor-icons/react": "^2.0.10",
     "@sanity/client": "^6.2.0",
     "@sanity/image-url": "^1.0.2",
     "@studio-freight/lenis": "^1.0.19",

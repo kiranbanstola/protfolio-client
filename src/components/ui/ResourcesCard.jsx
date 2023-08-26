@@ -1,18 +1,35 @@
-import { IconDownload } from "@tabler/icons-react";
+import Pill from "./Pill";
+import { ArrowRight } from "@phosphor-icons/react";
 
-const ResourcesCard = ({ productlink, imglink, imgalt, title, download }) => {
+const ResourcesCard = ({
+  productlink,
+  imglink,
+  imgalt,
+  title,
+  ctalabel,
+  ptext,
+  pcolor,
+}) => {
   return (
-    <a href={productlink} rel="noreferrer" target="_blank">
-      <section className="flex flex-col card-16 hoverstate">
-        <img src={imglink} alt={imgalt} className="rounded-[16px]" />
-        <div className="flex gap-[12px] justify-between items-center p-[16px]">
-          <div className="heading-four text-neutral-800">{title}</div>
-          <div className="flex gap-[8px]">
-            <IconDownload size={24} stroke={1.5} className="text-neutral-600" />
-            <div className=" text-neutral-600 body-one "> {download}</div>
-          </div>
+    <a
+      href={productlink}
+      rel="noreferrer"
+      target="_blank"
+      className="h-[400px] relative hoverstate rounded-[24px]  flex flex-col justify-end "
+    >
+      <img
+        src={imglink}
+        alt={imgalt}
+        className="w-full h-full rounded-[24px] absolute top-0 left-0 right-0 bottom-0 object-cover inline-block -z-[1]"
+      />
+      <div className=" w-full flex flex-col gap-[8px]  p-[24px]">
+        <Pill text={ptext} color={pcolor} />
+        <div className="heading-four text-neutral-800">{title}</div>
+        <div className=" flex text-neutral-600 items-center gap-[4px] body-one hover:underline ">
+          {ctalabel}
+          <ArrowRight size={24} className="text-neutral-600" />
         </div>
-      </section>
+      </div>
     </a>
   );
 };

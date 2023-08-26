@@ -59,12 +59,14 @@ html {
   width: calc(100% + 4px);
   height: calc(100% + 4px);
   animation: glowing 20s linear infinite;
-  opacity: 0;
+  /* opacity: 0; */
   transition: opacity 0.3s ease-in-out;
   border-radius: 50px;
   z-index: -1;
 }
 
-.btn_glow_hover:hover::before {
-  opacity: 1;
+.btn_glow_hover:focus-within::before {
+  opacity: 0;
+  transition: opacity 0.1s ease-in-out;
+  /* display: none; */
 }
