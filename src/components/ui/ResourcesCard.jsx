@@ -24,10 +24,10 @@ const ResourcesCard = ({
       />
       <div className=" w-full flex flex-col gap-[8px]  p-[24px]">
         <Pill text={ptext} color={pcolor} />
-        <div className="heading-four text-neutral-800">{title}</div>
-        <div className=" flex text-neutral-600 items-center gap-[4px] body-one hover:underline ">
+        <div className="heading-four text-content-primary">{title}</div>
+        <div className=" flex text-content-tertiary items-center gap-[4px] body-one hover:underline ">
           {ctalabel}
-          <ArrowRight size={24} className="text-neutral-600" />
+          <ArrowRight size={24} className="text-content-tertiary" />
         </div>
       </div>
     </a>

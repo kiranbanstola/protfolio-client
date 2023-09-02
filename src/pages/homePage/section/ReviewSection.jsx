@@ -19,7 +19,7 @@ const ReviewSection = () => {
         <ReviewCard
           name="Fiverr Client"
           country="Australia"
-          review="I had recently designed my portfolio with Kiran and was impressed. His work showed talent as well as the ability to create attractively. Highly recommended Kiran for any UI/UX design."
+          review="I had recently designed my portfolio with Kiran and was impressed. His work showed talent as well as the ability to create attractively."
           link="https://www.fiverr.com/kiranbanstola?public_mode=true"
         />
         <ReviewCard
@@ -31,7 +31,7 @@ const ReviewSection = () => {
         <ReviewCard
           name="Swodesh Nepali"
           country="Founder and CEO at Blacktech."
-          review="Kiran excels in creativity, innovative ideas, and dedication, demonstrating exceptional performance and conduct at BlackTech. His work ethic and commitment are satisfied, ensuring satisfaction with his exceptional performance."
+          review="Kiran excels in creativity, innovative ideas, and dedication. His work ethic and commitment are satisfied, ensuring satisfaction with his exceptional performance."
         />
       </div>
     </section>

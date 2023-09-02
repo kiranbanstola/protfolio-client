@@ -1,7 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import profile3 from "../../../assets/image/about/aboutMe/profile3.webp";
 import MyButton from "../../../components/ui/MyButton";
-import camera from "../../../assets/svg/camera.svg";
 import SectionTitle from "../../../components/ui/SectionTitle";
 
 const AboutMeSection = () => {
@@ -15,8 +14,7 @@ const AboutMeSection = () => {
           href="https://www.instagram.com/bastola_kapil/"
           className="flex gap-[16px] items-center absolute right-[24px] bottom-[24px] scale-75  md:scale-100"
         >
-          <img src={camera} alt="arrow1" className=" h-[24px]" />
-          <span className="callout text-gray-200">@bastola_kapil</span>
+          <span className="callout text-accent-main">@bastola_kapil</span>
         </a>
 
         <img
@@ -27,7 +25,7 @@ const AboutMeSection = () => {
         />
       </div>
 
-      <div className=" flex flex-col gap-[32px] mt-[32px]  text-center md:text-left tagline">
+      <div className=" flex flex-col gap-[32px] mt-[32px]  text-center md:text-left tagline text-content-secondary">
         <p>
           Based on Nepal. I've been crafting interfaces for over 2 years now. I
           was always amazed by how technology can bring people closer together

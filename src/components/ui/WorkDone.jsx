@@ -23,13 +23,14 @@ const WorkDone = ({
             className="max-h-[40px] object-contain object-left"
           ></img>
           <div className="flex flex-col gap-[4px]">
-            <p className="text-neutral-900 heading-two">{projectName}</p>
+            <p className="text-content-primary heading-two">{projectName}</p>
             <span>
-              <span className="text-neutral-600 body-one">{workList}</span> ·{" "}
-              <span className="text-neutral-600 body-one">{workYear}</span>
+              <span className="text-content-tertiary body-one">{workList}</span>{" "}
+              ·{" "}
+              <span className="text-content-tertiary body-one">{workYear}</span>
             </span>
           </div>
-          <p className="text-neutral-600 body-one">{projectDescription}</p>
+          <p className="text-content-tertiary body-one">{projectDescription}</p>
           <span>
             <MyButton type={buttontype}>{buttonlabel}</MyButton>
           </span>

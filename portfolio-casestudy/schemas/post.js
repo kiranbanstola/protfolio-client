@@ -5,7 +5,7 @@ export default defineType({
   title: 'Post',
   type: 'document',
   fields: [
-    defineField({
+    {
       name: 'slug',
       title: 'Slug',
       type: 'slug',
@@ -13,264 +13,507 @@ export default defineType({
         source: 'title',
         maxLength: 96,
       },
-    }),
+    },
 
+    //Project Intro
     defineField({
-      name: 'logoImage',
-      title: 'Logo Image h-[40px]',
-      type: 'image',
-    }),
-
-    defineField({
-      name: 'title',
-      title: 'Title',
-      type: 'string',
-    }),
-
-    defineField({
-      name: 'duration',
-      title: 'Duration (Mar, 2020 - Jan, 2021)',
-      type: 'string',
-    }),
-
-    defineField({
-      name: 'summary',
-      title: 'Summary (Max 20 words)',
-      type: 'string',
-    }),
-
-    defineField({
-      name: 'overview',
-      title: 'Overview',
-      type: 'string',
-    }),
-
-    defineField({
-      name: 'link',
-      title: 'Link',
-      type: 'string',
-    }),
-
-    defineField({
-      name: 'mainImage',
-      title: 'Card Image (1900*1500px)',
-      type: 'image',
-      options: {
-        hotspot: true,
-      },
-    }),
-
-    defineField({
-      name: 'role',
-      title: 'Role (eg: Lead UX Designer)',
-      type: 'array',
-      of: [{type: 'reference', to: {type: 'role'}}],
-    }),
-
-    defineField({
-      name: 'tool',
-      title: 'Tool',
-      type: 'array',
-      of: [{type: 'reference', to: {type: 'tool'}}],
-    }),
-
-    defineField({
-      name: 'responsibility',
-      title: 'Responsibility (Skills)',
-      type: 'array',
-      of: [{type: 'reference', to: {type: 'responsibility'}}],
-    }),
-
-    defineField({
-      name: 'introImage',
-      title: 'Project Main Image',
-      type: 'image',
-      options: {
-        hotspot: true,
-      },
-    }),
-
-    defineField({
-      name: 'goal',
-      title: 'Goal',
-      type: 'array',
-      of: [
-        {
-          type: 'object',
-          fields: [
-            {
-              name: 'finding',
-              title: 'Finding',
-              type: 'string',
-            },
-          ],
-        },
-      ],
-    }),
-
-    defineField({
-      name: 'problem',
-      title: 'Problem',
-      type: 'array',
-      of: [
-        {
-          type: 'object',
-          fields: [
-            {
-              name: 'finding',
-              title: 'Finding',
-              type: 'string',
-            },
-          ],
-        },
-      ],
-    }),
-
-    defineField({
-      name: 'persona',
-      title: 'Persona',
-      type: 'string',
-    }),
-
-    defineField({
-      name: 'personas',
-      title: 'Perosna Image',
-      type: 'array',
-      of: [
-        {
-          type: 'object',
-          fields: [
-            {
-              name: 'image',
-              title: 'Image',
-              type: 'image',
-            },
-            {
-              name: 'imgcaption',
-              title: 'Image Caption',
-              type: 'string',
-            },
-          ],
-        },
-      ],
-    }),
-
-    defineField({
-      name: 'painpoint',
-      title: 'Pain Points',
-      type: 'string',
-    }),
-
-    defineField({
-      name: 'painpoints',
-      title: 'Pain Points',
-      type: 'array',
-      of: [
-        {
-          type: 'object',
-          fields: [
-            {
-              name: 'image',
-              title: 'Image',
-              type: 'image',
-            },
-            {
-              name: 'imgcaption',
-              title: 'Image Caption',
-              type: 'string',
-            },
-          ],
-        },
-      ],
-    }),
-
-    defineField({
-      name: 'wireframe',
-      title: 'Wireframing Section',
+      name: 'project',
+      title: 'Project Meta Data',
       type: 'object',
       fields: [
         {
-          name: 'heading',
-          title: 'Design Heading(Eg. Wireframe, Ideation)',
+          name: 'logoImage',
+          title: 'Logo Image h-[40px]',
+          type: 'image',
+        },
+        {
+          name: 'title',
+          title: 'Title',
           type: 'string',
         },
+        {
+          name: 'role',
+          title: 'Role [Lead UI Designer]',
+          type: 'string',
+        },
+        {
+          name: 'duration',
+          title: 'Duration (Mar, 2020 - Jan, 2021)',
+          type: 'string',
+        },
+        {
+          name: 'summary',
+          title: 'Summary (Max 20 words)',
+          type: 'string',
+        },
+        {
+          name: 'mainImage',
+          title: 'Card Image (1900*1500px)',
+          type: 'image',
+          options: {
+            hotspot: true,
+          },
+        },
+        {
+          name: 'teamdescription',
+          title: 'Team Description (2 Mobile dev, 1 Backend dev, 1 QA)',
+          type: 'string',
+        },
+      ],
+    }),
+
+    //Meta Details
+    defineField({
+      name: 'projectintro',
+      title: 'Project Intro',
+      type: 'object',
+      fields: [
+        {
+          name: 'overview',
+          title: 'Overview',
+          type: 'string',
+        },
+        {
+          name: 'led',
+          title: 'What I led',
+          type: 'string',
+        },
+        {
+          name: 'introImage',
+          title: 'Project Main Image',
+          type: 'image',
+          options: {
+            hotspot: true,
+          },
+        },
+      ],
+    }),
+
+    //Project Link
+    defineField({
+      name: 'projectlink',
+      title: 'Project Links',
+      type: 'object',
+      fields: [
+        {
+          name: 'wlink',
+          title: 'Website Link',
+          type: 'string',
+        },
+        {
+          name: 'alink',
+          title: 'Android Link',
+          type: 'string',
+        },
+        {
+          name: 'ilink',
+          title: 'iOS Link',
+          type: 'string',
+        },
+      ],
+    }),
+
+    //Problem
+    defineField({
+      name: 'problem',
+      title: 'Problem',
+      type: 'object',
+      fields: [
+        {
+          name: 'overview',
+          title: 'Overview',
+          type: 'string',
+        },
+        {
+          name: 'problemimage',
+          title: 'Problem Image [690*450px]@2x',
+          type: 'array',
+          of: [
+            {
+              type: 'object',
+              fields: [
+                {
+                  name: 'image',
+                  title: 'Image',
+                  type: 'image',
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    }),
+
+    //Goal
+    defineField({
+      name: 'goal',
+      title: 'Goal',
+      type: 'object',
+      fields: [
+        {
+          name: 'overview',
+          title: 'Overview',
+          type: 'string',
+        },
+        {
+          name: 'successmetrics',
+          title: 'Success Metrics',
+          type: 'array',
+          of: [
+            {
+              type: 'object',
+              fields: [
+                {
+                  name: 'heading',
+                  title: 'Heading',
+                  type: 'string',
+                },
+                {
+                  name: 'description',
+                  title: 'Description',
+                  type: 'string',
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    }),
+
+    //Solution
+    defineField({
+      name: 'solution',
+      title: 'Solution',
+      type: 'object',
+      fields: [
+        {
+          name: 'overview',
+          title: 'Overview',
+          type: 'string',
+        },
+        {
+          name: 'solutionimage',
+          title: 'Solution Images',
+          type: 'array',
+          of: [
+            {
+              type: 'object',
+              fields: [
+                {
+                  name: 'image',
+                  title: 'Image',
+                  type: 'image',
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    }),
+
+    // Research
+    defineField({
+      name: 'research',
+      title: 'Research',
+      type: 'object',
+      fields: [
+        {
+          name: 'overview',
+          title: 'Overview',
+          type: 'string',
+        },
+        {
+          name: 'userInterview',
+          title: 'User Interview',
+          type: 'object',
+          fields: [
+            {
+              name: 'description',
+              title: 'Description',
+              type: 'string',
+            },
+            {
+              name: 'outcome',
+              title: 'Interview Outcome',
+              type: 'array',
+              of: [
+                {
+                  type: 'object',
+                  fields: [
+                    {
+                      name: 'image',
+                      title: 'Image',
+                      type: 'image',
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          name: 'persona',
+          title: 'Persona',
+          type: 'object',
+          fields: [
+            {
+              name: 'description',
+              title: 'Description',
+              type: 'string',
+            },
+            {
+              name: 'details',
+              title: 'Persona Details',
+              type: 'array',
+              of: [
+                {
+                  type: 'object',
+                  fields: [
+                    {
+                      name: 'image',
+                      title: 'Image',
+                      type: 'image',
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          name: 'empathyMapping',
+          title: 'Empathy Mapping',
+          type: 'object',
+          fields: [
+            {
+              name: 'description',
+              title: 'Description',
+              type: 'string',
+            },
+            {
+              name: 'users',
+              title: 'Empathy Mapping User',
+              type: 'array',
+              of: [
+                {
+                  type: 'object',
+                  fields: [
+                    {
+                      name: 'image',
+                      title: 'Image',
+                      type: 'image',
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          name: 'painPoints',
+          title: 'Pain Points',
+          type: 'array',
+          of: [
+            {
+              type: 'object',
+              fields: [
+                {
+                  name: 'heading',
+                  title: 'Heading',
+                  type: 'string',
+                },
+                {
+                  name: 'description',
+                  title: 'Description',
+                  type: 'string',
+                },
+              ],
+            },
+          ],
+        },
+        {
+          name: 'competitiveAnalysis',
+          title: 'Competitive Analysis',
+          type: 'object',
+          fields: [
+            {
+              name: 'description',
+              title: 'Description',
+              type: 'string',
+            },
+            {
+              name: 'details',
+              title: 'Details',
+              type: 'array',
+              of: [
+                {
+                  type: 'object',
+                  fields: [
+                    {
+                      name: 'image',
+                      title: 'Image',
+                      type: 'image',
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          name: 'secondaryResearch',
+          title: 'Secondary Research',
+          type: 'object',
+          fields: [
+            {
+              name: 'description',
+              title: 'Description',
+              type: 'string',
+            },
+            {
+              name: 'researchDetails',
+              title: 'Secondary Research Details',
+              type: 'array',
+              of: [
+                {
+                  type: 'object',
+                  fields: [
+                    {
+                      name: 'image',
+                      title: 'Image',
+                      type: 'image',
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    }),
+
+    // Challenge
+    defineField({
+      name: 'challenge',
+      title: 'Challenge Section',
+      type: 'object',
+      fields: [
+        {
+          name: 'overview',
+          title: 'Overview',
+          type: 'string',
+        },
+        {
+          name: 'points',
+          title: 'Challenges Occured',
+          type: 'array',
+          of: [
+            {
+              type: 'object',
+              fields: [
+                {
+                  name: 'heading',
+                  title: 'Heading [Flow Name eg. Customer Details Page]',
+                  type: 'string',
+                },
+                {
+                  name: 'description',
+                  title: 'Description [Whats the challenge faced.]',
+                  type: 'string',
+                },
+                {
+                  name: 'image',
+                  title: 'Image',
+                  type: 'image',
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    }),
+
+    //Wireframing
+    defineField({
+      name: 'wireframe',
+      title: 'Wireframe Section',
+      type: 'object',
+      fields: [
         {
           name: 'description',
-          title: 'Design Description(short description)',
+          title: 'Design Description (short description)',
           type: 'string',
         },
-      ],
-    }),
-
-    defineField({
-      name: 'paperwireframe',
-      title: 'Paper Wireframe  ',
-      type: 'array',
-      of: [
         {
-          type: 'object',
-          fields: [
+          name: 'paperwireframe',
+          title: 'Paper Wireframe',
+          type: 'array',
+          of: [
             {
-              name: 'image',
-              title: 'Image',
-              type: 'image',
+              type: 'object',
+              fields: [
+                {
+                  name: 'description',
+                  title: 'Description',
+                  type: 'string',
+                },
+                {
+                  name: 'image',
+                  title: 'Image',
+                  type: 'image',
+                },
+              ],
             },
+          ],
+        },
+        {
+          name: 'digitalwireframe',
+          title: 'Digital Wireframe with Explanation of Elements',
+          type: 'array',
+          of: [
             {
-              name: 'imgcaption',
-              title: 'Image Caption',
-              type: 'string',
+              type: 'object',
+              fields: [
+                {
+                  name: 'description',
+                  title: 'Description',
+                  type: 'string',
+                },
+                {
+                  name: 'image',
+                  title: 'Image',
+                  type: 'image',
+                },
+              ],
+            },
+          ],
+        },
+        {
+          name: 'lofiwireframe',
+          title: 'Low Fidelity Prototype (Flow of the User)',
+          type: 'array',
+          of: [
+            {
+              type: 'object',
+              fields: [
+                {
+                  name: 'description',
+                  title: 'Description',
+                  type: 'string',
+                },
+                {
+                  name: 'image',
+                  title: 'Image',
+                  type: 'image',
+                },
+              ],
             },
           ],
         },
       ],
     }),
 
-    defineField({
-      name: 'digitalwireframe',
-      title: 'Digital Wireframe with Explaination of Elements ',
-      type: 'array',
-      of: [
-        {
-          type: 'object',
-          fields: [
-            {
-              name: 'image',
-              title: 'Image',
-              type: 'image',
-            },
-            {
-              name: 'imgcaption',
-              title: 'Image Caption',
-              type: 'string',
-            },
-          ],
-        },
-      ],
-    }),
-
-    defineField({
-      name: 'lofiwireframe',
-      title: 'Low Fidelity Prototype ( Flow of the User) ',
-      type: 'array',
-      of: [
-        {
-          type: 'object',
-          fields: [
-            {
-              name: 'image',
-              title: 'Image',
-              type: 'image',
-            },
-            {
-              name: 'imgcaption',
-              title: 'Image Caption',
-              type: 'string',
-            },
-          ],
-        },
-      ],
-    }),
-
+    //Usability Study
     defineField({
       name: 'usabilitystudies',
       title: 'Usability Studies',
@@ -280,85 +523,8 @@ export default defineType({
           type: 'object',
           fields: [
             {
-              name: 'finding',
-              title: 'Finding',
-              type: 'string',
-            },
-          ],
-        },
-      ],
-    }),
-
-    defineField({
-      name: 'refinedesign',
-      title: 'Refine Section',
-      type: 'object',
-      fields: [
-        {
-          name: 'heading',
-          title: 'Heading(Eg. Prototype, Refine UI)',
-          type: 'string',
-        },
-        {
-          name: 'description',
-          title: 'Description(short description)',
-          type: 'string',
-        },
-      ],
-    }),
-
-    defineField({
-      name: 'mockups',
-      title: 'Mockup (Before and After) ',
-      type: 'array',
-      of: [
-        {
-          type: 'object',
-          fields: [
-            {
-              name: 'image',
-              title: 'Image',
-              type: 'image',
-            },
-            {
-              name: 'imgcaption',
-              title: 'Image Caption',
-              type: 'string',
-            },
-          ],
-        },
-      ],
-    }),
-
-    defineField({
-      name: 'accessibility',
-      title: 'Accessibility considerations applied in the design ',
-      type: 'array',
-      of: [
-        {
-          type: 'object',
-          fields: [
-            {
-              name: 'consideration',
-              title: 'Consideration',
-              type: 'string',
-            },
-          ],
-        },
-      ],
-    }),
-
-    defineField({
-      name: 'takeaways',
-      title: 'Takeaways  ',
-      type: 'array',
-      of: [
-        {
-          type: 'object',
-          fields: [
-            {
-              name: 'subheading',
-              title: 'Sub-heading Section (Impact, What i have Learn)',
+              name: 'heading',
+              title: 'Heading',
               type: 'string',
             },
             {
@@ -366,21 +532,124 @@ export default defineType({
               title: 'Description',
               type: 'string',
             },
+          ],
+        },
+      ],
+    }),
+
+    //Mockups
+    defineField({
+      name: 'mockups',
+      title: 'Mockup Section',
+      type: 'object',
+      fields: [
+        {
+          name: 'description',
+          title: 'Design Description (short description)',
+          type: 'string',
+        },
+        {
+          name: 'mockupdesign',
+          title: 'Final Design',
+          type: 'array',
+          of: [
             {
-              name: 'quote',
-              title: 'Positive quote from the user.',
+              type: 'object',
+              fields: [
+                {
+                  name: 'heading',
+                  title: 'Heading [Flow Name eg. Customer Details Page]',
+                  type: 'string',
+                },
+                {
+                  name: 'description',
+                  title: 'Description [Feature Added eg. Now we have added]',
+                  type: 'string',
+                },
+                {
+                  name: 'image',
+                  title: 'Image',
+                  type: 'image',
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    }),
+
+    //Accessibility
+    defineField({
+      name: 'accessibility',
+      title: 'Accessibility considerations applied in the design',
+      type: 'array',
+      of: [
+        {
+          type: 'object',
+          fields: [
+            {
+              name: 'heading',
+              title: 'Heading',
+              type: 'string',
+            },
+            {
+              name: 'description',
+              title: 'Description',
               type: 'string',
             },
           ],
         },
       ],
     }),
+
+    // Conclusion
+    defineField({
+      name: 'conclusion',
+      title: 'Conclusion  ',
+      type: 'object',
+      fields: [
+        {
+          name: 'outcome',
+          title: 'Outcome',
+          type: 'array',
+          of: [
+            {
+              type: 'object',
+              fields: [
+                {
+                  name: 'heading',
+                  title: 'Heading',
+                  type: 'string',
+                },
+                {
+                  name: 'description',
+                  title: 'Description',
+                  type: 'string',
+                },
+              ],
+            },
+          ],
+        },
+        {
+          name: 'takeaways',
+          title: 'Takeaways',
+          type: 'string',
+        },
+      ],
+    }),
+
+    // Message
+    defineField({
+      name: 'message',
+      title: 'Message [Write if Incompelete/NDA]',
+      type: 'string',
+    }),
   ],
 
   preview: {
     select: {
-      title: 'title',
-      media: 'logoImage',
+      title: 'project.title',
+      media: 'project.logoImage',
     },
   },
 })

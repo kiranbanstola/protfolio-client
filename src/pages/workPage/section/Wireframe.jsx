@@ -1,39 +1,29 @@
 import React from "react";
 import ImageViewer from "../../../components/ui/ImageViewer";
 
-const Wireframe = ({
-  wireframe,
-  paperwireframe,
-  digitalwireframe,
-  lowfiwireframe,
-  usabilitystudies,
-}) => {
+const Wireframe = ({ wireframe }) => {
+  if (!wireframe) {
+    return null;
+  }
   return (
-    <div className="flex flex-col  gap-[48px]">
-      {/* Heading */}
+    <section className="flex flex-col gap-[48px]">
+      {/* Wireframing */}
       {wireframe && (
-        <div>
-          <div className="heading-two text-neutral-800">
-            {wireframe.heading}
-          </div>
-          <div className="body-one text-neutral-700">
-            {wireframe.description}
-          </div>
+        <div className="flex flex-col gap-[8px]">
+          <div className="sectionheading">Wireframing</div>
+          <div className="sectiontagline">{wireframe.description}</div>
         </div>
       )}
 
       {/* Paper Wireframe */}
-      {paperwireframe && (
-        <div>
-          <div className="heading-four"> Digital Wireframe</div>
-          <div className="flex flex-col gap-[8px] ">
-            {paperwireframe.map((map, index) => (
-              <div key={index}>
-                <div> Mockup {index + 1}</div>
+      {wireframe.paperwireframe && (
+        <div className="flex flex-col gap-[8px]">
+          <div className="sectionsubheading">Paper Wireframe</div>
+          <div className="flex flex-col gap-[24px] ">
+            {wireframe.paperwireframe.map((map, index) => (
+              <div key={index} className="flex flex-col gap-[16px]">
+                <div className="sectionbody">{map.description}</div>
                 <ImageViewer src={map.image.asset.url} />
-                <div className="body-one italic text-center text-neutral-600">
-                  {map.imgcaption}
-                </div>
               </div>
             ))}
           </div>
@@ -41,55 +31,35 @@ const Wireframe = ({
       )}
 
       {/* Digital Wireframe */}
-      {digitalwireframe && (
-        <div>
-          <div className="heading-four"> Digital Wireframe</div>
-          <div className="flex flex-col gap-[8px] ">
-            {digitalwireframe.map((map, index) => (
-              <div key={index}>
-                <div> Mockup {index + 1}</div>
+      {wireframe.digitalwireframe && (
+        <div className="flex flex-col gap-[8px]">
+          <div className="sectionsubheading">Digital Wireframe</div>
+          <div className="flex flex-col gap-[24px] ">
+            {wireframe.digitalwireframe.map((map, index) => (
+              <div key={index} className="flex flex-col gap-[16px]">
+                <div className="sectionbody">{map.description}</div>
                 <ImageViewer src={map.image.asset.url} />
-                <div className="body-one italic text-center text-neutral-600">
-                  {map.imgcaption}
-                </div>
               </div>
             ))}
           </div>
         </div>
       )}
 
-      {/* Low fidelity */}
-      {lowfiwireframe && (
-        <div>
-          <div className="heading-four"> Low Fidelity Wireframe</div>
-          <div className="flex flex-col gap-[8px] ">
-            {lowfiwireframe.map((map, index) => (
-              <div key={index}>
-                <div> Mockup {index + 1}</div>
+      {/* Low Fidelity Wireframe */}
+      {wireframe.lofiwireframe && (
+        <div className="flex flex-col gap-[8px]">
+          <div className="sectionsubheading">Low Fidelity Wireframe</div>
+          <div className="flex flex-col gap-[24px] ">
+            {wireframe.lofiwireframe.map((map, index) => (
+              <div key={index} className="flex flex-col gap-[16px]">
+                <div className="sectionbody">{map.description}</div>
                 <ImageViewer src={map.image.asset.url} />
-                <div className="body-one italic text-center text-neutral-600">
-                  {map.imgcaption}
-                </div>
               </div>
             ))}
           </div>
         </div>
       )}
-
-      {/* Usability Studies */}
-      {usabilitystudies && (
-        <div className="flex flex-col body-one text-neutral-700 gap-[16px]">
-          <div className="heading-two text-neutral-800 gap-[8px] ">
-            Usability Studies
-          </div>
-          <div className="flex flex-col body-one text-neutral-700 gap-[8px]">
-            {usabilitystudies.map((map, index) => (
-              <div key={index}>{map.finding}</div>
-            ))}
-          </div>
-        </div>
-      )}
-    </div>
+    </section>
   );
 };
 

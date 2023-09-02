@@ -1,83 +1,94 @@
-import { IconExternalLink } from "@tabler/icons-react";
+import {
+  AppStoreLogo,
+  ArrowUpRight,
+  GooglePlayLogo,
+} from "@phosphor-icons/react";
 import ImageViewer from "../../../components/ui/ImageViewer";
 
-const AboutProject = ({
-  projectName,
-  projectTime,
-  projectDescription,
-  projectLink,
-  role,
-  tool,
-  responsibility,
-  src,
-}) => {
+const AboutProject = ({ project, projectintro, projectlink }) => {
+  if (!project) {
+    return null;
+  }
+  if (!projectintro) {
+    return null;
+  }
+  if (!projectlink) {
+    return null;
+  }
+
   return (
-    <div className="flex flex-col gap-[48px] ">
-      {/* Heading with name Time and Link */}
-      <div className="flex flex-row justify-between items-center">
-        <div className="flex flex-col">
-          <span className="heading-one  text-neutral-800 flex flex-col">
-            {projectName}
-          </span>
-          <span className="body-one text-neutral-600">{projectTime}</span>
-        </div>
-        <a
-          href={projectLink}
-          className="p-[16px] bg-neutral-100 text-neutral-800 hover:text-neutral-600 rounded-full"
-        >
-          <IconExternalLink size={24} />
-        </a>
-      </div>
-      {/* Overview, Roles, Tools, Responsibility */}
-      <div className="flex flex-col w-full md:flex-row justify-between gap-[48px] ">
-        <div className="gap-[8px] flex flex-col w-full md:w-1/2 ">
-          <div className="heading-four text-neutral-800">Overview</div>
-          <div className="body-one text-neutral-600">{projectDescription}</div>
-        </div>
-        <div className="flex flex-row w-full md:w-1/2 gap-[16px] justify-between">
-          <div className="flex flex-col gap-[16px] w-full ">
-            {/* Roles Section  */}
-            <div className="gap-[8px] flex flex-col">
-              <div className="heading-four text-neutral-800">Roles</div>
-              {role.map((roleItem, index) => (
-                <div
-                  key={`role-${index}`}
-                  className="body-one text-neutral-600"
-                >
-                  {roleItem}
-                </div>
-              ))}
-            </div>
-            {/* Tools Used Section */}
-            <div className="gap-[8px] flex flex-col">
-              <div className="heading-four text-neutral-800">Tools</div>
-              {tool.map((toolItem, index) => (
-                <div
-                  key={`tool-${index}`}
-                  className="body-one text-neutral-600"
-                >
-                  {toolItem}
-                </div>
-              ))}
-            </div>
+    <section className="flex flex-col gap-[48px] ">
+      {/* Heading and Link */}
+
+      <div className="flex flex-row gap-[24px] items-center">
+        {project && (
+          <div className="display-section w-full text-content-primary ">
+            {project.title}
           </div>
-          {/* Responsibility Section */}
-          <div className="flex flex-col gap-[8px]  w-full">
-            <div className="heading-four text-neutral-800">Responsibility</div>
-            {responsibility.map((responsibilityItem, index) => (
-              <div
-                key={`responsibility-${index}`}
-                className="body-one text-neutral-600"
+        )}
+
+        {/* Project Link */}
+        {projectlink && (
+          <div className="flex flex-col md:flex-row gap-[8px] ">
+            {projectlink.wlink && (
+              <a
+                href={projectlink.wlink}
+                className="p-[16px] bg-background-default text-primary-main cursor-pointer rounded-full hoverstate"
               >
-                {responsibilityItem}
-              </div>
-            ))}
+                <ArrowUpRight size={24} weight="bold" />
+              </a>
+            )}
+            {projectlink.alink && (
+              <a
+                href={projectlink.alink}
+                className="p-[16px] bg-background-default text-primary-main cursor-pointer rounded-full hoverstate"
+              >
+                <GooglePlayLogo size={24} weight="bold" />
+              </a>
+            )}
+            {projectlink.ilink && (
+              <a
+                href={projectlink.ilink}
+                className="p-[16px] bg-background-default text-primary-main cursor-pointer rounded-full hoverstate"
+              >
+                <AppStoreLogo size={24} weight="bold" />
+              </a>
+            )}
           </div>
-        </div>
+        )}
       </div>
+
+      {/* Overview */}
+      {projectintro && (
+        <div>
+          <div className="sectionheading">Overview</div>
+          <div className="sectiontagline">{projectintro.overview}</div>
+        </div>
+      )}
+      {/* LED */}
+      {projectintro && <div className="sectiontagline">{projectintro.led}</div>}
+
+      {/* Role, Duration, Team */}
+      {project && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[16px]">
+          <span>
+            <div className="sectionsubheading">Role</div>
+            <div className="sectionbody">{project.role}</div>
+          </span>
+          <span>
+            <div className="sectionsubheading">Duration</div>
+            <div className="sectionbody">{project.duration}</div>
+          </span>
+          <span>
+            <div className="sectionsubheading">Team</div>
+            <div className="sectionbody">{project.teamdescription}</div>
+          </span>
+        </div>
+      )}
+
       {/* Intro Image */}
-      <ImageViewer src={src} />
-    </div>
+      {projectintro && <ImageViewer src={projectintro.introImage.asset.url} />}
+    </section>
   );
 };
 

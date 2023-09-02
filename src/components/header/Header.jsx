@@ -13,14 +13,12 @@ const Header = () => {
   const [isNavDrawerOpened, setIsNavDrawerOpened] = useState(false);
   const [isFocused, setIsFocused] = useState(true);
   const navRef = useRef();
-  console.log(isFocused);
 
   const lastScrollPosition = useRef(0);
   const [isScrollingUp, setIsScrollingUp] = useState(true);
 
   useEffect(() => {
     const checkScroll = (ev) => {
-      console.log("Scrolling...");
       if (lastScrollPosition.current > window.scrollY) {
         setIsScrollingUp(true);
       } else {
@@ -99,8 +97,11 @@ const Header = () => {
             <Link
               key={header.id}
               to={header.link}
-              className={cn("hover:text-neutral-900 ", {
-                "header-active ": header.link === pathname,
+              className={cn(" ", {
+                "header-active ":
+                  header.link === "/"
+                    ? pathname === header.link
+                    : pathname.includes(header.link),
                 "header-inactive": header.link !== pathname,
               })}
             >

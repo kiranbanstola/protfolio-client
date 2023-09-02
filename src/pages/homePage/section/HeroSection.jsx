@@ -7,28 +7,22 @@ const HeroSection = () => {
         Empathize on Building <span className="textbg1">User-Centric</span>{" "}
         Experience.
       </span> */}
-      <span className="display-main text-neutral-900 text-center">
+      <span className="display-main text-primary-main text-center">
         Building <span className="textbg1">User-Centric</span> Experience.
       </span>
       <span className="flex flex-col gap-[24px] ">
-        <div className="tagline  text-neutral-800 text-center w-3/4 mx-auto">
+        <div className="tagline  text-content-primary text-center w-3/4 mx-auto">
           I'm Kiran, Product Designer creating seamless mobile and web
           experiences, prioritizing user needs, and keeping their needs at the
           center.
         </div>
-        <div className="tagline  w-full text-center text-neutral-600 ">
+        <div className="tagline  w-full text-center text-content-tertiary ">
           Currently at{" "}
-          <a
-            href="https://clinchtech.net/"
-            className="underline text-neutral-800"
-          >
+          <a href="https://clinchtech.net/" className="underline ">
             ClinchTech
           </a>
           , Previoulsy at{" "}
-          <a
-            href="https://www.blacktech.com.np/"
-            className="underline text-neutral-800"
-          >
+          <a href="https://www.blacktech.com.np/" className="underline ">
             BlackTech.
           </a>
         </div>

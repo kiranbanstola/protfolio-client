@@ -26,7 +26,7 @@ const MyButton = ({
   type = "ctabutton",
   icon = null,
   children,
-  className = "",
+  className = " flex gap-[4px] items-center",
   ...others
 }) => {
   const btnClassName = getClassName(type);
@@ -34,7 +34,7 @@ const MyButton = ({
   return (
     <button
       className={cn(btnClassName, className, {
-        "flex gap-[4px] items-center": icon,
+        "": icon,
       })}
       {...others}
     >

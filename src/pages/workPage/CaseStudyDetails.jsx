@@ -4,15 +4,19 @@ import { useParams } from "react-router-dom";
 import client from "../../client.js";
 
 // import HeadingImage from "./section/HeadingImage";
-// import ResearchSummary from "./section/ResearchSummary";
 import AboutProject from "./section/AboutProject";
-import GoalProblem from "./section/GoalProblem";
-import Persona from "./section/Persona";
-import PainPoints from "./section/PainPoints";
+import Problem from "./section/Problem";
+import Goal from "./section/Goal";
+import Solution from "./section/Solution";
+import Research from "./section/Research";
+import Challenge from "./section/Challenge";
 import Wireframe from "./section/Wireframe";
-import RefineDesign from "./section/RefineDesign";
+import UsabilityStudy from "./section/UsabilityStudy";
+import Mockups from "./section/Mockups";
 import Conclusion from "./section/Conclusion";
-import ProgressBar from "../../components/ui/ProgressBar";
+import Accessibility from "./section/Accessibility";
+import Message from "./section/Message";
+// import ProgressBar from "../../components/ui/ProgressBar";
 
 // import imageUrlBuilder from "@sanity/image-url";
 
@@ -29,113 +33,238 @@ const CaseStudyDetails = () => {
     client
       .fetch(
         `*[slug.current == $slug]{
-        title,
         slug,
-        mainImage{
-           asset->{
-           _id,
-           url
+        project{
+          title,
+          role,
+          duration,
+          teamdescription,
+          mainImage{
+            asset->{
+              _id,
+              url
             }
           },
-          duration,
-          link,
+        },
+          
+
+        projectintro{
           overview,
-          "role": role[]->title,
-          "tool": tool[]->title,
-          "responsibility": responsibility[]->title,
+          led,
           introImage{
             asset->{
-            _id,
-            url
-             }
-           },
-           goal[] {
-            finding
-           },
-           problem[] {
-            finding
-           },
-           persona,
-           personas[]{
+              _id,
+              url
+            }
+          },
+        },
+
+
+        projectlink{
+          wlink,
+          alink,
+          ilink,
+        },
+
+
+        problem {
+          overview,
+          problemimage[]{
             image{
-              asset->{
+              asset-> {
                 _id,
                 url
               }
             },
-            imgcaption
           },
-           
-            painpoint,
-            painpoints[]{
+        },
+
+
+        goal {
+          overview,
+          successmetrics[] {
+            heading,  
+            description,
+          },
+        },
+          
+        
+        solution {
+          overview,
+          solutionimage[]{
+            image{
+              asset-> {
+                _id,
+                url
+              }
+            },
+          },
+        },
+
+        
+        research {
+          overview,
+          userInterview {
+            description,
+            outcome[] {
               image{
+                asset-> {
+                  _id,
+                  url
+                }
+              },
+            }
+          },
+          persona {
+            description,
+            details[] {
+              image {
                 asset->{
                   _id,
                   url
                 }
               },
-              imgcaption
-            },
-            wireframe{
-              heading,
-              description
-            },     
-              paperwireframe[]{
-                image{
-                  asset->{
-                    _id,
-                    url
-                  }
-                },
-                imgcaption
-              }, 
-              digitalwireframe[]{
-                image{
-                  asset->{
-                    _id,
-                    url
-                  }
-                },
-                imgcaption
-              }, 
-              lofiwireframe[]{
-                image{
-                  asset->{
-                    _id,
-                    url
-                  }
-                },
-                imgcaption
-              }, 
-             usabilitystudies[] {
-              finding
-            },
-            refinedesign{
-              heading,
-              description
-            },
-            mockups[]{
-              image{
+            }
+          },
+          emapthyMapping {
+            description,
+            users[] {
+              image {
                 asset->{
                   _id,
                   url
                 }
               },
-              imgcaption
-            },  
-            accessibility[] {
-              consideration
+            }
+          },
+          painPoints[] {
+            heading,
+            description,
+          },
+          competitiveAnalysis {
+            description,
+            details[] {
+              image {
+                asset->{
+                  _id,
+                  url
+                }
+              },
+            }
+          },
+          secondaryResearch {
+            description,
+            researchDetails[] {
+              image {
+                asset->{
+                  _id,
+                  url
+                }
+              },
+            }
+          },
+        },
+
+
+        challenge {
+          overview,
+          points[] {
+            heading,
+            description,
+            image {
+              asset-> {
+                _id,
+                url
+              }
             },
-            takeaways[]{
-              subheading,
-              description,
-              quote,
+          },
+        }, 
+
+
+        wireframe {
+          description,
+          paperwireframe[] {
+            description,
+            image {
+              asset-> {
+                _id,
+                url
+              }
             },
-            
+          },
+          digitalwireframe[] {
+            description,
+            image {
+              asset-> {
+                _id,
+                url
+              }
+            },
+          },
+          lofiwireframe[] {
+            description,
+            image {
+              asset-> {
+                _id,
+                url
+              }
+            },
+          },
+        },
+
+
+        usabilitystudies[] {
+          heading,  
+          description,
+        },
+
+
+        mockups {
+          description,
+          mockupdesign[] {
+            heading,
+            description,
+            image {
+              asset-> {
+                _id,
+                url
+              }
+            },
+          },
+        },   
+        
+        
+        accessibility[] {
+          heading,  
+          description,
+        },
+
+
+        conclusion{
+          outcome[]{
+            heading,
+            description
+          },
+          takeaways,
+        },
+
+
+        conclusion{
+          outcome[]{
+            heading,
+            description
+          },
+          takeaways,
+        },
+
+        message,
+
+
        }`,
         { slug }
       )
       .then((data) => {
+        console.log(data);
         setCasestudyDetails(data[0]);
       })
       .catch(console.error);
@@ -147,56 +276,33 @@ const CaseStudyDetails = () => {
 
   return (
     <PageView>
-      <ProgressBar triggerSelector="#mySection" />
+      {/* <ProgressBar triggerSelector="#mySection" /> */}
 
-      <section className=" flex flex-col mt-[80px] gap-[48px]">
+      <section className=" flex flex-col gap-[96px] mt-[80px]">
         {/* <HeadingImage imgurl={casestudyDetails.mainImage.asset.url} /> */}
         <AboutProject
-          id="about-project"
-          projectName={casestudyDetails.title}
-          projectTime={casestudyDetails.duration}
-          projectLink={casestudyDetails.link}
-          projectDescription={casestudyDetails.overview}
-          role={casestudyDetails.role}
-          tool={casestudyDetails.tool}
-          responsibility={casestudyDetails.responsibility}
-          src={casestudyDetails.introImage.asset.url}
+          id="about"
+          project={casestudyDetails?.project}
+          projectintro={casestudyDetails?.projectintro}
+          projectlink={casestudyDetails?.projectlink}
         />
-        <hr />
-        <GoalProblem
-          id="goal-problem"
-          goal={casestudyDetails.goal}
-          problem={casestudyDetails.problem}
+        <Problem id="problem" problem={casestudyDetails?.problem} />
+        <Goal id="goal" goal={casestudyDetails.goal} />
+        <Solution id="solution" solution={casestudyDetails.solution} />
+        <Research id="research" research={casestudyDetails?.research} />
+        <Challenge id="challenge" challenge={casestudyDetails?.challenge} />
+        <Wireframe id="wireframe" wireframe={casestudyDetails.wireframe} />
+        <UsabilityStudy
+          id="usability"
+          usabilitystudies={casestudyDetails?.usabilitystudies}
         />
-        <hr />
-        {/* <ResearchSummary /> */}
-        <Persona
-          id="persona"
-          persona={casestudyDetails.persona}
-          personas={casestudyDetails.personas}
+        <Mockups id="mockups" mockups={casestudyDetails?.mockups} />
+        <Accessibility
+          id="accessibility"
+          accessibility={casestudyDetails?.accessibility}
         />
-
-        <PainPoints
-          id="pain-points"
-          painpoint={casestudyDetails.painpoint}
-          painpoints={casestudyDetails.painpoints}
-        />
-
-        <Wireframe
-          id="wireframe"
-          wireframe={casestudyDetails.wireframe}
-          paperwireframe={casestudyDetails.paperwireframe}
-          digitalwireframe={casestudyDetails.digitalwireframe}
-          lowfiwireframe={casestudyDetails.lofiwireframe}
-          usabilitystudies={casestudyDetails.usabilitystudies}
-        />
-        <RefineDesign
-          id="refine-design"
-          refinedesign={casestudyDetails.refinedesign}
-          mockups={casestudyDetails.mockups}
-          accessibility={casestudyDetails.accessibility}
-        />
-        <Conclusion id="conclusion" takeaways={casestudyDetails.takeaways} />
+        <Conclusion id="conclusion" conclusion={casestudyDetails?.conclusion} />
+        <Message message={casestudyDetails?.message} />
       </section>
     </PageView>
   );

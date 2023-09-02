@@ -27,17 +27,17 @@ const Footer = () => {
   // Function to handle link visit
 
   return (
-    <div className=" bg-neutral-50 w-full  ">
+    <div className=" bg-background-default w-full  ">
       <PageView className=" flex flex-col gap-[140px] ">
         {/* Contact Me Setion */}
         <section className="flex flex-col text-center mt-[120px]  gap-[32px] ">
-          <p className="display-main leading-[100%] text-neutral-800">
+          <p className="display-main leading-[100%] text-primary-main">
             Let's make something great together.
           </p>
-          <p className="body-one text-neutral-700">
+          <p className="tagline text-content-tertiary">
             Have a project or want to talk? Say{" "}
             <span
-              className="underline font-avertasemibold cursor-pointer hover:text-neutral-600"
+              className="underline font-avertasemibold cursor-pointer text-content-primary hover:text-content-tertiary"
               onClick={() =>
                 (window.location = "mailto:banstolakiran11@gmail.com")
               }
@@ -49,7 +49,7 @@ const Footer = () => {
 
         {/* Follow Me Setion */}
         <section className="flex flex-col text-center mt-[120px]  gap-[32px]">
-          <div className="heading-four text-neutral-600">Connect with me</div>
+          <div className="tagline text-content-tertiary">Connect with me</div>
           <div className="flex flex-col items-center justify-center mt-[16px] gap-[48px] md:flex-row">
             {followLinks.map((item) => (
               <a
@@ -57,7 +57,7 @@ const Footer = () => {
                 href={item.link}
                 target="_blank"
                 rel="noreferrer"
-                className="heading-one text-neutral-800 hover:text-brand-main"
+                className="heading-one text-primary-main hover:text-accent-active"
               >
                 {item.name}
               </a>
@@ -66,7 +66,7 @@ const Footer = () => {
         </section>
 
         {/* Copyright */}
-        <section className=" w-full mt-[120px] mb-[120px] flex justify-between text-neutral-00 body-one ">
+        <section className=" w-full mt-[120px] mb-[120px] flex justify-between text-content-tertiary body-one ">
           <p className="text-left">© 2023 Kiran Banstola. All Right Reserved</p>
           <p className="text-right">
             designed and built myself. Last updated on August 20th, 2023.

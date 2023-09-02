@@ -14,25 +14,30 @@ const headerData = [
     title: "Works",
     link: "/works",
   },
+  // {
+  //   id: 5,
+  //   title: "Approach",
+  //   link: "/approach",
+  // },
   {
-    id: 4,
+    id: 6,
     title: "Tech Stack",
     link: "/techstack",
   },
 
   {
-    id: 5,
+    id: 7,
     title: "Resources",
     link: "/resources",
   },
   {
-    id: 6,
+    id: 8,
     title: "BookShelf",
     link: "/bookshelf",
   },
 
   {
-    id: 7,
+    id: 9,
     title: "Blog",
     link: "/blogs",
   },

@@ -10,65 +10,77 @@ const CaseStudyCard = () => {
     client
       .fetch(
         `*[_type == "post"]{
-        title,
-        duration,
-        summary,
-        "role": role[]->title,
-        slug,
-        logoImage{
-          asset->{
-          _id,
-          url
-        }
-      },
-        mainImage{
-          asset->{
-          _id,
-          url
-        }
-      },
+          slug,
+          project{
+            logoImage{
+              asset->{
+                _id,
+                url
+              }
+            },
+            title,
+            role,
+            duration,
+            summary,
+            mainImage{
+              asset->{
+                _id,
+                url
+              }
+            },
+          },
+        
     }`
       )
       .then((data) => {
+        console.log(data);
+
         setallposts(data);
       })
       .catch(console.error);
   }, []);
 
   return (
-    <span>
+    <section>
       {allposts &&
         allposts.map((post, index) => (
-          <Link to={"/" + post.slug.current} key={post.slug.current}>
+          <Link
+            to={post.slug?.current ? `/works/${post.slug.current}` : "#"}
+            key={post.slug?.current || index}
+          >
             <span key={index}>
               <div className="flex flex-col md:flex-row card-24 hoverstate md:items-center ">
                 <div className="flex flex-col p-[24px] gap-[24px]">
                   <img
-                    src={post.logoImage.asset.url}
+                    src={post.project.logoImage.asset.url}
                     alt=""
                     className="max-h-[40px] object-contain object-left"
                   ></img>
 
                   <div className="flex flex-col gap-[4px]">
-                    <p className="text-neutral-900 heading-two">{post.title}</p>
+                    <p className="text-content-primary heading-two">
+                      {post.project.title}
+                    </p>
                     <span>
-                      <span className="text-neutral-600 body-one">
-                        {post.role}
+                      <span className="text-content-tertiary body-one">
+                        {post.project.role}
                       </span>{" "}
                       ·{" "}
-                      <span className="text-neutral-600 body-one">
-                        {post.duration}
+                      <span className="text-content-tertiary body-one">
+                        {post.project.duration}
                       </span>
                     </span>
                   </div>
 
-                  <p className="text-neutral-600 body-one">{post.summary}</p>
+                  <p className="text-content-tertiary body-one">
+                    {post.project.summary}
+                  </p>
                   <span>
                     <MyButton type="secondarybutton">View Case Study</MyButton>
                   </span>
                 </div>
                 <img
-                  src={post.mainImage.asset.url}
+                  src={post.project.mainImage.asset.url}
                   alt=""
                   className=" max-w-[768px] md:max-w-[480px]  aspect-[32/25] "
                 />
@@ -76,7 +88,7 @@ const CaseStudyCard = () => {
             </span>
           </Link>
         ))}
-    </span>
+    </section>
   );
 };
 

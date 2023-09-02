@@ -3,7 +3,7 @@ import coffee from "../../assets/svg/buymeacoffee.svg";
 const Buymecoffee = ({ label }) => {
   return (
     <section className="flex flex-col md:flex-row text-center md:text-left justify-between items-center p-[12px] gap-[16px] card-16 rounded-[24px] md:rounded-full">
-      <div className="flex flex-row gap-[8px]  text-neutral-800 heading-four ml-[16px]">
+      <div className="flex flex-row gap-[8px]  text-content-primary heading-four ml-[16px]">
         {label}
       </div>
       <a

@@ -10,7 +10,7 @@ const ApproachPage = () => {
         description="Using the right tools with a well structured process leads to the collaboration's success"
       />
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[48px]  ">
+      <div className="flex flex-col gap-[48px]  ">
         <DesignApproachCard
           step="1."
           title="Brainstroming"

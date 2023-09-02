@@ -1,26 +1,38 @@
 import React from "react";
+import HeadingDescCard from "../../../components/casestudy/HeadingDescCard";
 
-const Conclusion = ({ takeaways }) => {
+const Conclusion = ({ conclusion }) => {
+  if (!conclusion) {
+    return null;
+  }
+
   return (
-    <div>
-      {/* Takeaways */}
-      {takeaways && (
-        <div className="flex flex-col gap-[48px]">
-          <div className="heading-two text-neutral-800 ">Takeaways</div>
-          {takeaways.map((map, index) => (
-            <div key={index}>
-              <div className="heading-four text-neutral-800">
-                {map.subheading}
+    <section className="flex flex-col gap-[48px]">
+      {/* Outcome */}
+      {conclusion.outcome && (
+        <div className="flex flex-col gap-[24px]">
+          <div className="sectionheading ">Outcome</div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-[24px]">
+            {conclusion.outcome.map((outcome, index) => (
+              <div key={index}>
+                <HeadingDescCard
+                  heading={outcome.heading}
+                  description={outcome.description}
+                />
               </div>
-              <div className="body-one text-neutral-700">{map.description}</div>
-              <div className="body-one italic text-center text-neutral-600">
-                {map.quote}
-              </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       )}
-    </div>
+
+      {/* Takeaways */}
+      {conclusion.takeaways && (
+        <div className="flex flex-col gap-[24px]">
+          <div className="sectionheading ">Takeaways</div>
+          <div className="sectiontagline">{conclusion.takeaways}</div>
+        </div>
+      )}
+    </section>
   );
 };
 

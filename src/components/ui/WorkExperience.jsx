@@ -28,30 +28,23 @@ const WorkExperience = ({
       </a>
       <div className="flex flex-col  md:flex-row  gap-[24px]">
         <div className="flex flex-col justify-end min-w-[190px]">
-          <div className="text-start heading-four text-neutral-900 ">
+          <div className="text-start heading-four text-content-primary ">
             {role}
           </div>
-          <div className="text-start body-one text-neutral-700">{time}</div>
+          <div className="text-start body-one text-content-tertiary">
+            {time}
+          </div>
         </div>
-        <span className="min-h-[calc(100%_-_20%)] bg-neutral-200 w-[2px] rounded-full hidden md:block "></span>
+        <span className="min-h-[calc(100%_-_20%)] bg-border-primary/[.12] w-[2px] rounded-full hidden md:block "></span>
         <div className="">
-          <div className="body-one text-neutral-700">
+          <div className="body-one text-content-tertiary">
             Worked on various projects...
           </div>
           <div className="flex gap-[8px] body-one flex-col md:flex-row ">
-            <span className="body-one text-neutral-700">Projects:</span>
-            <span className="body-one text-neutral-800 font-avertasemibold">
+            <span className="body-one text-content-tertiary">Projects:</span>
+            <span className="body-one text-content-primary font-avertasemibold">
               {projects}
             </span>
-            {/* <span className="w-full grid grid-row sm:grid-cols-2 lg:grid-cols-4  gap-[16px] font-avertasemibold underline text-neutral-800">
-              {projects.map((project, index) => (
-                <span key={index} className="whitespace-nowrap">
-                  <a href={project.link} target="_blank" rel="noreferrer">
-                    {project.name}
-                  </a>
-                </span>
-              ))}
-            </span> */}
           </div>
         </div>
       </div>
