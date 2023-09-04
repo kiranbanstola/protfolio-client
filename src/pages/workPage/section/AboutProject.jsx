@@ -6,26 +6,14 @@ import {
 import ImageViewer from "../../../components/ui/ImageViewer";
 
 const AboutProject = ({ project, projectintro, projectlink }) => {
-  if (!project) {
-    return null;
-  }
-  if (!projectintro) {
-    return null;
-  }
-  if (!projectlink) {
-    return null;
-  }
-
   return (
     <section className="flex flex-col gap-[48px] ">
       {/* Heading and Link */}
 
       <div className="flex flex-row gap-[24px] items-center">
-        {project && (
-          <div className="display-section w-full text-content-primary ">
-            {project.title}
-          </div>
-        )}
+        <div className="display-section w-full text-content-primary ">
+          {project.title}
+        </div>
 
         {/* Project Link */}
         {projectlink && (
@@ -65,26 +53,24 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
           <div className="sectiontagline">{projectintro.overview}</div>
         </div>
       )}
-      {/* LED */}
+      {/* Led */}
       {projectintro && <div className="sectiontagline">{projectintro.led}</div>}
 
       {/* Role, Duration, Team */}
-      {project && (
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[16px]">
-          <span>
-            <div className="sectionsubheading">Role</div>
-            <div className="sectionbody">{project.role}</div>
-          </span>
-          <span>
-            <div className="sectionsubheading">Duration</div>
-            <div className="sectionbody">{project.duration}</div>
-          </span>
-          <span>
-            <div className="sectionsubheading">Team</div>
-            <div className="sectionbody">{project.teamdescription}</div>
-          </span>
-        </div>
-      )}
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[16px]">
+        <span>
+          <div className="sectionsubheading">Role</div>
+          <div className="sectionbody">{project.role}</div>
+        </span>
+        <span>
+          <div className="sectionsubheading">Duration</div>
+          <div className="sectionbody">{project.duration}</div>
+        </span>
+        <span>
+          <div className="sectionsubheading">Team</div>
+          <div className="sectionbody">{project.teamdescription}</div>
+        </span>
+      </div>
 
       {/* Intro Image */}
       {projectintro && <ImageViewer src={projectintro.introImage.asset.url} />}
