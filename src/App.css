@@ -10,17 +10,18 @@ html {
 /* width */
 ::-webkit-scrollbar {
   width: 8px;
-  border-radius: 50px;
 }
 
 /* Handle */
 ::-webkit-scrollbar-thumb {
-  background: #21232a;
+  background-color: #0c0f0d;
+  border-radius: 99px;
+  opacity: 24%;
 }
 
 /* Handle on hover */
 ::-webkit-scrollbar-thumb:hover {
-  background: #494c57;
+  background: #454746;
 }
 
 @keyframes glowing {

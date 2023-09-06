@@ -33,7 +33,7 @@ const CaseStudyCard = () => {
     }`
       )
       .then((data) => {
-        console.log(data);
+        // console.log(data);
 
         setallposts(data);
       })
