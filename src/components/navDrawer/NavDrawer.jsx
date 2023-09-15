@@ -34,7 +34,7 @@ const NavDrawer = ({ pathname, isOpened, toggleDrawer }) => {
     <div
       ref={drawerRef}
       className={cn(
-        "fixed z-50 top-0 left-0 right-0 bg-neutral-0 h-screen w-full translate-x-0  "
+        "fixed z-50 top-0 left-0 right-0 bg-background-neutral h-screen w-full translate-x-0  "
       )}
     >
       <div className="flex justify-end mx-[16px] my-[24px]">
