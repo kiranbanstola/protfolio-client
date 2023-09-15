@@ -12,4 +12,8 @@ export default defineConfig({
   dataset: 'production',
 
   plugins: [deskTool(), visionTool(), vercelDeployTool()],
+
+  schema: {
+    types: schemaTypes,
+  },
 })
