@@ -9,7 +9,6 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
   return (
     <section className="flex flex-col gap-[48px] ">
       {/* Heading and Link */}
-
       <div className="flex flex-row gap-[24px] items-center">
         <div className="display-section w-full text-content-primary ">
           {project.title}
@@ -45,7 +44,6 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
           </div>
         )}
       </div>
-
       {/* Overview */}
       {projectintro && (
         <div>
@@ -53,9 +51,9 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
           <div className="sectiontagline">{projectintro.overview}</div>
         </div>
       )}
+
       {/* Led */}
       {projectintro && <div className="sectiontagline">{projectintro.led}</div>}
-
       {/* Role, Duration, Team */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[16px]">
         <span>
@@ -71,7 +69,6 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
           <div className="sectionbody">{project.teamdescription}</div>
         </span>
       </div>
-
       {/* Intro Image */}
       {projectintro && <ImageViewer src={projectintro.introImage.asset.url} />}
     </section>

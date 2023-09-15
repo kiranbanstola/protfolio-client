@@ -87,6 +87,16 @@ export default defineType({
           },
         },
       ],
+      preview: {
+        select: {
+          body: 'body',
+        },
+        prepare({body}) {
+          return {
+            media: CustomPortableText({value: body}),
+          }
+        },
+      },
     }),
 
     //Project Link

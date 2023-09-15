@@ -28,19 +28,9 @@ export const theme = {
         hover: "#DEE5E1",
         active: "#D1DAD5",
       },
-
-      neutral: {
-        0: "#FFFFFF",
-        50: "#F8F8FA",
-        100: "#F1F2F5",
-        200: "#E9EAEF",
-        300: "#DEE0E6",
-        400: "#CED1DA",
-        500: "#ADB1BD",
-        600: "#868A96",
-        700: "#494C57",
-        800: "#343740",
-        900: "#21232A",
+      shade: {
+        white: "#ffffff",
+        black: "#0C0F0D",
       },
     },
     fontFamily: {

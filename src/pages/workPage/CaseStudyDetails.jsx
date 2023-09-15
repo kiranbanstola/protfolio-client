@@ -264,7 +264,7 @@ const CaseStudyDetails = () => {
         { slug }
       )
       .then((data) => {
-        // console.log(data);
+        console.log(data);
         setCasestudyDetails(data[0]);
       })
       .catch(console.error);

@@ -119,7 +119,7 @@
   /*Button*/
   .primary-btn {
     @apply px-[24px] py-[16px] button-text rounded-[12px] button-text
-     bg-primary-main text-accent-main  hover:text-primary-main hover:bg-accent-main;
+     bg-primary-main text-shade-white  hover:text-shade-white hover:bg-primary-active;
   }
   .disable-btn {
     @apply px-[24px] py-[16px] border-[2px] rounded-[12px] button-text
