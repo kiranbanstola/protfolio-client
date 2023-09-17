@@ -44,7 +44,7 @@ const WorkPage = () => {
           buttontype={"disablebutton"}
           buttonlabel="Ongoing Project"
         />
-        <WorkDone
+        {/* <WorkDone
           projectName="Mero Padhai"
           projectDescription=" Turn this IMPOSSIBLE to POSSIBLE with us because, padhai सम्भव छ!"
           workList="Web App · Mobile App "
@@ -67,7 +67,7 @@ const WorkPage = () => {
           projectLink="https://everestbuzz.com/"
           buttontype={"secondarybutton"}
           buttonlabel="View Project"
-        />
+        /> */}
         {/* <WorkDone
           projectName="Mero Homestay"
           projectDescription="MeroHomestay provides all the information you need to find the perfect homestay for your next trip."
