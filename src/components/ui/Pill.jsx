@@ -25,7 +25,7 @@ const Pill = ({ text, color }) => {
         "bg-blue-100 text-blue-500 border-[1.5px] border-blue-500";
       break;
     case "dark":
-      bgColorClasses = "bg-primary-main/80 text-shade-white ";
+      bgColorClasses = "bg-primary-active/40 text-shade-white ";
       break;
 
     default:

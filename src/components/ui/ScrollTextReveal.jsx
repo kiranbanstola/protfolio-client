@@ -28,7 +28,7 @@ const ScrollTextReveal = ({ children, start = "top 80%", end = "top 20%" }) => {
   }, [start, end]); // Add start and end to the dependency array
 
   return (
-    <div className="text-neutral-200" ref={revealTypeRef}>
+    <div className="text-content-tertiary" ref={revealTypeRef}>
       {children}
     </div>
   );

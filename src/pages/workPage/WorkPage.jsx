@@ -4,10 +4,10 @@ import restroX from "../../assets/image/work/restroX.png";
 import restroXLogo from "../../assets/image/work/restroXLogo.png";
 import booklifter from "../../assets/image/work/booklifter.png";
 import booklifterLogo from "../../assets/image/work/booklifterLogo.png";
-import trippybug from "../../assets/image/work/trippybug.png";
-import trippybugLogo from "../../assets/image/work/trippybugLogo.png";
-import homestay from "../../assets/image/work/homestay.png";
-import homestayLogo from "../../assets/image/work/homestayLogo.png";
+// import trippybug from "../../assets/image/work/trippybug.png";
+// import trippybugLogo from "../../assets/image/work/trippybugLogo.png";
+// import homestay from "../../assets/image/work/homestay.png";
+// import homestayLogo from "../../assets/image/work/homestayLogo.png";
 import everestbuzz from "../../assets/image/work/everestbuzz.png";
 import everestbuzzLogo from "../../assets/image/work/everestbuzzLogo.png";
 import meropadhai from "../../assets/image/work/meropadhai.png";
@@ -68,7 +68,7 @@ const WorkPage = () => {
           buttontype={"secondarybutton"}
           buttonlabel="View Project"
         />
-        <WorkDone
+        {/* <WorkDone
           projectName="Mero Homestay"
           projectDescription="MeroHomestay provides all the information you need to find the perfect homestay for your next trip."
           workList="Website Design "
@@ -79,8 +79,8 @@ const WorkPage = () => {
           projectLink="https://merohomestay.com/"
           buttontype={"secondarybutton"}
           buttonlabel="View Project"
-        />
-        <WorkDone
+        /> */}
+        {/* <WorkDone
           projectName="TrippyBug"
           projectDescription="Trippybug, an idea evolved from travel enthusiastic fascinated with visiting and exploring lots of different genres."
           workList=" 
@@ -93,7 +93,7 @@ const WorkPage = () => {
           projectLink="https://www.trippybug.com/"
           buttontype={"secondarybutton"}
           buttonlabel="View Project"
-        />
+        /> */}
         <WorkDone
           projectName="Book Lifter"
           projectDescription="Book Lifter is a partnership-based library where user will have access to books from all over the world."

@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import client from "../../client.js";
 import MyButton from "./MyButton";
+import CaseStudyCardSkeleton from "../skeletonLoading/CaseStudyCardSkeleton.jsx";
 
 const CaseStudyCard = () => {
   const [allposts, setallposts] = useState([]);
@@ -39,9 +40,15 @@ const CaseStudyCard = () => {
       })
       .catch(console.error);
   }, []);
+  if (!allposts)
+    return (
+      <div className="flex flex-col gap-[24px]">
+        <CaseStudyCardSkeleton />
+      </div>
+    );
 
   return (
-    <section>
+    <section className="flex flex-col gap-[24px]">
       {allposts &&
         allposts.map((post, index) => (
           <Link

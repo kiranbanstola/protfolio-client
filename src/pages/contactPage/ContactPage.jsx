@@ -72,7 +72,7 @@ const ContactPage = () => {
             <span className="button-text ">Send Mail</span>
           </span>
           <ToastContainer
-            bodyClassName="text-neutral-600"
+            bodyClassName="text-content-primary"
             position="top-right"
             autoClose={4000}
             hideProgressBar={false}

@@ -44,7 +44,7 @@ const GalleryGroup = ({ bookData }) => {
       <div className="gallery flex justify-around w-full overflow-hidden">
         {galleryItems.map((item, index) => (
           <div
-            className="gallery-item flex justify-center items-center bg-neutral-200 h-[400px] overflow-hidden "
+            className="gallery-item flex justify-center items-center bg-background-default h-[400px] overflow-hidden "
             key={index}
             style={{
               flex: item.flex,

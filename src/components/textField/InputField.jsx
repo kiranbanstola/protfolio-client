@@ -1,7 +1,7 @@
 const InputField = ({ inputName, header, type, placeHolder }) => {
   return (
     <div className="flex flex-col w-full ">
-      <label className="text-neutral-700 heading-four">{header}</label>
+      <label className="text-content-primary heading-four">{header}</label>
 
       <input
         type={type}

@@ -16,6 +16,7 @@ import Mockups from "./section/Mockups";
 import Conclusion from "./section/Conclusion";
 import Accessibility from "./section/Accessibility";
 import Message from "./section/Message";
+import CaseStudySkeleton from "../../components/skeletonLoading/CaseStudySkeleton";
 // import ProgressBar from "../../components/ui/ProgressBar";
 
 // import imageUrlBuilder from "@sanity/image-url";
@@ -264,14 +265,17 @@ const CaseStudyDetails = () => {
         { slug }
       )
       .then((data) => {
-        console.log(data);
+        // console.log(data);
         setCasestudyDetails(data[0]);
       })
       .catch(console.error);
   }, [slug]);
   if (!casestudyDetails)
     return (
-      <div className=" flex mt-[240px] justify-center">Loading data...</div>
+      <div>
+        <CaseStudySkeleton />
+        {/* Loading data... */}
+      </div>
     );
 
   return (
