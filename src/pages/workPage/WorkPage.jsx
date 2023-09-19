@@ -30,9 +30,7 @@ const WorkPage = () => {
       <div className="flex flex-col gap-[24px]">
         {/* Sainty components */}
         <CaseStudyCard />
-
         {/* Project Card */}
-
         <WorkDone
           projectName="Edge Tracker"
           projectDescription=" Edge Tracker is a powerful platform for traders to control their trading activities, improve results, and make data-driven decisions."
@@ -44,7 +42,7 @@ const WorkPage = () => {
           buttontype={"disablebutton"}
           buttonlabel="Ongoing Project"
         />
-        {/* <WorkDone
+        <WorkDone
           projectName="Mero Padhai"
           projectDescription=" Turn this IMPOSSIBLE to POSSIBLE with us because, padhai सम्भव छ!"
           workList="Web App · Mobile App "
@@ -67,8 +65,8 @@ const WorkPage = () => {
           projectLink="https://everestbuzz.com/"
           buttontype={"secondarybutton"}
           buttonlabel="View Project"
-        /> */}
-        {/* <WorkDone
+        />
+        <WorkDone
           projectName="Mero Homestay"
           projectDescription="MeroHomestay provides all the information you need to find the perfect homestay for your next trip."
           workList="Website Design "
@@ -79,8 +77,8 @@ const WorkPage = () => {
           projectLink="https://merohomestay.com/"
           buttontype={"secondarybutton"}
           buttonlabel="View Project"
-        /> */}
-        {/* <WorkDone
+        />
+        <WorkDone
           projectName="TrippyBug"
           projectDescription="Trippybug, an idea evolved from travel enthusiastic fascinated with visiting and exploring lots of different genres."
           workList=" 
@@ -93,7 +91,7 @@ const WorkPage = () => {
           projectLink="https://www.trippybug.com/"
           buttontype={"secondarybutton"}
           buttonlabel="View Project"
-        /> */}
+        />
         <WorkDone
           projectName="Book Lifter"
           projectDescription="Book Lifter is a partnership-based library where user will have access to books from all over the world."
