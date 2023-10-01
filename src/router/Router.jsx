@@ -2,7 +2,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Header from "../components/header/Header";
 import Footer from "../components/footer/Footer";
 import appRoutes from "./appRoutes";
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 // import {  useState } from "react";
 import ScrollToTop from "./scroll-to-top";
 // import { IconChevronUp } from "@tabler/icons-react";
@@ -14,6 +14,8 @@ import ScrollToTop from "./scroll-to-top";
 const Router = () => {
   // const [displayScrollButton, setDisplayScrollButton] = useState(false);
 
+  // const pointerRef = useRef();
+
   useEffect(() => {
     // const scrollEvent = document.addEventListener("scroll", () => {
     //   if (document.documentElement.scrollTop >= 800) {
@@ -22,8 +24,37 @@ const Router = () => {
     // });
     // return () => window.removeEventListener("scroll", scrollEvent);
   }, []);
+
+  // useEffect(() => {
+  //   window.addEventListener("mousemove", (e) => {
+  //     let { clientX, clientY } = e;
+  //     const cursor = window.getComputedStyle(e.target)["cursor"];
+  //     if (cursor === "pointer") {
+  //       const elem = document.elementFromPoint(clientX, clientY);
+  //       const { width, height, left, top } = elem.getBoundingClientRect();
+  //       pointerRef.current.style.width = width + 10 + "px";
+  //       pointerRef.current.style.height = height + 10 + "px";
+  //       pointerRef.current.style.borderRadius = `${
+  //         window.getComputedStyle(elem)["borderRadius"]
+  //       }px`;
+  //       pointerRef.current.style.transform = `translate3d(${
+  //         left + (clientX - left - width / 2) * 0.1
+  //       }px , ${top - 245 + (clientY - top - height / 2) * 0.1}px, 0px)`;
+  //     } else {
+  //       pointerRef.current.style.width = 100 + "px";
+  //       pointerRef.current.style.height = 100 + "px";
+  //       pointerRef.current.style.borderRadius = "50%";
+  //       pointerRef.current.style.transform = `translate3d(${
+  //         clientX.toFixed(2) - 50
+  //       }px,${clientY.toFixed(2) - 280}px, 0px)`;
+  //     }
+  //     pointerRef.current.style.opacity = 1;
+  //   });
+  // }, []);
+
   return (
     <BrowserRouter>
+      {/* <div className="pointer" ref={pointerRef} /> */}
       <ScrollToTop />
       <Routes>
         {appRoutes.map((route) => {

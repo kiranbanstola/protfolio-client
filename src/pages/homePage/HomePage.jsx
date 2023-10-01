@@ -61,7 +61,6 @@ const HomePage = () => {
         <HeroSection />
         <MessageSection />
       </PageView>
-
       <ImageScroll imagesLeft={imagesLeft} imagesRight={imagesRight} />
       <PageView>
         {/* <RecentProjectSection /> */}

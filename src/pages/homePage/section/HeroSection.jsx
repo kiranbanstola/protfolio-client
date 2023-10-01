@@ -13,8 +13,7 @@ const HeroSection = () => {
       <span className="flex flex-col gap-[24px] ">
         <div className="tagline  text-content-primary text-center w-3/4 mx-auto">
           I'm Kiran, Product Designer creating seamless mobile and web
-          experiences, prioritizing user needs, and keeping their needs at the
-          center.
+          experiences, prioritizing user needs.
         </div>
         <div className="tagline  w-full text-center text-content-tertiary ">
           Currently at{" "}

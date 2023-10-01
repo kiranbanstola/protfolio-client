@@ -9,20 +9,24 @@ const AboutMeSection = () => {
   return (
     <section>
       <SectionTitle title="Hi, I'm Kiran & I'm a Product Designer." />
-      <div className="relative ">
-        <a
-          href="https://www.instagram.com/bastola_kapil/"
-          className="flex gap-[16px] items-center absolute right-[24px] bottom-[24px] scale-75  md:scale-100"
-        >
-          <span className="callout text-accent-main">@bastola_kapil</span>
-        </a>
-
+      <div className="flex flex-col gap-[16px] ">
         <img
           src={profile3}
           alt="kiran thumbnail"
           className="w-full rounded-[32px]  "
-          loading="eager"
+          loading="lazy"
         />
+        <div className="flex flex-row  justify-end gap-[8px]">
+          <div className="body-two text-content-tertiary">Captured by</div>
+          <a
+            href="https://www.instagram.com/bastola_kapil/"
+            className="underline body-two font-avertasemibold text-content-primary"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Kapil Banstola
+          </a>
+        </div>
       </div>
 
       <div className=" flex flex-col gap-[32px] mt-[32px]  text-center md:text-left tagline text-content-secondary">
@@ -67,16 +71,23 @@ const AboutMeSection = () => {
           user needs.
         </p> */}
         <p>
-          As a product designer, I craft the interface that will delight your
-          user experience. Whether it's a complex flow, I will balance the
-          functionality and aesthetics. Let's work together to combine your
-          vision and my expertise to build products people love.
+          As a product designer, Eager to take on new challenges to further
+          expand my skillset and experience. I enjoy tackling complex design
+          problems & applying creative solutions by collaborating with teams
+          from designing, development, and marketing to create products that
+          satisfy business needs.
         </p>
       </div>
       <div className="flex flex-row mt-[32px] gap-[16px]">
         <MyButton
           type="secondarybutton"
-          onClick={() => window.open("https://read.cv/kiranbanstola", "_blank")}
+          // onClick={() => window.open("https://read.cv/kiranbanstola", "_blank")}
+          onClick={() =>
+            window.open(
+              "https://drive.google.com/file/d/1tQSOC2EpEo3VrcdCEvt25tSOK_O6iG5E/view?usp=sharing",
+              "_blank"
+            )
+          }
         >
           View Resume
         </MyButton>

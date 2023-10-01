@@ -66,10 +66,12 @@ const Footer = () => {
         </section>
 
         {/* Copyright */}
-        <section className=" w-full mt-[120px] mb-[120px] flex justify-between text-content-tertiary body-one ">
-          <p className="text-left">© 2023 Kiran Banstola. All Right Reserved</p>
-          <p className="text-right">
-            designed and built myself. Last updated on August 20th, 2023.
+        <section className=" w-full mt-[120px] mb-[120px] flex flex-col md:flex-row justify-between  text-content-tertiary body-one ">
+          <p className=" text-center md:text-left">
+            © 2023 Kiran Banstola. All Right Reserved
+          </p>
+          <p className="text-center md:text-right">
+            designed and built myself. updated 20th September, 2023.
           </p>
         </section>
       </PageView>

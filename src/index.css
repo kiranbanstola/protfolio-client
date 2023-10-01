@@ -152,7 +152,7 @@
     @apply bg-[#fff2b2] px-[8px] md:px-[16px] md:rounded-[16px] rounded-[8px] inline-block rotate-[-2deg] hover:scale-105 transition ease-linear duration-[300ms];
   }
   .textbg3 {
-    @apply bg-[#b2f0ff] px-[8px] md:px-[16px] md:rounded-[16px] rounded-[8px] inline-block rotate-[-2deg] hover:scale-105 transition ease-linear duration-[300ms];
+    @apply bg-[#b2f0ff] px-[8px] md:px-[16px] md:rounded-[16px] rounded-[8px] inline-block rotate-[2deg] hover:scale-105 transition ease-linear duration-[300ms];
   }
 
   /* Nav Bar */

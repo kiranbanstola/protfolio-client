@@ -6,31 +6,27 @@ const Pill = ({ text, color }) => {
 
   switch (color) {
     case "red":
-      bgColorClasses = " bg-red-100 text-red-500 border-[1.5px] border-red-500";
+      bgColorClasses = " bg-red-100 text-red-800 border-[1.5px] border-red-800";
       break;
     case "yellow":
       bgColorClasses =
-        "bg-yellow-100 text-yellow-500 border-[1.5px] border-yellow-500";
+        "bg-yellow-100 text-yellow-800 border-[1.5px] border-yellow-800";
       break;
     case "green":
       bgColorClasses =
-        "bg-green-100 text-green-500 border-[1.5px] border-green-500";
+        "bg-green-100 text-green-800 border-[1.5px] border-green-800";
       break;
     case "orange":
       bgColorClasses =
-        "bg-orange-100 text-orange-500 border-[1.5px] border-orange-500";
+        "bg-orange-100 text-orange-800 border-[1.5px] border-orange-800";
       break;
     case "blue":
       bgColorClasses =
-        "bg-blue-100 text-blue-500 border-[1.5px] border-blue-500";
-      break;
-    case "dark":
-      bgColorClasses = "bg-primary-active/40 text-shade-white ";
+        "bg-blue-100 text-blue-800 border-[1.5px] border-blue-800";
       break;
 
     default:
-      bgColorClasses =
-        "bg-gray-100 text-gray-500 border-[1.5px] border-gray-300";
+      bgColorClasses = "bg-primary-active/40 text-shade-white ";
       break;
   }
 

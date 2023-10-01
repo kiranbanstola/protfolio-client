@@ -1,8 +1,12 @@
 import React, { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/all";
+import MyButton from "./MyButton";
+import { useNavigate } from "react-router-dom";
 
 const ImageScroll = ({ imagesLeft, imagesRight, name }) => {
+  const navigate = useNavigate();
+
   const imageContainerRef = useRef();
 
   useEffect(() => {
@@ -44,7 +48,7 @@ const ImageScroll = ({ imagesLeft, imagesRight, name }) => {
 
   return (
     <div
-      className="img-carousel my-[120px] flex flex-col gap-[48px]  overflow-x-hidden  "
+      className="img-carousel my-[120px] flex flex-col gap-[48px] justify-center overflow-x-hidden  "
       ref={imageContainerRef}
     >
       <div className="left flex flex-row justify-center gap-[48px]">
@@ -67,6 +71,12 @@ const ImageScroll = ({ imagesLeft, imagesRight, name }) => {
           />
         ))}
       </div>
+      <span className="flex w-full justify-center items-start ">
+        <MyButton type="primarybutton" onClick={() => navigate("/works")}>
+          {" "}
+          Explore Work
+        </MyButton>
+      </span>
     </div>
   );
 };

@@ -29,17 +29,15 @@ const ResourcesPage = () => {
             imgalt="Login Screen for Mobile"
             title="Mobile Login Flow"
             productlink="https://www.figma.com/community/file/1123832309722458855"
-            ptext="3200+ downloads"
-            pcolor="dark"
+            ptext="3300+ downloads"
             ctalabel="Get it Now"
           />
           <ResourcesCard
             imglink={iphone14screen}
-            imgalt="iphone 14 mockup"
-            title="iPhone 14 Mockup in Figma"
+            imgalt="iphone 15 mockup"
+            title="iPhone 15 Mockup"
             productlink="https://www.figma.com/community/file/1156219938430013840"
-            ptext="2800+ downloads"
-            pcolor="dark"
+            ptext="3000+ downloads"
             ctalabel="Get it Now"
           />
           <ResourcesCard
@@ -48,7 +46,6 @@ const ResourcesPage = () => {
             title="Website Login Flow"
             productlink="https://www.figma.com/community/file/1127692152903259483"
             ptext="700+ downloads"
-            pcolor="dark"
             ctalabel="Get it Now"
           />
           <ResourcesCard
@@ -57,7 +54,6 @@ const ResourcesPage = () => {
             title="Sticky Notes"
             productlink="https://www.figma.com/community/file/1213755320297965296"
             ptext="400+ downloads"
-            pcolor="dark"
             ctalabel="Get it Now"
           />
         </div>
