@@ -9,9 +9,8 @@ export const theme = {
         active: "#0C0F0D",
       },
       accent: {
-        main: "#18F784",
-        hover: "#42E18F",
-        active: "#21CF75",
+        main: "#14CF93",
+        hover: "#42E1AC",
       },
       content: {
         primary: "#0C0F0D",

@@ -85,16 +85,16 @@
 
   /*color change*/
   .bgprimaryvar {
-    @apply bg-primary-main hover:bg-primary-hover active:bg-primary-active;
+    @apply bg-primary-main hover:bg-primary-hover;
   }
   .bgaccentvar {
-    @apply bg-accent-main hover:bg-accent-hover active:bg-accent-active;
+    @apply bg-accent-main hover:bg-accent-hover;
   }
   .textprimaryvar {
-    @apply text-primary-main hover:text-primary-hover active:text-primary-active;
+    @apply text-primary-main hover:text-primary-hover;
   }
   .textaccentvar {
-    @apply text-accent-main hover:text-accent-hover active:text-accent-active;
+    @apply text-accent-main hover:text-accent-hover;
   }
 
   /*Animation Typw*/

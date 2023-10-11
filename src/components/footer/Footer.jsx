@@ -57,7 +57,7 @@ const Footer = () => {
                 href={item.link}
                 target="_blank"
                 rel="noreferrer"
-                className="heading-one text-primary-main hover:text-accent-active"
+                className="heading-one text-primary-main hover:text-accent-main"
               >
                 {item.name}
               </a>

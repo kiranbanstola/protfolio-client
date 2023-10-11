@@ -17,7 +17,7 @@ const ContactPage = () => {
 
     emailjs
       .sendForm(
-        "service_3xj063m",
+        "service_3w7tryf",
         "contact_form",
         form.current,
         "o_o3vQRY-Rximf10R"
