@@ -3,12 +3,10 @@ const HeroSection = () => {
   return (
     <section className=" flex flex-col w-full mb-[240px]  gap-[32px] ">
       {/* <MouseHover /> */}
-      {/* <span className="display-main text-neutral-900 text-center">
-        Empathize on Building <span className="textbg1">User-Centric</span>{" "}
-        Experience.
-      </span> */}
-      <span className="display-main text-primary-main text-center">
-        Building <span className="textbg1">User-Centric</span> Experience.
+
+      <span className="display-main text-primary-main text-center uppercase">
+        {/* Building <span className="textbg1">User-Centric</span> Experience. */}
+        Building User-Centric Experience.
       </span>
       <span className="flex flex-col gap-[24px] ">
         <div className="tagline  text-content-primary text-center w-3/4 mx-auto">
@@ -25,12 +23,14 @@ const HeroSection = () => {
             BlackTech.
           </a>
         </div>
-        <a href="/contact" className="flex justify-center w-full relative ">
-          <button className="flex items-center card-24 rounded-full px-[16px] relative py-[8px]  gap-[8px] w-fit body-one btn_glow_hover focus-within:scale-95 transition-all duration-300 ">
-            <div className="h-[8px] w-[8px] rounded-full bg-[#499557]  "></div>
-            Open to work.
-          </button>
-        </a>
+        <span className="w-full flex justify-center ">
+          <a href="/contact">
+            <button className="flex items-center card-24 rounded-full px-[16px] relative py-[8px]  gap-[8px] w-fit body-one btn_glow_hover focus-within:scale-95 transition-all duration-300 cursor-default hover:cursor-pointer ">
+              <div className="h-[8px] w-[8px] rounded-full bg-[#499557]  "></div>
+              Open to Work
+            </button>
+          </a>
+        </span>
       </span>
     </section>
   );

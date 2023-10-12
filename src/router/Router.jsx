@@ -2,7 +2,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Header from "../components/header/Header";
 import Footer from "../components/footer/Footer";
 import appRoutes from "./appRoutes";
-import { useEffect, useRef } from "react";
+// import { useEffect, useRef } from "react";
 // import {  useState } from "react";
 import ScrollToTop from "./scroll-to-top";
 // import { IconChevronUp } from "@tabler/icons-react";
@@ -16,14 +16,14 @@ const Router = () => {
 
   // const pointerRef = useRef();
 
-  useEffect(() => {
-    // const scrollEvent = document.addEventListener("scroll", () => {
-    //   if (document.documentElement.scrollTop >= 800) {
-    //     setDisplayScrollButton(true);
-    //   } else setDisplayScrollButton(false);
-    // });
-    // return () => window.removeEventListener("scroll", scrollEvent);
-  }, []);
+  // useEffect(() => {
+  // const scrollEvent = document.addEventListener("scroll", () => {
+  //   if (document.documentElement.scrollTop >= 800) {
+  //     setDisplayScrollButton(true);
+  //   } else setDisplayScrollButton(false);
+  // });
+  // return () => window.removeEventListener("scroll", scrollEvent);
+  // }, []);
 
   // useEffect(() => {
   //   window.addEventListener("mousemove", (e) => {

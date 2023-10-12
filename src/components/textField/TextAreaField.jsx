@@ -9,7 +9,7 @@ const TextAreaField = ({ inputName, header, placeHolder }) => {
         placeholder={placeHolder}
         required
         className="
-        resize-y row-3 customtextfield"
+        resize-y row-5 customtextfield"
       />
     </div>
   );

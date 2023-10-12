@@ -1,11 +1,12 @@
-import { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import cn from "classnames";
 import { Link, useLocation } from "react-router-dom";
 import useWindowSize from "../../utils/useWindowSize";
 import logo from "../../assets/logo.svg";
 import NavDrawer from "../navDrawer/NavDrawer";
 import headerData from "./headerData";
-import { List } from "@phosphor-icons/react";
+import { DotsThreeCircleVertical, List } from "@phosphor-icons/react";
+import DropdownMenu from "../ui/dropdownMenu/DropdownMenu";
 
 const Header = () => {
   const { pathname } = useLocation();
@@ -16,6 +17,9 @@ const Header = () => {
 
   const lastScrollPosition = useRef(0);
   const [isScrollingUp, setIsScrollingUp] = useState(true);
+  const [isDropdownMenuOpen, setDropdownMenuOpen] = useState(false);
+
+  const dropdownMenuRef = useRef();
 
   useEffect(() => {
     const checkScroll = (ev) => {
@@ -30,6 +34,7 @@ const Header = () => {
     window.addEventListener("scroll", checkScroll);
     return () => window.removeEventListener("scroll", checkScroll);
   }, []);
+
   useEffect(() => {
     const handleFocus = () => {
       setIsFocused(true);
@@ -50,21 +55,45 @@ const Header = () => {
     }
   }, []);
 
+  useEffect(() => {
+    const handleDocumentClick = (event) => {
+      if (
+        dropdownMenuRef.current &&
+        !dropdownMenuRef.current.contains(event.target)
+      ) {
+        setDropdownMenuOpen(false);
+      }
+    };
+
+    const handleScroll = () => {
+      setDropdownMenuOpen(false);
+    };
+
+    document.addEventListener("mousedown", handleDocumentClick);
+    document.addEventListener("scroll", handleScroll);
+
+    return () => {
+      document.removeEventListener("mousedown", handleDocumentClick);
+      document.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
+  const handleDropdownItemClick = () => {
+    setDropdownMenuOpen(false);
+  };
+
   if (width < 786) {
     return (
       <>
         <nav className="flex  mt-[24px] mx-[16px] justify-between fixed top-0 left-0 right-0 z-50">
           <Link to="/">
-            <div className="header-bg-square z-[999]">
-              <img src={logo} alt="logo" className="w-[40px] aspect-auto" />
+            <div
+              className="header-bg-square"
+              onClick={() => setIsNavDrawerOpened((state) => !state)}
+            >
+              <List size={24} />
             </div>
           </Link>
-          <div
-            className="header-bg-square"
-            onClick={() => setIsNavDrawerOpened((state) => !state)}
-          >
-            <List size={24} />
-          </div>
         </nav>
 
         <NavDrawer
@@ -98,24 +127,31 @@ const Header = () => {
               key={header.id}
               to={header.link}
               className={cn(" ", {
-                "header-active ":
+                "header-active":
                   header.link === "/"
                     ? pathname === header.link
                     : pathname.includes(header.link),
                 "header-inactive": header.link !== pathname,
               })}
+              onClick={handleDropdownItemClick} // Close the dropdown on list item click
             >
               {header.title}
             </Link>
           ))}
         </div>
-        {/* <div
+        <div
           className="header-bg-square"
-          onClick={() => setIsNavDrawerOpened((state) => !state)}
+          onClick={() => setDropdownMenuOpen((state) => !state)}
         >
-          <List size={24} />
-        </div> */}
+          <DotsThreeCircleVertical size={32} weight="bold" />
+        </div>
       </div>
+
+      {isDropdownMenuOpen && (
+        <div ref={dropdownMenuRef} className="absolute top-12 right-0 z-50">
+          <DropdownMenu />
+        </div>
+      )}
     </nav>
   );
 };

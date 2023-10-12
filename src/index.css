@@ -195,4 +195,12 @@
   .imagecaption {
     @apply body-one italic text-content-tertiary text-center;
   }
+
+  /* Menu Color */
+  .menuoption {
+    @apply flex items-center bg-background-neutral hover:bg-background-default rounded-[10px] gap-[8px] px-[16px] py-[8px] text-content-tertiary hover:text-content-primary heading-four;
+  }
+  .menubg {
+    @apply shadow-[0px_0px_2px_2px_rgba(0,0,0,0.06)] p-[6px] rounded-[16px] w-[180px] bg-background-neutral;
+  }
 }
