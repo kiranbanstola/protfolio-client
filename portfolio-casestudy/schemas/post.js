@@ -83,12 +83,18 @@ export default defineType({
             {
               type: 'block',
               styles: [
-                {title: 'Normal', value: 'normal'},
-                {title: 'Section Heading', value: 'sectionheading'},
+                {title: 'Heading', value: 'sectionheading'},
+                {title: 'Sub Heading', value: 'sectionsubheading'},
+                {title: 'Tagline', value: 'sectiontagline'},
+                {title: 'Body', value: 'sectionbody'},
+                {title: 'Img Caption', value: 'imagecaption'},
               ],
               components: {
                 input: CustomPortableText,
               },
+            },
+            {
+              type: 'image',
             },
           ],
         },

@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const ImageViewer = ({ src }) => {
+const ImageViewer = ({ src, alt }) => {
   const [fullscreen, setFullscreen] = useState(false);
 
   const toggleFullscreen = () => {
@@ -25,11 +25,11 @@ const ImageViewer = ({ src }) => {
       onClick={toggleFullscreen}
       className={`hover:cursor-zoom-in flex justify-center items-center transition-all  origin-center ease-[cubic-bezier(.14, .78, .89, .35)] duration-[600ms] ${
         fullscreen
-          ? "fixed inset-0  w-full h-full z-50  scale-100  lg:scale-105 xl:scale-[130%] 2xl:scale-[140%] bg-background-neutral/80"
-          : "relative scale-100"
+          ? "fixed inset-0  w-full h-full z-50  scale-100  lg:scale-[105%]  bg-background-neutral/80"
+          : "relative w-full "
       }`}
     >
-      <img src={src} alt="" />
+      <img src={src} alt={alt} />
     </div>
   );
 };
