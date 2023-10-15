@@ -1,4 +1,5 @@
 import {defineField, defineType} from 'sanity'
+import CustomPortableText from '../../src/components/CustomPortableText/CustomPortableText.jsx'
 
 export default defineType({
   name: 'post',
@@ -74,6 +75,25 @@ export default defineType({
           type: 'string',
         },
         {
+          name: 'body',
+          title: 'Body',
+          type: 'array',
+
+          of: [
+            {
+              type: 'block',
+              styles: [
+                {title: 'Normal', value: 'normal'},
+                {title: 'Section Heading', value: 'sectionheading'},
+              ],
+              components: {
+                input: CustomPortableText,
+              },
+            },
+          ],
+        },
+
+        {
           name: 'led',
           title: 'What I led',
           type: 'string',
@@ -87,16 +107,6 @@ export default defineType({
           },
         },
       ],
-      preview: {
-        select: {
-          body: 'body',
-        },
-        prepare({body}) {
-          return {
-            media: CustomPortableText({value: body}),
-          }
-        },
-      },
     }),
 
     //Project Link

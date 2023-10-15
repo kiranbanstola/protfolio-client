@@ -33,10 +33,11 @@ export const theme = {
       },
     },
     fontFamily: {
+      avertablack: ["Averta-Black", "sans-serif"],
       avertabold: ["Averta-Bold", "sans-serif"],
-      avertalight: ["Averta-Light", "sans-serif"],
-      avertaregular: ["Averta-Regular", "sans-serif"],
       avertasemibold: ["Averta-Semibold", "sans-serif"],
+      avertaregular: ["Averta-Regular", "sans-serif"],
+      avertalight: ["Averta-Light", "sans-serif"],
       kalam: ["Kalam", "handwriting"],
     },
   },

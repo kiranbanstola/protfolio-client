@@ -4,6 +4,7 @@ import {
   GooglePlayLogo,
 } from "@phosphor-icons/react";
 import ImageViewer from "../../../components/ui/ImageViewer";
+import CustomPortableText from "../../../components/CustomPortableText/CustomPortableText";
 
 const AboutProject = ({ project, projectintro, projectlink }) => {
   return (
@@ -49,6 +50,13 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
         <div>
           <div className="sectionheading">Overview</div>
           <div className="sectiontagline">{projectintro.overview}</div>
+        </div>
+      )}
+
+      {projectintro && (
+        <div>
+          <div className="sectionheading">Body</div>
+          <CustomPortableText value={projectintro.body} />
         </div>
       )}
 

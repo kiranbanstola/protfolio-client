@@ -4,7 +4,7 @@ const HeroSection = () => {
     <section className=" flex flex-col w-full mb-[240px]  gap-[32px] ">
       {/* <MouseHover /> */}
 
-      <span className="display-main text-primary-main text-center uppercase">
+      <span className="display-main text-primary-main text-center uppercase ">
         {/* Building <span className="textbg1">User-Centric</span> Experience. */}
         Building User-Centric Experience.
       </span>

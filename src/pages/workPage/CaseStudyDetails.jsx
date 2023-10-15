@@ -51,6 +51,16 @@ const CaseStudyDetails = () => {
 
         projectintro{
           overview,
+          body[]{
+            ...,
+            _type == "block" => {
+              ...,
+            },
+            type == "image" => {
+              ...,
+              asset->
+            }
+          },
           led,
           introImage{
             asset->{
@@ -265,7 +275,7 @@ const CaseStudyDetails = () => {
         { slug }
       )
       .then((data) => {
-        // console.log(data);
+        console.log(data);
         setCasestudyDetails(data[0]);
       })
       .catch(console.error);
@@ -274,7 +284,6 @@ const CaseStudyDetails = () => {
     return (
       <div>
         <CaseStudySkeleton />
-        {/* Loading data... */}
       </div>
     );
 
