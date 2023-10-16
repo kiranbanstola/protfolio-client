@@ -1,5 +1,5 @@
 import React from "react";
-import ImageViewer from "../../../components/ui/ImageViewer";
+import CustomPortableText from "../../../components/CustomPortableText/CustomPortableText";
 
 const Problem = ({ problem }) => {
   if (!problem) {
@@ -10,17 +10,7 @@ const Problem = ({ problem }) => {
     <section className="flex flex-col gap-[48px] ">
       {/* Problem Section */}
 
-      {problem?.overview && (
-        <div className="flex flex-col gap-[8px]">
-          <div className="sectionheading">Problem</div>
-          <div className="sectiontagline ">{problem?.overview}</div>
-        </div>
-      )}
-      {problem?.problemimage.map((problemimage, index) => (
-        <div key={index}>
-          <ImageViewer src={problemimage?.image.asset.url} />
-        </div>
-      ))}
+      {problem?.overview && <CustomPortableText value={problem.overview} />}
     </section>
   );
 };

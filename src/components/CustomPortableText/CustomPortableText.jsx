@@ -7,19 +7,19 @@ const CustomPortableText = ({ value }) => {
     // Block Details
     block: {
       sectionheading: ({ children }) => {
-        return <p className="sectionheading">{children}</p>;
+        return <span className="sectionheading">{children}</span>;
       },
       sectionsubheading: ({ children }) => {
-        return <p className="sectionsubheading">{children}</p>;
+        return <span className="sectionsubheading">{children}</span>;
       },
       sectiontagline: ({ children }) => {
-        return <p className="sectiontagline">{children}</p>;
+        return <span className="sectiontagline">{children}</span>;
       },
       sectionbody: ({ children }) => {
-        return <p className="sectionbody">{children}</p>;
+        return <span className="sectionbody">{children}</span>;
       },
       imagecaption: ({ children }) => {
-        return <p className="imagecaption">{children}</p>;
+        return <span className="imagecaption">{children}</span>;
       },
     },
     // Image Details

@@ -48,20 +48,10 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
       {/* Overview */}
       {projectintro && (
         <div>
-          <div className="sectionheading">Overview</div>
-          <div className="sectiontagline">{projectintro.overview}</div>
+          <CustomPortableText value={projectintro.overview} />
         </div>
       )}
 
-      {projectintro && (
-        <div>
-          <div className="sectionheading">Body</div>
-          <CustomPortableText value={projectintro.body} />
-        </div>
-      )}
-
-      {/* Led */}
-      {projectintro && <div className="sectiontagline">{projectintro.led}</div>}
       {/* Role, Duration, Team */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[16px]">
         <span>

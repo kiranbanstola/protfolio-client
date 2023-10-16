@@ -50,8 +50,7 @@ const CaseStudyDetails = () => {
           
 
         projectintro{
-          overview,
-          body[]{
+          overview[]{
             ...,
             _type == "block" => {
               ...,
@@ -61,7 +60,6 @@ const CaseStudyDetails = () => {
               asset->
             }
           },
-          led,
           introImage{
             asset->{
               _id,
@@ -79,20 +77,30 @@ const CaseStudyDetails = () => {
 
 
         problem {
-          overview,
-          problemimage[]{
-            image{
-              asset-> {
-                _id,
-                url
-              }
+          overview[]{
+            ...,
+            _type == "block" => {
+              ...,
             },
+            type == "image" => {
+              ...,
+              asset->
+            }
           },
         },
 
 
         goal {
-          overview,
+          overview[]{
+            ...,
+            _type == "block" => {
+              ...,
+            },
+            type == "image" => {
+              ...,
+              asset->
+            }
+          },
           successmetrics[] {
             heading,  
             description,
@@ -101,84 +109,58 @@ const CaseStudyDetails = () => {
           
         
         solution {
-          overview,
-          solutionimage[]{
-            image{
-              asset-> {
-                _id,
-                url
-              }
+          overview[]{
+            ...,
+            _type == "block" => {
+              ...,
             },
+            type == "image" => {
+              ...,
+              asset->
+            }
           },
         },
 
         
         research {
-          overview,
-          userInterview {
-            description,
-            outcome[] {
-              image{
-                asset-> {
-                  _id,
-                  url
-                }
-              },
+          overview[]{
+            ...,
+            _type == "block" => {
+              ...,
+            },
+            type == "image" => {
+              ...,
+              asset->
             }
           },
-          persona {
+          successmetrics[] {
+            heading,  
             description,
-            details[] {
-              image {
-                asset->{
-                  _id,
-                  url
-                }
-              },
-            }
           },
-          emapthyMapping {
-            description,
-            users[] {
-              image {
-                asset->{
-                  _id,
-                  url
-                }
-              },
-            }
-          },
+
+          
           painPoints[] {
             heading,
             description,
-          },
-          competitiveAnalysis {
-            description,
-            details[] {
-              image {
-                asset->{
-                  _id,
-                  url
-                }
-              },
-            }
-          },
-          secondaryResearch {
-            description,
-            researchDetails[] {
-              image {
-                asset->{
-                  _id,
-                  url
-                }
-              },
-            }
           },
         },
 
 
         challenge {
-          overview,
+          overview[]{
+            ...,
+            _type == "block" => {
+              ...,
+            },
+            type == "image" => {
+              ...,
+              asset->
+            }
+          },
+          successmetrics[] {
+            heading,  
+            description,
+          },
           points[] {
             heading,
             description,
@@ -193,33 +175,15 @@ const CaseStudyDetails = () => {
 
 
         wireframe {
-          description,
-          paperwireframe[] {
-            description,
-            image {
-              asset-> {
-                _id,
-                url
-              }
+          overview[]{
+            ...,
+            _type == "block" => {
+              ...,
             },
-          },
-          digitalwireframe[] {
-            description,
-            image {
-              asset-> {
-                _id,
-                url
-              }
-            },
-          },
-          lofiwireframe[] {
-            description,
-            image {
-              asset-> {
-                _id,
-                url
-              }
-            },
+            type == "image" => {
+              ...,
+              asset->
+            }
           },
         },
 
@@ -231,16 +195,15 @@ const CaseStudyDetails = () => {
 
 
         mockups {
-          description,
-          mockupdesign[] {
-            heading,
-            description,
-            image {
-              asset-> {
-                _id,
-                url
-              }
+          overview[]{
+            ...,
+            _type == "block" => {
+              ...,
             },
+            type == "image" => {
+              ...,
+              asset->
+            }
           },
         },   
         

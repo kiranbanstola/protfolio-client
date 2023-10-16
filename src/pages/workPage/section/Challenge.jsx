@@ -1,5 +1,6 @@
 import React from "react";
 import ImageViewer from "../../../components/ui/ImageViewer";
+import CustomPortableText from "../../../components/CustomPortableText/CustomPortableText";
 
 const Challenge = ({ challenge }) => {
   if (!challenge) {
@@ -8,13 +9,7 @@ const Challenge = ({ challenge }) => {
 
   return (
     <section className="flex flex-col gap-[48px]">
-      {/* Challenges */}
-      {challenge?.overview && (
-        <div className="flex flex-col gap-[8px]">
-          <div className="sectionheading">Challenge</div>
-          <div className="sectiontagline">{challenge?.overview}</div>
-        </div>
-      )}
+      {challenge?.overview && <CustomPortableText value={challenge.overview} />}
 
       {/* Challenge Design */}
       {challenge?.points && (

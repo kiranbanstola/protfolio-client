@@ -72,11 +72,6 @@ export default defineType({
         {
           name: 'overview',
           title: 'Overview',
-          type: 'string',
-        },
-        {
-          name: 'body',
-          title: 'Body',
           type: 'array',
 
           of: [
@@ -85,7 +80,7 @@ export default defineType({
               styles: [
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
-                {title: 'Tagline', value: 'sectiontagline'},
+                {title: 'Normal', value: 'sectiontagline'},
                 {title: 'Body', value: 'sectionbody'},
                 {title: 'Img Caption', value: 'imagecaption'},
               ],
@@ -99,11 +94,6 @@ export default defineType({
           ],
         },
 
-        {
-          name: 'led',
-          title: 'What I led',
-          type: 'string',
-        },
         {
           name: 'introImage',
           title: 'Project Main Image',
@@ -148,22 +138,24 @@ export default defineType({
         {
           name: 'overview',
           title: 'Overview',
-          type: 'string',
-        },
-        {
-          name: 'problemimage',
-          title: 'Problem Image [690*450px]@2x',
           type: 'array',
+
           of: [
             {
-              type: 'object',
-              fields: [
-                {
-                  name: 'image',
-                  title: 'Image',
-                  type: 'image',
-                },
+              type: 'block',
+              styles: [
+                {title: 'Heading', value: 'sectionheading'},
+                {title: 'Sub Heading', value: 'sectionsubheading'},
+                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Body', value: 'sectionbody'},
+                {title: 'Img Caption', value: 'imagecaption'},
               ],
+              components: {
+                input: CustomPortableText,
+              },
+            },
+            {
+              type: 'image',
             },
           ],
         },
@@ -179,8 +171,28 @@ export default defineType({
         {
           name: 'overview',
           title: 'Overview',
-          type: 'string',
+          type: 'array',
+
+          of: [
+            {
+              type: 'block',
+              styles: [
+                {title: 'Heading', value: 'sectionheading'},
+                {title: 'Sub Heading', value: 'sectionsubheading'},
+                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Body', value: 'sectionbody'},
+                {title: 'Img Caption', value: 'imagecaption'},
+              ],
+              components: {
+                input: CustomPortableText,
+              },
+            },
+            {
+              type: 'image',
+            },
+          ],
         },
+
         {
           name: 'successmetrics',
           title: 'Success Metrics',
@@ -215,22 +227,24 @@ export default defineType({
         {
           name: 'overview',
           title: 'Overview',
-          type: 'string',
-        },
-        {
-          name: 'solutionimage',
-          title: 'Solution Images',
           type: 'array',
+
           of: [
             {
-              type: 'object',
-              fields: [
-                {
-                  name: 'image',
-                  title: 'Image',
-                  type: 'image',
-                },
+              type: 'block',
+              styles: [
+                {title: 'Heading', value: 'sectionheading'},
+                {title: 'Sub Heading', value: 'sectionsubheading'},
+                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Body', value: 'sectionbody'},
+                {title: 'Img Caption', value: 'imagecaption'},
               ],
+              components: {
+                input: CustomPortableText,
+              },
+            },
+            {
+              type: 'image',
             },
           ],
         },
@@ -246,95 +260,28 @@ export default defineType({
         {
           name: 'overview',
           title: 'Overview',
-          type: 'string',
-        },
-        {
-          name: 'userInterview',
-          title: 'User Interview',
-          type: 'object',
-          fields: [
+          type: 'array',
+
+          of: [
             {
-              name: 'description',
-              title: 'Description',
-              type: 'string',
+              type: 'block',
+              styles: [
+                {title: 'Heading', value: 'sectionheading'},
+                {title: 'Sub Heading', value: 'sectionsubheading'},
+                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Body', value: 'sectionbody'},
+                {title: 'Img Caption', value: 'imagecaption'},
+              ],
+              components: {
+                input: CustomPortableText,
+              },
             },
             {
-              name: 'outcome',
-              title: 'Interview Outcome',
-              type: 'array',
-              of: [
-                {
-                  type: 'object',
-                  fields: [
-                    {
-                      name: 'image',
-                      title: 'Image',
-                      type: 'image',
-                    },
-                  ],
-                },
-              ],
+              type: 'image',
             },
           ],
         },
-        {
-          name: 'persona',
-          title: 'Persona',
-          type: 'object',
-          fields: [
-            {
-              name: 'description',
-              title: 'Description',
-              type: 'string',
-            },
-            {
-              name: 'details',
-              title: 'Persona Details',
-              type: 'array',
-              of: [
-                {
-                  type: 'object',
-                  fields: [
-                    {
-                      name: 'image',
-                      title: 'Image',
-                      type: 'image',
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-        {
-          name: 'empathyMapping',
-          title: 'Empathy Mapping',
-          type: 'object',
-          fields: [
-            {
-              name: 'description',
-              title: 'Description',
-              type: 'string',
-            },
-            {
-              name: 'users',
-              title: 'Empathy Mapping User',
-              type: 'array',
-              of: [
-                {
-                  type: 'object',
-                  fields: [
-                    {
-                      name: 'image',
-                      title: 'Image',
-                      type: 'image',
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
+
         {
           name: 'painPoints',
           title: 'Pain Points',
@@ -357,64 +304,6 @@ export default defineType({
             },
           ],
         },
-        {
-          name: 'competitiveAnalysis',
-          title: 'Competitive Analysis',
-          type: 'object',
-          fields: [
-            {
-              name: 'description',
-              title: 'Description',
-              type: 'string',
-            },
-            {
-              name: 'details',
-              title: 'Details',
-              type: 'array',
-              of: [
-                {
-                  type: 'object',
-                  fields: [
-                    {
-                      name: 'image',
-                      title: 'Image',
-                      type: 'image',
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-        {
-          name: 'secondaryResearch',
-          title: 'Secondary Research',
-          type: 'object',
-          fields: [
-            {
-              name: 'description',
-              title: 'Description',
-              type: 'string',
-            },
-            {
-              name: 'researchDetails',
-              title: 'Secondary Research Details',
-              type: 'array',
-              of: [
-                {
-                  type: 'object',
-                  fields: [
-                    {
-                      name: 'image',
-                      title: 'Image',
-                      type: 'image',
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
       ],
     }),
 
@@ -427,8 +316,28 @@ export default defineType({
         {
           name: 'overview',
           title: 'Overview',
-          type: 'string',
+          type: 'array',
+
+          of: [
+            {
+              type: 'block',
+              styles: [
+                {title: 'Heading', value: 'sectionheading'},
+                {title: 'Sub Heading', value: 'sectionsubheading'},
+                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Body', value: 'sectionbody'},
+                {title: 'Img Caption', value: 'imagecaption'},
+              ],
+              components: {
+                input: CustomPortableText,
+              },
+            },
+            {
+              type: 'image',
+            },
+          ],
         },
+
         {
           name: 'points',
           title: 'Challenges Occured',
@@ -466,73 +375,26 @@ export default defineType({
       type: 'object',
       fields: [
         {
-          name: 'description',
-          title: 'Design Description (short description)',
-          type: 'string',
-        },
-        {
-          name: 'paperwireframe',
-          title: 'Paper Wireframe',
+          name: 'overview',
+          title: 'Overview',
           type: 'array',
+
           of: [
             {
-              type: 'object',
-              fields: [
-                {
-                  name: 'description',
-                  title: 'Description',
-                  type: 'string',
-                },
-                {
-                  name: 'image',
-                  title: 'Image',
-                  type: 'image',
-                },
+              type: 'block',
+              styles: [
+                {title: 'Heading', value: 'sectionheading'},
+                {title: 'Sub Heading', value: 'sectionsubheading'},
+                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Body', value: 'sectionbody'},
+                {title: 'Img Caption', value: 'imagecaption'},
               ],
+              components: {
+                input: CustomPortableText,
+              },
             },
-          ],
-        },
-        {
-          name: 'digitalwireframe',
-          title: 'Digital Wireframe with Explanation of Elements',
-          type: 'array',
-          of: [
             {
-              type: 'object',
-              fields: [
-                {
-                  name: 'description',
-                  title: 'Description',
-                  type: 'string',
-                },
-                {
-                  name: 'image',
-                  title: 'Image',
-                  type: 'image',
-                },
-              ],
-            },
-          ],
-        },
-        {
-          name: 'lofiwireframe',
-          title: 'Low Fidelity Prototype (Flow of the User)',
-          type: 'array',
-          of: [
-            {
-              type: 'object',
-              fields: [
-                {
-                  name: 'description',
-                  title: 'Description',
-                  type: 'string',
-                },
-                {
-                  name: 'image',
-                  title: 'Image',
-                  type: 'image',
-                },
-              ],
+              type: 'image',
             },
           ],
         },
@@ -570,34 +432,26 @@ export default defineType({
       type: 'object',
       fields: [
         {
-          name: 'description',
-          title: 'Design Description (short description)',
-          type: 'string',
-        },
-        {
-          name: 'mockupdesign',
-          title: 'Final Design',
+          name: 'overview',
+          title: 'Overview',
           type: 'array',
+
           of: [
             {
-              type: 'object',
-              fields: [
-                {
-                  name: 'heading',
-                  title: 'Heading [Flow Name eg. Customer Details Page]',
-                  type: 'string',
-                },
-                {
-                  name: 'description',
-                  title: 'Description [Feature Added eg. Now we have added]',
-                  type: 'string',
-                },
-                {
-                  name: 'image',
-                  title: 'Image',
-                  type: 'image',
-                },
+              type: 'block',
+              styles: [
+                {title: 'Heading', value: 'sectionheading'},
+                {title: 'Sub Heading', value: 'sectionsubheading'},
+                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Body', value: 'sectionbody'},
+                {title: 'Img Caption', value: 'imagecaption'},
               ],
+              components: {
+                input: CustomPortableText,
+              },
+            },
+            {
+              type: 'image',
             },
           ],
         },

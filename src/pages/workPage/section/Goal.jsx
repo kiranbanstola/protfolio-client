@@ -1,5 +1,6 @@
 import React from "react";
 import HeadingDescCard from "../../../components/casestudy/HeadingDescCard";
+import CustomPortableText from "../../../components/CustomPortableText/CustomPortableText";
 
 const Goal = ({ goal }) => {
   if (!goal) {
@@ -9,12 +10,7 @@ const Goal = ({ goal }) => {
   return (
     <section className="flex flex-col gap-[48px]">
       {/* Goal Section */}
-      {goal?.overview && (
-        <div className="flex flex-col  gap-[8px]">
-          <div className="sectionheading ">Goal</div>
-          <div className="sectiontagline">{goal?.overview}</div>
-        </div>
-      )}
+      {goal?.overview && <CustomPortableText value={goal.overview} />}
 
       {/*Success  Metrics*/}
       {goal?.successmetrics && (
