@@ -78,9 +78,10 @@ export default defineType({
             {
               type: 'block',
               styles: [
+                {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
-                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Tagline', value: 'sectiontagline'},
                 {title: 'Body', value: 'sectionbody'},
                 {title: 'Img Caption', value: 'imagecaption'},
               ],
@@ -144,6 +145,7 @@ export default defineType({
             {
               type: 'block',
               styles: [
+                {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
                 {title: 'Normal', value: 'sectiontagline'},
@@ -177,6 +179,7 @@ export default defineType({
             {
               type: 'block',
               styles: [
+                {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
                 {title: 'Normal', value: 'sectiontagline'},
@@ -233,6 +236,7 @@ export default defineType({
             {
               type: 'block',
               styles: [
+                {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
                 {title: 'Normal', value: 'sectiontagline'},
@@ -266,6 +270,7 @@ export default defineType({
             {
               type: 'block',
               styles: [
+                {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
                 {title: 'Normal', value: 'sectiontagline'},
@@ -322,6 +327,7 @@ export default defineType({
             {
               type: 'block',
               styles: [
+                {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
                 {title: 'Normal', value: 'sectiontagline'},
@@ -383,6 +389,7 @@ export default defineType({
             {
               type: 'block',
               styles: [
+                {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
                 {title: 'Normal', value: 'sectiontagline'},
@@ -440,6 +447,7 @@ export default defineType({
             {
               type: 'block',
               styles: [
+                {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
                 {title: 'Normal', value: 'sectiontagline'},

@@ -54,7 +54,7 @@
   }
 
   .tagline {
-    @apply font-avertaregular text-[16px] md:text-[18px] lg:text-[20px] leading-[180%];
+    @apply font-avertaregular text-[24px] md:text-[18px] lg:text-[20px] leading-[180%];
   }
 
   .heading-one {
@@ -184,6 +184,9 @@
   }
 
   /*Casestudy text css*/
+  .sectiontitle {
+    @apply heading-three text-content-secondary;
+  }
   .sectionheading {
     @apply heading-three text-content-secondary;
   }
