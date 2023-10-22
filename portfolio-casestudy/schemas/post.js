@@ -125,24 +125,32 @@ export default defineType({
     defineField({
       name: 'background',
       title: 'Project Background ',
-      type: 'array',
-      of: [
+      type: 'object',
+      fields: [
         {
-          type: 'block',
-          styles: [
-            {title: 'Title', value: 'sectiontitle'},
-            {title: 'Heading', value: 'sectionheading'},
-            {title: 'Sub Heading', value: 'sectionsubheading'},
-            {title: 'Tagline', value: 'sectiontagline'},
-            {title: 'Body', value: 'sectionbody'},
-            {title: 'Img Caption', value: 'imagecaption'},
+          name: 'overview',
+          title: 'Overview',
+          type: 'array',
+
+          of: [
+            {
+              type: 'block',
+              styles: [
+                {title: 'Title', value: 'sectiontitle'},
+                {title: 'Heading', value: 'sectionheading'},
+                {title: 'Sub Heading', value: 'sectionsubheading'},
+                {title: 'Tagline', value: 'sectiontagline'},
+                {title: 'Body', value: 'sectionbody'},
+                {title: 'Img Caption', value: 'imagecaption'},
+              ],
+              components: {
+                input: CustomPortableText,
+              },
+            },
+            {
+              type: 'image',
+            },
           ],
-          components: {
-            input: CustomPortableText,
-          },
-        },
-        {
-          type: 'image',
         },
       ],
     }),

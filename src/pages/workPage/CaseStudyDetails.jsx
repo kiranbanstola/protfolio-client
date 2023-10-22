@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import client from "../../client.js";
 
-// import HeadingImage from "./section/HeadingImage";
 import AboutProject from "./section/AboutProject";
 import Problem from "./section/Problem";
 import Goal from "./section/Goal";
@@ -19,13 +18,6 @@ import Accessibility from "./section/Accessibility";
 import Message from "./section/Message";
 import CaseStudySkeleton from "../../components/skeletonLoading/CaseStudySkeleton";
 // import ProgressBar from "../../components/ui/ProgressBar";
-
-// import imageUrlBuilder from "@sanity/image-url";
-
-// const builder = imageUrlBuilder(client);
-// function urlFor(source) {
-//   return builder.image(source);
-// }
 
 const CaseStudyDetails = () => {
   const [casestudyDetails, setCasestudyDetails] = useState(null);
@@ -71,7 +63,7 @@ const CaseStudyDetails = () => {
         },
 
 
-        problem {
+        background{
           overview[]{
             ...,
             _type == "block" => {
@@ -85,19 +77,7 @@ const CaseStudyDetails = () => {
         },
 
 
-        background[] {
-            ...,
-            _type == "block" => {
-              ...,
-            },
-            type == "image" => {
-              ...,
-              asset->
-            }
-        },
-
-
-        goal {
+        goal{
           overview[]{
             ...,
             _type == "block" => {
@@ -115,7 +95,7 @@ const CaseStudyDetails = () => {
         },
           
         
-        solution {
+        solution{
           overview[]{
             ...,
             _type == "block" => {
@@ -129,7 +109,7 @@ const CaseStudyDetails = () => {
         },
 
         
-        research {
+        research{
           overview[]{
             ...,
             _type == "block" => {
@@ -146,14 +126,14 @@ const CaseStudyDetails = () => {
           },
 
           
-          painPoints[] {
+          painPoints[]{
             heading,
             description,
           },
         },
 
 
-        challenge {
+        challenge{
           overview[]{
             ...,
             _type == "block" => {
@@ -181,7 +161,7 @@ const CaseStudyDetails = () => {
         }, 
 
 
-        wireframe {
+        wireframe{
           overview[]{
             ...,
             _type == "block" => {
@@ -195,13 +175,13 @@ const CaseStudyDetails = () => {
         },
 
 
-        usabilitystudies[] {
+        usabilitystudies[]{
           heading,  
           description,
         },
 
 
-        mockups {
+        mockups{
           overview[]{
             ...,
             _type == "block" => {
@@ -215,7 +195,7 @@ const CaseStudyDetails = () => {
         },   
         
         
-        accessibility[] {
+        accessibility[]{
           heading,  
           description,
         },
@@ -245,7 +225,7 @@ const CaseStudyDetails = () => {
         { slug }
       )
       .then((data) => {
-        // console.log(data);
+        console.log(data);
         setCasestudyDetails(data[0]);
       })
       .catch(console.error);
@@ -269,7 +249,7 @@ const CaseStudyDetails = () => {
           projectintro={casestudyDetails?.projectintro}
           projectlink={casestudyDetails?.projectlink}
         />
-        <Background id="background" problem={casestudyDetails?.background} />
+        <Background id="background" background={casestudyDetails?.background} />
         <Problem id="problem" problem={casestudyDetails?.problem} />
         <Goal id="goal" goal={casestudyDetails.goal} />
         <Solution id="solution" solution={casestudyDetails.solution} />

@@ -7,7 +7,7 @@ const Background = ({ background }) => {
   }
   return (
     <section className="flex flex-col gap-[48px] ">
-      <CustomPortableText value={background} />
+      {background && <CustomPortableText value={background.overview} />}
     </section>
   );
 };
