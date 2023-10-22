@@ -94,15 +94,6 @@ export default defineType({
             },
           ],
         },
-
-        {
-          name: 'introImage',
-          title: 'Project Main Image',
-          type: 'image',
-          options: {
-            hotspot: true,
-          },
-        },
       ],
     }),
 
@@ -130,6 +121,32 @@ export default defineType({
       ],
     }),
 
+    //Meta Details
+    defineField({
+      name: 'background',
+      title: 'Project Background ',
+      type: 'array',
+      of: [
+        {
+          type: 'block',
+          styles: [
+            {title: 'Title', value: 'sectiontitle'},
+            {title: 'Heading', value: 'sectionheading'},
+            {title: 'Sub Heading', value: 'sectionsubheading'},
+            {title: 'Tagline', value: 'sectiontagline'},
+            {title: 'Body', value: 'sectionbody'},
+            {title: 'Img Caption', value: 'imagecaption'},
+          ],
+          components: {
+            input: CustomPortableText,
+          },
+        },
+        {
+          type: 'image',
+        },
+      ],
+    }),
+
     //Problem
     defineField({
       name: 'problem',
@@ -148,7 +165,7 @@ export default defineType({
                 {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
-                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Tagline', value: 'sectiontagline'},
                 {title: 'Body', value: 'sectionbody'},
                 {title: 'Img Caption', value: 'imagecaption'},
               ],
@@ -182,7 +199,7 @@ export default defineType({
                 {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
-                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Tagline', value: 'sectiontagline'},
                 {title: 'Body', value: 'sectionbody'},
                 {title: 'Img Caption', value: 'imagecaption'},
               ],
@@ -239,7 +256,7 @@ export default defineType({
                 {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
-                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Tagline', value: 'sectiontagline'},
                 {title: 'Body', value: 'sectionbody'},
                 {title: 'Img Caption', value: 'imagecaption'},
               ],
@@ -273,7 +290,7 @@ export default defineType({
                 {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
-                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Tagline', value: 'sectiontagline'},
                 {title: 'Body', value: 'sectionbody'},
                 {title: 'Img Caption', value: 'imagecaption'},
               ],
@@ -330,7 +347,7 @@ export default defineType({
                 {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
-                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Tagline', value: 'sectiontagline'},
                 {title: 'Body', value: 'sectionbody'},
                 {title: 'Img Caption', value: 'imagecaption'},
               ],
@@ -392,7 +409,7 @@ export default defineType({
                 {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
-                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Tagline', value: 'sectiontagline'},
                 {title: 'Body', value: 'sectionbody'},
                 {title: 'Img Caption', value: 'imagecaption'},
               ],
@@ -450,7 +467,7 @@ export default defineType({
                 {title: 'Title', value: 'sectiontitle'},
                 {title: 'Heading', value: 'sectionheading'},
                 {title: 'Sub Heading', value: 'sectionsubheading'},
-                {title: 'Normal', value: 'sectiontagline'},
+                {title: 'Tagline', value: 'sectiontagline'},
                 {title: 'Body', value: 'sectionbody'},
                 {title: 'Img Caption', value: 'imagecaption'},
               ],

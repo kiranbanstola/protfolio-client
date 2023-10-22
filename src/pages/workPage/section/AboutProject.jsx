@@ -3,7 +3,6 @@ import {
   ArrowUpRight,
   GooglePlayLogo,
 } from "@phosphor-icons/react";
-import ImageViewer from "../../../components/ui/ImageViewer";
 import CustomPortableText from "../../../components/CustomPortableText/CustomPortableText";
 
 const AboutProject = ({ project, projectintro, projectlink }) => {
@@ -45,6 +44,7 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
           </div>
         )}
       </div>
+
       {/* Overview */}
       {projectintro && (
         <div>
@@ -56,19 +56,17 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[16px]">
         <span>
           <div className="sectionsubheading">Role</div>
-          <div className="sectionbody">{project.role}</div>
+          <div className="sectiontagline">{project.role}</div>
         </span>
         <span>
           <div className="sectionsubheading">Duration</div>
-          <div className="sectionbody">{project.duration}</div>
+          <div className="sectiontagline">{project.duration}</div>
         </span>
         <span>
           <div className="sectionsubheading">Team</div>
-          <div className="sectionbody">{project.teamdescription}</div>
+          <div className="sectiontagline">{project.teamdescription}</div>
         </span>
       </div>
-      {/* Intro Image */}
-      {projectintro && <ImageViewer src={projectintro.introImage.asset.url} />}
     </section>
   );
 };

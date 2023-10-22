@@ -7,6 +7,7 @@ import client from "../../client.js";
 import AboutProject from "./section/AboutProject";
 import Problem from "./section/Problem";
 import Goal from "./section/Goal";
+import Background from "./section/Background";
 import Solution from "./section/Solution";
 import Research from "./section/Research";
 import Challenge from "./section/Challenge";
@@ -60,12 +61,6 @@ const CaseStudyDetails = () => {
               asset->
             }
           },
-          introImage{
-            asset->{
-              _id,
-              url
-            }
-          },
         },
 
 
@@ -87,6 +82,18 @@ const CaseStudyDetails = () => {
               asset->
             }
           },
+        },
+
+
+        background[] {
+            ...,
+            _type == "block" => {
+              ...,
+            },
+            type == "image" => {
+              ...,
+              asset->
+            }
         },
 
 
@@ -262,6 +269,7 @@ const CaseStudyDetails = () => {
           projectintro={casestudyDetails?.projectintro}
           projectlink={casestudyDetails?.projectlink}
         />
+        <Background id="background" problem={casestudyDetails?.background} />
         <Problem id="problem" problem={casestudyDetails?.problem} />
         <Goal id="goal" goal={casestudyDetails.goal} />
         <Solution id="solution" solution={casestudyDetails.solution} />

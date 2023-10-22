@@ -6,6 +6,9 @@ const CustomPortableText = ({ value }) => {
   const components = {
     // Block Details
     block: {
+      sectiontitle: ({ children }) => {
+        return <span className="sectiontitle">{children}</span>;
+      },
       sectionheading: ({ children }) => {
         return <span className="sectionheading">{children}</span>;
       },
