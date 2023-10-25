@@ -22,7 +22,7 @@ const BookSelfPage = () => {
           bookimage={thecreativitychallenge}
           showPill={true}
           text="Currently Reading"
-          color="green"
+          color="neutral"
         />
         <BookSelfCard
           booklink="https://www.goodreads.com/book/show/17290807-the-design-of-everyday-things"

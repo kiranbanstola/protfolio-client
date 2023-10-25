@@ -1,10 +1,8 @@
 const SectionTitle = ({ title, description, link, text }) => {
   return (
-    <section className=" flex flex-col text-left mt-[80px] mb-[48px] gap-[8px] ">
-      <p className="text-center md:text-left heading-one text-content-primary">
-        {title}
-      </p>
-      <span className=" text-center md:text-left tagline text-content-tertiary">
+    <section className=" flex flex-col text-left mt-[80px] md:mt-[120px] mb-[48px] ">
+      <p className="text-left display-section text-primary-main">{title}</p>
+      <span className=" text-left tagline text-content-tertiary">
         {description}{" "}
         <a
           href={link}

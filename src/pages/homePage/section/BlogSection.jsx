@@ -18,7 +18,7 @@ const BlogSection = () => {
           blogLink="https://kiranbanstola.medium.com/enhancing-ui-ux-design-with-story-scenarios-and-user-9ce02085ccf2"
           showPill={true}
           text="Storytelling"
-          color="gray"
+          color="neutral"
           blogTitle="Enhancing UI/UX Design with Story Scenarios"
           blogDate="July 29, 2023"
           blogRead="2 min Read"
@@ -29,7 +29,7 @@ const BlogSection = () => {
           blogLink="https://medium.com/@kiranbanstola/building-a-strong-brand-identity-with-a-design-system-51a72e40ca05"
           showPill={true}
           text="Design System"
-          color="gray"
+          color="neutral"
           blogTitle="Building a Strong Brand Identity with a Design System"
           blogDate="31 Dec, 2022"
           blogRead="3 min Read"

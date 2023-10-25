@@ -7,6 +7,12 @@ export default defineType({
   type: 'document',
   fields: [
     {
+      name: 'id',
+      title: 'ID',
+      type: 'string',
+    },
+
+    {
       name: 'slug',
       title: 'Slug',
       type: 'slug',
@@ -14,6 +20,18 @@ export default defineType({
         source: 'title',
         maxLength: 96,
       },
+    },
+
+    {
+      name: 'projectLink',
+      title: 'Project Link',
+      type: 'string',
+    },
+
+    {
+      name: 'buttonlabel',
+      title: 'Button Label',
+      type: 'string',
     },
 
     //Project Intro
@@ -121,10 +139,10 @@ export default defineType({
       ],
     }),
 
-    //Meta Details
+    //Background Details
     defineField({
       name: 'background',
-      title: 'Project Background ',
+      title: 'Project Background',
       type: 'object',
       fields: [
         {

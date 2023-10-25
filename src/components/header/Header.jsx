@@ -86,14 +86,17 @@ const Header = () => {
     return (
       <>
         <nav className="flex  mt-[24px] mx-[16px] justify-between fixed top-0 left-0 right-0 z-50">
-          <Link to="/">
-            <div
-              className="header-bg-square"
-              onClick={() => setIsNavDrawerOpened((state) => !state)}
-            >
-              <List size={24} />
-            </div>
-          </Link>
+          <div className="header-bg-square">
+            <Link to="/">
+              <img src={logo} alt="logo" className="w-[40px]  aspect-auto" />
+            </Link>
+          </div>
+          <div
+            className="header-bg-square"
+            onClick={() => setIsNavDrawerOpened((state) => !state)}
+          >
+            <List size={24} />
+          </div>
         </nav>
 
         <NavDrawer

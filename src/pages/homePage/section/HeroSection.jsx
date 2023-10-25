@@ -4,8 +4,7 @@ const HeroSection = () => {
     <section className=" flex flex-col w-full mb-[240px]  gap-[32px] ">
       {/* <MouseHover /> */}
 
-      <span className="display-main text-primary-main text-center uppercase ">
-        {/* Building <span className="textbg1">User-Centric</span> Experience. */}
+      <span className="display-main text-primary-main text-center uppercase  ">
         Building User-Centric Experience.
       </span>
       <span className="flex flex-col gap-[24px] ">
@@ -15,11 +14,11 @@ const HeroSection = () => {
         </div>
         <div className="tagline  w-full text-center text-content-tertiary ">
           Currently at{" "}
-          <a href="https://clinchtech.net/" className="underline ">
+          <a href="https://clinchtech.net/" className="link-one ">
             ClinchTech
           </a>
           , Previoulsy at{" "}
-          <a href="https://www.blacktech.com.np/" className="underline ">
+          <a href="https://www.blacktech.com.np/" className="link-one ">
             BlackTech.
           </a>
         </div>

@@ -22,7 +22,7 @@ const CaseStudyCardSkeleton = () => {
         {/* Skeleton for button */}
       </div>
       <div className=" flex md:w-1/2">
-        <div className="bg-background-default w-[100%] h-[375px] rounded-[24px]"></div>{" "}
+        <div className="bg-background-default w-[100%] h-[300px] rounded-[24px] m-[32px]"></div>{" "}
       </div>
       {/* Skeleton for image */}
     </section>

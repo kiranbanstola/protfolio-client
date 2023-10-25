@@ -33,12 +33,16 @@ export const theme = {
       },
     },
     fontFamily: {
+      CGblack: ["CabinetGrotesk-Black", "sans-serif"],
+      CGbold: ["CabinetGrotesk-Bold", "sans-serif"],
+      CGebold: ["CabinetGrotesk-EBold", "sans-serif"],
+      CGmedium: ["CabinetGrotesk-Medium", "sans-serif"],
+      CGregular: ["CabinetGrotesk-Regular", "sans-serif"],
       avertablack: ["Averta-Black", "sans-serif"],
       avertabold: ["Averta-Bold", "sans-serif"],
       avertasemibold: ["Averta-Semibold", "sans-serif"],
       avertaregular: ["Averta-Regular", "sans-serif"],
       avertalight: ["Averta-Light", "sans-serif"],
-      kalam: ["Kalam", "handwriting"],
     },
   },
   backgroundSize: {

@@ -1,6 +1,5 @@
 import PageView from "../../components/pageView/PageView";
 import HeroSection from "./section/HeroSection";
-// import RecentProjectSection from "./section/RecentProjectSection";
 import MessageSection from "./section/MessageSection";
 import BlogSection from "./section/BlogSection";
 import ReviewSection from "./section/ReviewSection";
@@ -63,7 +62,6 @@ const HomePage = () => {
       </PageView>
       <ImageScroll imagesLeft={imagesLeft} imagesRight={imagesRight} />
       <PageView>
-        {/* <RecentProjectSection /> */}
         <ReviewSection />
         <BlogSection />
       </PageView>

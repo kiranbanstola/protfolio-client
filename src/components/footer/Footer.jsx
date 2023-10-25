@@ -34,22 +34,25 @@ const Footer = () => {
           <p className="display-main leading-[100%] text-primary-main">
             Let's make something great together.
           </p>
-          <p className="tagline text-content-tertiary">
+          <p className="tagline text-content-secondary">
             Have a project or want to talk? Say{" "}
             <span
-              className="underline font-avertasemibold cursor-pointer text-content-primary hover:text-content-tertiary"
+              className="link-one cursor-pointer text-content-primary hover:text-content-tertiary"
               onClick={() =>
                 (window.location = "mailto:banstolakiran11@gmail.com")
               }
             >
-              hi@kiranbanstola.com
+              {/* hi@kiranbanstola.com */}
+              banstolakiran11@gmail.com
             </span>
           </p>
         </section>
 
         {/* Follow Me Setion */}
         <section className="flex flex-col text-center mt-[120px]  gap-[32px]">
-          <div className="tagline text-content-tertiary">Connect with me</div>
+          <div className="tagline uppercase text-content-secondary">
+            Connect with me
+          </div>
           <div className="flex flex-col items-center justify-center mt-[16px] gap-[48px] md:flex-row">
             {followLinks.map((item) => (
               <a
@@ -71,7 +74,7 @@ const Footer = () => {
             © 2023 Kiran Banstola. All Right Reserved
           </p>
           <p className="text-center md:text-right">
-            designed and built myself. updated 20th September, 2023.
+            designed and built myself. updated 25th November, 2023.
           </p>
         </section>
       </PageView>

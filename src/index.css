@@ -5,6 +5,35 @@
 /*Font Face  */
 
 @font-face {
+  font-family: "CabinetGrotesk-Black";
+  src: url("/public/Averta/CabinetGrotesk-Black.woff2");
+}
+@font-face {
+  font-family: "CabinetGrotesk-Bold";
+  src: url("/public/Averta/CabinetGrotesk-Bold.woff2");
+}
+@font-face {
+  font-family: "CabinetGrotesk-EBold";
+  src: url("/public/Averta/CabinetGrotesk-Extrabold.woff2");
+}
+@font-face {
+  font-family: "CabinetGrotesk-Medium";
+  src: url("/public/Averta/CabinetGrotesk-Medium.woff2");
+}
+@font-face {
+  font-family: "CabinetGrotesk-Regular";
+  src: url("/public/Averta/CabinetGrotesk-Regular.woff2");
+}
+
+@font-face {
+  font-family: "whyteblack";
+  src: url("/public/Averta/WhyteInktrap-Black.woff2");
+}
+@font-face {
+  font-family: "whytebold";
+  src: url("/public/Averta/WhyteInktrap-Bold.woff2");
+}
+@font-face {
   font-family: "Averta-Black";
   src: url("/public/Averta/AvertaStd-Black.woff2");
 }
@@ -23,10 +52,6 @@
 @font-face {
   font-family: "Averta-Light";
   src: url("/public/Averta/AvertaStd-Light.woff2");
-}
-@font-face {
-  font-family: "Kalam";
-  src: url("/public/Kalam/Kalam-Regular.woff2");
 }
 
 @layer utilities {
@@ -47,27 +72,25 @@
 @layer components {
   /*Font*/
   .display-main {
-    @apply font-avertablack text-[32px] md:text-[48px] lg:text-[72px] leading-[150%];
+    @apply font-CGblack text-[32px] md:text-[48px] lg:text-[72px] leading-[150%];
   }
   .display-section {
-    @apply font-avertabold text-[32px] lg:text-[48px] leading-[150%];
+    @apply font-CGblack text-[32px] lg:text-[48px] leading-[150%];
   }
-
-  .tagline {
-    @apply font-avertaregular text-[24px] md:text-[18px] lg:text-[20px] leading-[180%];
-  }
-
   .heading-one {
-    @apply font-avertabold text-[28px] md:text-[32px];
+    @apply font-avertabold text-[30px];
   }
   .heading-two {
-    @apply font-avertabold text-[24px];
+    @apply font-avertabold text-[26px];
   }
   .heading-three {
-    @apply font-avertabold text-[20px];
+    @apply font-avertasemibold text-[22px];
   }
   .heading-four {
     @apply font-avertasemibold text-[18px];
+  }
+  .tagline {
+    @apply font-avertaregular text-[16px] md:text-[18px] lg:text-[20px] leading-[180%];
   }
   .body-one {
     @apply font-avertaregular text-[16px] leading-[175%];
@@ -75,16 +98,23 @@
   .body-two {
     @apply font-avertaregular text-[14px];
   }
-
+  .link-one {
+    @apply font-avertasemibold text-[16px] md:text-[18px] lg:text-[20px] underline leading-[180%];
+  }
+  .link-two {
+    @apply font-avertasemibold  underline text-[14px];
+  }
   .button-text {
     @apply font-avertasemibold text-[14px] md:text-[16px];
   }
-
+  .highlight {
+    @apply font-avertasemibold text-primary-main italic underline;
+  }
+  /* .highlight {
+    @apply font-avertablack ;
+  } */
   .cookiefont {
     font-family: "Cookie", cursive;
-  }
-  .callout {
-    @apply font-kalam text-[18px];
   }
 
   /*color change*/

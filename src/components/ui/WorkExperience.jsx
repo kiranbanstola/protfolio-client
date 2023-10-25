@@ -42,7 +42,7 @@ const WorkExperience = ({
           </div>
           <div className="flex gap-[8px] body-one flex-col md:flex-row ">
             <span className="body-one text-content-tertiary">Projects:</span>
-            <span className="body-one text-content-primary font-avertasemibold">
+            <span className="heading-four text-content-primary ">
               {projects}
             </span>
           </div>
