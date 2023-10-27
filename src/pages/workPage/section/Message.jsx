@@ -4,7 +4,7 @@ const Message = ({ message }) => {
   }
 
   return (
-    <section className="flex flex-col gap-[48px] border-2 rounded-[8px] border-red-500 bg-red-500/[.10] p-[24px]">
+    <section className="flex flex-col gap-[48px] border-2 rounded-[8px] border-red-500  p-[24px]">
       {/* Outcome */}
       {message && <div className="sectiontagline text-red-500">{message}</div>}
     </section>

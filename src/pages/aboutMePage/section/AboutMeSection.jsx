@@ -16,11 +16,11 @@ const AboutMeSection = () => {
           className="w-full rounded-[32px]  "
           loading="lazy"
         />
-        <div className="flex flex-row  justify-end gap-[8px]">
-          <div className="body-two text-content-tertiary">Captured by</div>
+        <div className="flex flex-row body-two  justify-end gap-[8px]">
+          <div className=" text-content-tertiary">Captured by</div>
           <a
             href="https://www.instagram.com/bastola_kapil/"
-            className="link-two text-content-primary"
+            className="highlight text-content-primary"
             target="_blank"
             rel="noreferrer"
           >

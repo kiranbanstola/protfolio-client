@@ -31,7 +31,7 @@ const Pill = ({ text, color }) => {
 
   return (
     <div
-      className={`px-[10px] py-[4px] rounded-full h-fit w-fit font-avertaregular text-[14px] inline-block whitespace-nowrap  ${bgColorClasses}`}
+      className={`px-[10px] py-[4px] rounded-full h-fit w-fit body-two inline-block whitespace-nowrap  ${bgColorClasses}`}
     >
       {text}
     </div>

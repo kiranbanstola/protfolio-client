@@ -34,15 +34,14 @@ export const theme = {
     },
     fontFamily: {
       CGblack: ["CabinetGrotesk-Black", "sans-serif"],
-      CGbold: ["CabinetGrotesk-Bold", "sans-serif"],
-      CGebold: ["CabinetGrotesk-EBold", "sans-serif"],
-      CGmedium: ["CabinetGrotesk-Medium", "sans-serif"],
-      CGregular: ["CabinetGrotesk-Regular", "sans-serif"],
-      avertablack: ["Averta-Black", "sans-serif"],
-      avertabold: ["Averta-Bold", "sans-serif"],
-      avertasemibold: ["Averta-Semibold", "sans-serif"],
-      avertaregular: ["Averta-Regular", "sans-serif"],
-      avertalight: ["Averta-Light", "sans-serif"],
+      CGextrabold: ["CabinetGrotesk-ExtraBold", "sans-serif"],
+
+      GTregular: ["GTWalsheimPro-Regular", "sans-serif"],
+      GTmedium: ["GTWalsheimPro-Medium", "sans-serif"],
+      GTmediumoblique: ["GTWalsheimPro-MediumOblique", "sans-serif"],
+      GTblack: ["GTWalsheimPro-Black", "sans-serif"],
+      GTbold: ["GTWalsheimPro-Bold", "sans-serif"],
+      GTultrabold: ["GTWalsheimPro-UltraBold", "sans-serif"],
     },
   },
   backgroundSize: {

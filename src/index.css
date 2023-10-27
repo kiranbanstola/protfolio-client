@@ -5,53 +5,25 @@
 /*Font Face  */
 
 @font-face {
-  font-family: "CabinetGrotesk-Black";
-  src: url("/public/Averta/CabinetGrotesk-Black.woff2");
+  font-family: "GTWalsheimPro-Regular";
+  src: url("/public/font/GTWalsheimPro-Regular.woff2");
 }
 @font-face {
-  font-family: "CabinetGrotesk-Bold";
-  src: url("/public/Averta/CabinetGrotesk-Bold.woff2");
+  font-family: "GTWalsheimPro-Medium";
+  src: url("/public/font/GTWalsheimPro-Medium.woff2");
 }
 @font-face {
-  font-family: "CabinetGrotesk-EBold";
-  src: url("/public/Averta/CabinetGrotesk-Extrabold.woff2");
-}
-@font-face {
-  font-family: "CabinetGrotesk-Medium";
-  src: url("/public/Averta/CabinetGrotesk-Medium.woff2");
-}
-@font-face {
-  font-family: "CabinetGrotesk-Regular";
-  src: url("/public/Averta/CabinetGrotesk-Regular.woff2");
+  font-family: "GTWalsheimPro-MediumOblique";
+  src: url("/public/font/GTWalsheimPro-MediumOblique.woff2");
 }
 
 @font-face {
-  font-family: "whyteblack";
-  src: url("/public/Averta/WhyteInktrap-Black.woff2");
+  font-family: "CabinetGrotesk-Black";
+  src: url("/public/font/CabinetGrotesk-Black.woff2");
 }
 @font-face {
-  font-family: "whytebold";
-  src: url("/public/Averta/WhyteInktrap-Bold.woff2");
-}
-@font-face {
-  font-family: "Averta-Black";
-  src: url("/public/Averta/AvertaStd-Black.woff2");
-}
-@font-face {
-  font-family: "Averta-Bold";
-  src: url("/public/Averta/AvertaStd-Bold.woff2");
-}
-@font-face {
-  font-family: "Averta-Semibold";
-  src: url("/public/Averta/AvertaStd-Semibold.woff2");
-}
-@font-face {
-  font-family: "Averta-Regular";
-  src: url("/public/Averta/AvertaStd-Regular.woff2");
-}
-@font-face {
-  font-family: "Averta-Light";
-  src: url("/public/Averta/AvertaStd-Light.woff2");
+  font-family: "CabinetGrotesk-ExtraBold";
+  src: url("/public/font/CabinetGrotesk-Extrabold.woff2");
 }
 
 @layer utilities {
@@ -78,41 +50,33 @@
     @apply font-CGblack text-[32px] lg:text-[48px] leading-[150%];
   }
   .heading-one {
-    @apply font-avertabold text-[30px];
+    @apply font-CGextrabold text-[30px];
   }
   .heading-two {
-    @apply font-avertabold text-[26px];
+    @apply font-CGextrabold text-[26px];
   }
   .heading-three {
-    @apply font-avertasemibold text-[22px];
+    @apply font-CGextrabold text-[22px];
   }
   .heading-four {
-    @apply font-avertasemibold text-[18px];
+    @apply font-CGextrabold text-[18px];
   }
   .tagline {
-    @apply font-avertaregular text-[16px] md:text-[18px] lg:text-[20px] leading-[180%];
+    @apply font-GTregular text-[16px] md:text-[18px] lg:text-[22px]  leading-[190%];
   }
   .body-one {
-    @apply font-avertaregular text-[16px] leading-[175%];
+    @apply font-GTregular text-[16px] leading-[190%];
   }
   .body-two {
-    @apply font-avertaregular text-[14px];
-  }
-  .link-one {
-    @apply font-avertasemibold text-[16px] md:text-[18px] lg:text-[20px] underline leading-[180%];
-  }
-  .link-two {
-    @apply font-avertasemibold  underline text-[14px];
+    @apply font-GTregular text-[14px] leading-[190%];
   }
   .button-text {
-    @apply font-avertasemibold text-[14px] md:text-[16px];
+    @apply font-GTmedium text-[14px] md:text-[18px];
   }
   .highlight {
-    @apply font-avertasemibold text-primary-main italic underline;
+    @apply font-GTmediumoblique text-primary-main underline;
   }
-  /* .highlight {
-    @apply font-avertablack ;
-  } */
+
   .cookiefont {
     font-family: "Cookie", cursive;
   }
@@ -168,40 +132,15 @@
       text-primary-main hover:bg-background-default underline;
   }
 
-  .gradiant-one {
-    @apply bg-clip-text  text-transparent bg-gradient-to-r from-[#8075ff]/60  to-[#adf1e0]/100;
-  }
-  .gradiant-two {
-    @apply bg-clip-text  text-transparent bg-gradient-to-l from-[#adf1e0] via-[#8075ff]/50  to-[#ff7171]/80;
-  }
-
-  .text-shadow {
-    @apply inset 0 -.5em 0 0 #3cffd0;
-  }
-
-  .textbg1 {
-    @apply bg-[#b2ffe9] px-[8px] md:px-[16px] md:rounded-[16px] rounded-[8px] inline-block rotate-[2deg] hover:scale-105 transition ease-linear duration-[300ms];
-  }
-  .textbg2 {
-    @apply bg-[#fff2b2] px-[8px] md:px-[16px] md:rounded-[16px] rounded-[8px] inline-block rotate-[-2deg] hover:scale-105 transition ease-linear duration-[300ms];
-  }
-  .textbg3 {
-    @apply bg-[#b2f0ff] px-[8px] md:px-[16px] md:rounded-[16px] rounded-[8px] inline-block rotate-[2deg] hover:scale-105 transition ease-linear duration-[300ms];
-  }
-
   /* Nav Bar */
-  /* .header-bg {
-    @apply flex p-[8px] backdrop-blur-[10px] bg-background-neutral/40 rounded-full shadow-[0_24px_48px_8px_rgba(0,0,0,0.1)];
-  } */
   .header-bg {
     @apply flex p-[8px] backdrop-blur-[10px] bg-background-default/40 rounded-full;
   }
-
   .header-bg-square {
     @apply flex items-center h-[60px] w-[60px] justify-center backdrop-blur-[10px] bg-background-neutral/40 rounded-full shadow-[0_24px_48px_8px_rgba(0,0,0,0.1)] opacity-100 hover:scale-90 transition ease-linear duration-[300ms] cursor-pointer;
   }
   .header-active {
-    @apply body-one py-[8px] px-[16px] bg-background-neutral text-primary-main rounded-full shadow-[0_8px_16px_0px_rgba(0,0,0,0.1)] opacity-100;
+    @apply body-one  py-[8px] px-[16px] bg-background-neutral text-primary-main rounded-full shadow-[0_8px_16px_0px_rgba(0,0,0,0.1)] opacity-100;
   }
 
   .header-inactive {

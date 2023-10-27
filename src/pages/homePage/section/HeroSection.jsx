@@ -14,11 +14,11 @@ const HeroSection = () => {
         </div>
         <div className="tagline  w-full text-center text-content-tertiary ">
           Currently at{" "}
-          <a href="https://clinchtech.net/" className="link-one ">
+          <a href="https://clinchtech.net/" className="highlight ">
             ClinchTech
           </a>
           , Previoulsy at{" "}
-          <a href="https://www.blacktech.com.np/" className="link-one ">
+          <a href="https://www.blacktech.com.np/" className="highlight ">
             BlackTech.
           </a>
         </div>

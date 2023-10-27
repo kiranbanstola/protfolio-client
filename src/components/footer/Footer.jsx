@@ -37,7 +37,7 @@ const Footer = () => {
           <p className="tagline text-content-secondary">
             Have a project or want to talk? Say{" "}
             <span
-              className="link-one cursor-pointer text-content-primary hover:text-content-tertiary"
+              className="highlight cursor-pointer text-content-primary hover:text-content-tertiary"
               onClick={() =>
                 (window.location = "mailto:banstolakiran11@gmail.com")
               }
