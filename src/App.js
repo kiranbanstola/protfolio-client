@@ -5,11 +5,9 @@ import { ReactLenis } from "@studio-freight/react-lenis";
 
 function App() {
   return (
-    <Helmet>
-      <ReactLenis root>
-        <Router />{" "}
-      </ReactLenis>
-    </Helmet>
+    <ReactLenis root>
+      <Router />{" "}
+    </ReactLenis>
   );
 }
 
