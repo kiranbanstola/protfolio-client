@@ -39,57 +39,64 @@ const ContactPage = () => {
         title="Contact - Kiran Banstola"
         description="To contact me, you can fill up the form and send or send me a message through LinkedIn."
         meta={[
+          // Extra
           {
-            name: "og:title",
-            content: "Contact - Kiran Banstola ",
+            name: "twitter:domain",
+            content: "kiranbanstola.com",
           },
           {
-            name: "og:description",
-            content:
-              "To contact me, you can fill up the form and send or send me a message through LinkedIn.",
+            name: "og:type",
+            content: "website",
           },
           {
             name: "twitter:card",
-            content: "summary",
-          },
-          {
-            name: "twitter:title",
-            content: "Contact - Kiran Banstola ",
-          },
-          {
-            name: "twitter:description",
-            content:
-              "To contact me, you can fill up the form and send or send me a message through LinkedIn.",
+            content: "summary_large_image",
           },
           {
             name: "twitter:site",
             content: "@kiranbanstola",
           },
-          {
-            name: "og:title",
-            content: "Contact - Kiran Banstola ",
-          },
-          {
-            name: "og:description",
-            content:
-              "To contact me, you can fill up the form and send or send me a message through LinkedIn.",
-          },
-          {
-            name: "og:image",
-            content:
-              "https://www.kiranbanstola.com/static/media/profile.273947ac1938509ae028.webp",
-          },
+
+          // URL
           {
             name: "og:url",
             content: "https://www.kiranbanstola.com/contact",
           },
           {
-            name: "og:site_name",
-            content: "Contact - Kiran Banstola ",
+            name: "twitter:url",
+            content: "https://www.kiranbanstola.com/contact",
+          },
+          // Title
+          {
+            name: "og:title",
+            content: "Contact - Kiran Banstola",
           },
           {
-            name: "og:type",
-            content: "website",
+            name: "twitter:title",
+            content: "Contact - Kiran Banstola",
+          },
+          // Description
+          {
+            name: "og:description",
+            content:
+              "To contact me, you can fill up the form and send or send me a message through LinkedIn",
+          },
+          {
+            name: "twitter:description",
+            content:
+              "To contact me, you can fill up the form and send or send me a message through LinkedIn",
+          },
+
+          // Image
+          {
+            name: "og:image",
+            content:
+              "https://www.kiranbanstola.com/static/media/ogimage.2be8aba10864bee4f744.png",
+          },
+          {
+            name: "twitter:image",
+            content:
+              "https://www.kiranbanstola.com/static/media/ogimage.2be8aba10864bee4f744.png",
           },
         ]}
         key="contact, get in touch, reach out, message, email, phone, social media, contact form, contact info, contact details, connect, availability, hire me, work together, collaboration, freelance inquiries, project inquiries, consulting, questions, support, location, address, ui/ux designer contact, product designer contact, web designer contact, app designer contact, kathmandu designer contact, nepal designer contact, pokhara designer contact, hire ui/ux designer, hire product designer, work with freelance designer, collaborate with designer, kiran, banstola, banstolakiran11@gmail.com, phone number, message box, send message, submit, privacy policy"

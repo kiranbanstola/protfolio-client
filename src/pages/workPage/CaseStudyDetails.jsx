@@ -244,54 +244,60 @@ const CaseStudyDetails = () => {
         title={casestudyDetails.project.title}
         description={casestudyDetails.projectintro.overview}
         meta={[
+          // Extra
           {
-            name: "og:title",
-            content: casestudyDetails.project.title,
+            name: "twitter:domain",
+            content: "kiranbanstola.com",
           },
           {
-            name: "og:description",
-            content: casestudyDetails.projectintro.overview,
+            name: "og:type",
+            content: "website",
           },
           {
             name: "twitter:card",
-            content: "summary",
-          },
-          {
-            name: "twitter:title",
-            content: casestudyDetails.project.title,
-          },
-          {
-            name: "twitter:description",
-            content: casestudyDetails.projectintro.overview,
+            content: "summary_large_image",
           },
           {
             name: "twitter:site",
             content: "@kiranbanstola",
           },
+
+          // URL
+          {
+            name: "og:url",
+            content: "https://www.kiranbanstola.com/works" + slug,
+          },
+          {
+            name: "twitter:url",
+            content: "https://www.kiranbanstola.com/works" + slug,
+          },
+          // Title
           {
             name: "og:title",
             content: casestudyDetails.project.title,
           },
           {
+            name: "twitter:title",
+            content: casestudyDetails.project.title,
+          },
+          // Description
+          {
             name: "og:description",
             content: casestudyDetails.projectintro.overview,
           },
           {
+            name: "twitter:description",
+            content: casestudyDetails.projectintro.overview,
+          },
+
+          // Image
+          {
             name: "og:image",
-            content:
-              "https://www.kiranbanstola.com/static/media/profile.273947ac1938509ae028.webp",
+            content: casestudyDetails.project.mainImage.asset.url,
           },
           {
-            name: "og:url",
-            content: "https://www.kiranbanstola.com/works",
-          },
-          {
-            name: "og:site_name",
-            content: casestudyDetails.project.title,
-          },
-          {
-            name: "og:type",
-            content: "website",
+            name: "twitter:image",
+            content: casestudyDetails.project.mainImage.asset.url,
           },
         ]}
         key={casestudyDetails.keywords}
