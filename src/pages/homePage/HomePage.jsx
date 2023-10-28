@@ -99,7 +99,7 @@ const HomePage = () => {
           {
             name: "og:image",
             content:
-              "https://www.kiranbanstola.com/static/media/profile.273947ac1938509ae028.webp",
+              "https://www.kiranbanstola.com/static/media/image.0125dd0d54dbcbdbaf34.png",
           },
           {
             name: "og:url",
