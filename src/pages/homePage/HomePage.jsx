@@ -61,6 +61,7 @@ const HomePage = () => {
         title="Kiran Banstola | Product Designer"
         description="I've been crafting digital experiences that delight users for over 2 years now. Eager to take on new challenges and expand my skills. I love tackling complex design problems and applying creative solutions."
         meta={[
+          // Facebook
           {
             name: "og:title",
             content: "Kiran Banstola | Product Designer",
@@ -70,9 +71,10 @@ const HomePage = () => {
             content:
               "I've been crafting digital experiences that delight users for over 2 years now. Eager to take on new challenges and expand my skills. I love tackling complex design problems and applying creative solutions.",
           },
+          // Twitter
           {
             name: "twitter:card",
-            content: "summary",
+            content: "summary_large_image",
           },
           {
             name: "twitter:title",
