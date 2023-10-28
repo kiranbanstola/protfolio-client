@@ -7,7 +7,7 @@ import CustomPortableText from "../../../components/CustomPortableText/CustomPor
 
 const AboutProject = ({ project, projectintro, projectlink }) => {
   return (
-    <section className="flex flex-col gap-[48px] ">
+    <section className="flex flex-col gap-[32px] ">
       {/* Heading and Link */}
       <div className="flex flex-row gap-[24px] items-center">
         <div className="display-section w-full text-content-primary ">

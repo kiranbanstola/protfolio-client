@@ -28,6 +28,7 @@ const CaseStudyDetails = () => {
       .fetch(
         `*[slug.current == $slug]{
         slug,
+        keywords,
         project{
           title,
           role,
@@ -225,7 +226,7 @@ const CaseStudyDetails = () => {
         { slug }
       )
       .then((data) => {
-        console.log(data);
+        // console.log(data);
         setCasestudyDetails(data[0]);
       })
       .catch(console.error);
@@ -245,11 +246,11 @@ const CaseStudyDetails = () => {
         meta={[
           {
             name: "og:title",
-            content: "{casestudyDetails.project.title}",
+            content: casestudyDetails.project.title,
           },
           {
             name: "og:description",
-            content: "{casestudyDetails.projectintro.overview}",
+            content: casestudyDetails.projectintro.overview,
           },
           {
             name: "twitter:card",
@@ -257,11 +258,11 @@ const CaseStudyDetails = () => {
           },
           {
             name: "twitter:title",
-            content: "{casestudyDetails.project.title}",
+            content: casestudyDetails.project.title,
           },
           {
             name: "twitter:description",
-            content: "{casestudyDetails.projectintro.overview}",
+            content: casestudyDetails.projectintro.overview,
           },
           {
             name: "twitter:site",
@@ -269,11 +270,11 @@ const CaseStudyDetails = () => {
           },
           {
             name: "og:title",
-            content: "{casestudyDetails.project.title}",
+            content: casestudyDetails.project.title,
           },
           {
             name: "og:description",
-            content: "{casestudyDetails.projectintro.overview}",
+            content: casestudyDetails.projectintro.overview,
           },
           {
             name: "og:image",
@@ -286,16 +287,16 @@ const CaseStudyDetails = () => {
           },
           {
             name: "og:site_name",
-            content: "{casestudyDetails.project.title}",
+            content: casestudyDetails.project.title,
           },
           {
             name: "og:type",
             content: "website",
           },
         ]}
-        key="1sys, laundry, laundry app, laundry service, driver, business, manage, chain, edgetracker, trading, trades, track trades, trading platform, trading app, trader tools, data-driven decisions, leafylife, healthy plants, plant care, diagnostics, reminders, community, connect users, petpal, pet adoption, pet search, visit pets, online pet profiles, meropadhai, education marketplace, online learning, marketplace, training courses, everestbuzz, travel, trekking, tourism, nepal travel, merohomestay, homestays, homestay booking, homestay marketplace, trippybug, trip planning, travel platform, booklifter, global library, book sharing, restrox, restaurant management, restaurant operations, restaurant app, restaurant pos, lead ux designer, lead ui designer, ui designer, ux designer, manage projects, visual identity, style guides, design systems, information architecture, user flows, wireframes, prototypes, iteration, collaboration, logo design, icon design, illustration, front-end development, back-end development, full stack development, coding, programming, developers, development team, cross-functional teams, stakeholders, clients, project management, agile methodology, scrum, kanban, lean ux, design sprints, innovation, creativity, analytics, seo, marketing, social media, advertising, digital marketing, landing pages, conversion"
+        key={casestudyDetails.keywords}
       />
-      <section className=" flex flex-col gap-[96px] mt-[80px]">
+      <section className=" flex flex-col gap-[48px] mt-[80px]">
         <AboutProject
           id="about"
           project={casestudyDetails?.project}

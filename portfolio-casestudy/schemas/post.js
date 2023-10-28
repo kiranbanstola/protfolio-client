@@ -34,6 +34,12 @@ export default defineType({
       type: 'string',
     },
 
+    {
+      name: 'keywords',
+      title: 'Keywords',
+      type: 'string',
+    },
+
     //Project Intro
     defineField({
       name: 'project',
