@@ -10,7 +10,7 @@ const ApproachPage = () => {
         description="Using the right tools with a well structured process leads to the collaboration's success"
       />
 
-      <div className="flex flex-col gap-[48px]  ">
+      <section className="flex flex-col gap-[48px]  ">
         <DesignApproachCard
           step="1."
           title="Brainstroming"
@@ -39,7 +39,7 @@ const ApproachPage = () => {
           description="Finally, I will also attach handoff which will
           contain the user flow and style guide that will helping developer at development."
         />
-      </div>
+      </section>
     </PageView>
   );
 };

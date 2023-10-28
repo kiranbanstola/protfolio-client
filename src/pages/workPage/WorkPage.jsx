@@ -5,10 +5,11 @@ import PageView from "../../components/pageView/PageView";
 import SectionTitle from "../../components/ui/SectionTitle";
 import CaseStudyCardSkeleton from "../../components/skeletonLoading/CaseStudyCardSkeleton.jsx";
 import WorkCard from "../../components/ui/WorkCard.jsx";
+import SEOComponent from "../../components/seo/SEOComponent.jsx";
 
 const WorkPage = () => {
   const [allposts, setallposts] = useState([]);
-  const [loading, setLoading] = useState(true); // Add loading state
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     client
@@ -43,26 +44,89 @@ const WorkPage = () => {
 
         // console.log(data);
         setallposts(data);
-        setLoading(false); // Set loading to false when data is fetched
+        setLoading(false);
       })
       .catch(console.error);
   }, []);
 
   return (
     <PageView>
+      <SEOComponent
+        title=" Works - Kiran Banstola "
+        description="During my work experience, I had the opportunity to work with small and large groups of people, where I learnt many things from the bottom up."
+        meta={[
+          {
+            name: "og:title",
+            content: "Works - Kiran Banstola ",
+          },
+          {
+            name: "og:description",
+            content:
+              "During my work experience, I had the opportunity to work with small and large groups of people, where I learnt many things from the bottom up.",
+          },
+          {
+            name: "twitter:card",
+            content: "summary",
+          },
+          {
+            name: "twitter:title",
+            content: "Works - Kiran Banstola ",
+          },
+          {
+            name: "twitter:description",
+            content:
+              "During my work experience, I had the opportunity to work with small and large groups of people, where I learnt many things from the bottom up.",
+          },
+          {
+            name: "twitter:site",
+            content: "@kiranbanstola",
+          },
+          {
+            name: "og:title",
+            content: "Works - Kiran Banstola ",
+          },
+          {
+            name: "og:description",
+            content:
+              "During my work experience, I had the opportunity to work with small and large groups of people, where I learnt many things from the bottom up.",
+          },
+          {
+            name: "og:image",
+            content:
+              "https://www.kiranbanstola.com/static/media/profile.273947ac1938509ae028.webp",
+          },
+          {
+            name: "og:url",
+            content: "https://www.kiranbanstola.com/works",
+          },
+          {
+            name: "og:site_name",
+            content: "Works - Kiran Banstola ",
+          },
+          {
+            name: "og:type",
+            content: "website",
+          },
+        ]}
+        key="1sys, laundry, laundry app, laundry service, driver, business, manage, chain, edgetracker, trading, trades, track trades, trading platform, trading app, trader tools, data-driven decisions, leafylife, healthy plants, plant care, diagnostics, reminders, community, connect users, petpal, pet adoption, pet search, visit pets, online pet profiles, meropadhai, education marketplace, online learning, marketplace, training courses, everestbuzz, travel, trekking, tourism, nepal travel, merohomestay, homestays, homestay booking, homestay marketplace, trippybug, trip planning, travel platform, booklifter, global library, book sharing, restrox, restaurant management, restaurant operations, restaurant app, restaurant pos, lead ux designer, lead ui designer, ui designer, ux designer, manage projects, visual identity, style guides, design systems, information architecture, user flows, wireframes, prototypes, iteration, collaboration, logo design, icon design, illustration, front-end development, back-end development, full stack development, coding, programming, developers, development team, cross-functional teams, stakeholders, clients, project management, agile methodology, scrum, kanban, lean ux, design sprints, innovation, creativity, analytics, seo, marketing, social media, advertising, digital marketing, landing pages, conversion"
+      />
       <SectionTitle
         title="Project I have Done"
         description="During my work experience, I had the opportunity to work with small and large groups of people, where I learnt many things from the bottom up."
       />
 
-      {loading ? ( // Display skeleton loading component while data is loading
-        <div className="flex flex-col gap-[24px]">
+      {loading ? (
+        <section className="flex flex-col gap-[24px]">
           <CaseStudyCardSkeleton />
-          <CaseStudyCardSkeleton />
-          <CaseStudyCardSkeleton />
-        </div>
+          <span className="opacity-70">
+            <CaseStudyCardSkeleton />
+          </span>
+          <span className="opacity-50">
+            <CaseStudyCardSkeleton />
+          </span>
+        </section>
       ) : (
-        <div className="flex flex-col gap-[24px]">
+        <section className="flex flex-col gap-[24px]">
           {allposts &&
             allposts.map((post) => (
               <div key={post.id}>
@@ -82,7 +146,7 @@ const WorkPage = () => {
                 )}
               </div>
             ))}
-        </div>
+        </section>
       )}
     </PageView>
   );

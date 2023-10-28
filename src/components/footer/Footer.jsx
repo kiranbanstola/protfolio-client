@@ -50,7 +50,7 @@ const Footer = () => {
 
         {/* Follow Me Setion */}
         <section className="flex flex-col text-center mt-[120px]  gap-[32px]">
-          <div className="tagline uppercase text-content-secondary">
+          <div className="heading-four uppercase text-content-tertiary">
             Connect with me
           </div>
           <div className="flex flex-col items-center justify-center mt-[16px] gap-[48px] md:flex-row">

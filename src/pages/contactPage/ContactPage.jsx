@@ -7,6 +7,7 @@ import SectionTitle from "../../components/ui/SectionTitle";
 import InputField from "../../components/textField/InputField";
 import TextAreaField from "../../components/textField/TextAreaField";
 import { ChatsCircle, CheckCircle } from "@phosphor-icons/react";
+import SEOComponent from "../../components/seo/SEOComponent";
 
 const ContactPage = () => {
   const form = useRef();
@@ -34,6 +35,65 @@ const ContactPage = () => {
 
   return (
     <PageView>
+      <SEOComponent
+        title="Contact - Kiran Banstola"
+        description="To contact me, you can fill up the form and send or send me a message through LinkedIn."
+        meta={[
+          {
+            name: "og:title",
+            content: "Contact - Kiran Banstola ",
+          },
+          {
+            name: "og:description",
+            content:
+              "To contact me, you can fill up the form and send or send me a message through LinkedIn.",
+          },
+          {
+            name: "twitter:card",
+            content: "summary",
+          },
+          {
+            name: "twitter:title",
+            content: "Contact - Kiran Banstola ",
+          },
+          {
+            name: "twitter:description",
+            content:
+              "To contact me, you can fill up the form and send or send me a message through LinkedIn.",
+          },
+          {
+            name: "twitter:site",
+            content: "@kiranbanstola",
+          },
+          {
+            name: "og:title",
+            content: "Contact - Kiran Banstola ",
+          },
+          {
+            name: "og:description",
+            content:
+              "To contact me, you can fill up the form and send or send me a message through LinkedIn.",
+          },
+          {
+            name: "og:image",
+            content:
+              "https://www.kiranbanstola.com/static/media/profile.273947ac1938509ae028.webp",
+          },
+          {
+            name: "og:url",
+            content: "https://www.kiranbanstola.com/contact",
+          },
+          {
+            name: "og:site_name",
+            content: "Contact - Kiran Banstola ",
+          },
+          {
+            name: "og:type",
+            content: "website",
+          },
+        ]}
+        key="contact, get in touch, reach out, message, email, phone, social media, contact form, contact info, contact details, connect, availability, hire me, work together, collaboration, freelance inquiries, project inquiries, consulting, questions, support, location, address, ui/ux designer contact, product designer contact, web designer contact, app designer contact, kathmandu designer contact, nepal designer contact, pokhara designer contact, hire ui/ux designer, hire product designer, work with freelance designer, collaborate with designer, kiran, banstola, banstolakiran11@gmail.com, phone number, message box, send message, submit, privacy policy"
+      />
       <SectionTitle
         title="Have a Cool Idea?"
         description="To contact me, you can fill up the form and send or send me a message through "

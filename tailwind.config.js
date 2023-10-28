@@ -39,9 +39,7 @@ export const theme = {
       GTregular: ["GTWalsheimPro-Regular", "sans-serif"],
       GTmedium: ["GTWalsheimPro-Medium", "sans-serif"],
       GTmediumoblique: ["GTWalsheimPro-MediumOblique", "sans-serif"],
-      GTblack: ["GTWalsheimPro-Black", "sans-serif"],
-      GTbold: ["GTWalsheimPro-Bold", "sans-serif"],
-      GTultrabold: ["GTWalsheimPro-UltraBold", "sans-serif"],
+      
     },
   },
   backgroundSize: {

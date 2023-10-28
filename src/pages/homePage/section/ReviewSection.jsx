@@ -3,10 +3,10 @@ import SectionTitle from "../../../components/ui/SectionTitle";
 
 const ReviewSection = () => {
   return (
-    <section className=" w-full  my-[120px] ">
+    <>
       <SectionTitle title="Kind words from the people who hired me." />
 
-      <div className=" mt-[40px] masonry-1-col md:masonry-2-col ">
+      <section className=" w-full mt-[40px] masonry-1-col md:masonry-2-col ">
         <ReviewCard
           name="Jakuubkoo"
           country="Czech Republic"
@@ -30,8 +30,8 @@ const ReviewSection = () => {
           country="Founder and CEO at Blacktech."
           review="Kiran excels in creativity, innovative ideas, and dedication. His work ethic and commitment are satisfied, ensuring satisfaction with his exceptional performance."
         />
-      </div>
-    </section>
+      </section>
+    </>
   );
 };
 

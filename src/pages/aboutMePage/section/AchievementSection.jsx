@@ -5,7 +5,7 @@ import edtpractitioner from "../../../assets/image/certificate/edtpractitioner.p
 
 const AchievementSection = () => {
   return (
-    <section>
+    <>
       <SectionTitle
         title="My Achievement"
         description="My achievements are showcasing commitment to excellence "
@@ -28,7 +28,7 @@ const AchievementSection = () => {
           link="https://www.credly.com/badges/5e6030b4-b11b-4254-997c-c6987c043325"
         />
       </section>
-    </section>
+    </>
   );
 };
 

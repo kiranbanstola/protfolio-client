@@ -17,7 +17,7 @@ import Conclusion from "./section/Conclusion";
 import Accessibility from "./section/Accessibility";
 import Message from "./section/Message";
 import CaseStudySkeleton from "../../components/skeletonLoading/CaseStudySkeleton";
-// import ProgressBar from "../../components/ui/ProgressBar";
+import SEOComponent from "../../components/seo/SEOComponent";
 
 const CaseStudyDetails = () => {
   const [casestudyDetails, setCasestudyDetails] = useState(null);
@@ -239,10 +239,63 @@ const CaseStudyDetails = () => {
 
   return (
     <PageView>
-      {/* <ProgressBar triggerSelector="#mySection" /> */}
-
+      <SEOComponent
+        title={casestudyDetails.project.title}
+        description={casestudyDetails.projectintro.overview}
+        meta={[
+          {
+            name: "og:title",
+            content: "{casestudyDetails.project.title}",
+          },
+          {
+            name: "og:description",
+            content: "{casestudyDetails.projectintro.overview}",
+          },
+          {
+            name: "twitter:card",
+            content: "summary",
+          },
+          {
+            name: "twitter:title",
+            content: "{casestudyDetails.project.title}",
+          },
+          {
+            name: "twitter:description",
+            content: "{casestudyDetails.projectintro.overview}",
+          },
+          {
+            name: "twitter:site",
+            content: "@kiranbanstola",
+          },
+          {
+            name: "og:title",
+            content: "{casestudyDetails.project.title}",
+          },
+          {
+            name: "og:description",
+            content: "{casestudyDetails.projectintro.overview}",
+          },
+          {
+            name: "og:image",
+            content:
+              "https://www.kiranbanstola.com/static/media/profile.273947ac1938509ae028.webp",
+          },
+          {
+            name: "og:url",
+            content: "https://www.kiranbanstola.com/works",
+          },
+          {
+            name: "og:site_name",
+            content: "{casestudyDetails.project.title}",
+          },
+          {
+            name: "og:type",
+            content: "website",
+          },
+        ]}
+        key="1sys, laundry, laundry app, laundry service, driver, business, manage, chain, edgetracker, trading, trades, track trades, trading platform, trading app, trader tools, data-driven decisions, leafylife, healthy plants, plant care, diagnostics, reminders, community, connect users, petpal, pet adoption, pet search, visit pets, online pet profiles, meropadhai, education marketplace, online learning, marketplace, training courses, everestbuzz, travel, trekking, tourism, nepal travel, merohomestay, homestays, homestay booking, homestay marketplace, trippybug, trip planning, travel platform, booklifter, global library, book sharing, restrox, restaurant management, restaurant operations, restaurant app, restaurant pos, lead ux designer, lead ui designer, ui designer, ux designer, manage projects, visual identity, style guides, design systems, information architecture, user flows, wireframes, prototypes, iteration, collaboration, logo design, icon design, illustration, front-end development, back-end development, full stack development, coding, programming, developers, development team, cross-functional teams, stakeholders, clients, project management, agile methodology, scrum, kanban, lean ux, design sprints, innovation, creativity, analytics, seo, marketing, social media, advertising, digital marketing, landing pages, conversion"
+      />
       <section className=" flex flex-col gap-[96px] mt-[80px]">
-        {/* <HeadingImage imgurl={casestudyDetails.mainImage.asset.url} /> */}
         <AboutProject
           id="about"
           project={casestudyDetails?.project}

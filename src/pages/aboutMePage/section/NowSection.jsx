@@ -3,7 +3,7 @@ import SectionTitle from "../../../components/ui/SectionTitle";
 
 const NowSection = () => {
   return (
-    <section>
+    <>
       <SectionTitle
         title="Now"
         description="This is a now section, and if you have your own site, you should make one, too. Updated on Wednesday 25th November, 2023 from Pokhara, Nepal. Inspired by"
@@ -24,7 +24,7 @@ const NowSection = () => {
           description="I am currently in Google UX 5th Course which is creating HI-FI Prototypes in Figma. My project for this course is to create a Pet Adopting App and I amd currently working to make the Hi-Fidelity design of the app."
         /> */}
       </section>
-    </section>
+    </>
   );
 };
 

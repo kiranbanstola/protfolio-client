@@ -7,13 +7,13 @@ import SectionTitle from "../../../components/ui/SectionTitle";
 const BlogSection = () => {
   const navigate = useNavigate();
   return (
-    <section className=" w-full  my-[120px] ">
+    <>
       <SectionTitle
         title="Recent Blog"
         description="Exploring and sharing my thoughts, insights, and tutorials on design,
       development, case studies, and personal experiences through writing."
       />
-      <div className="grid grid-rows gap-[48px]">
+      <section className="grid grid-rows gap-[48px]">
         <BlogCard
           blogLink="https://kiranbanstola.medium.com/enhancing-ui-ux-design-with-story-scenarios-and-user-9ce02085ccf2"
           showPill={true}
@@ -36,14 +36,14 @@ const BlogSection = () => {
           blogDescription="Design system as the name tells, it is the set of components and pattern that is used to maintain the system design consistency."
           buttonLabel="Read full Article"
         />
-      </div>
+      </section>
 
       <div className=" flex justify-center mt-[48px]">
         <MyButton type="primarybutton" onClick={() => navigate("/blogs")}>
           Explore More blogs...
         </MyButton>
       </div>
-    </section>
+    </>
   );
 };
 

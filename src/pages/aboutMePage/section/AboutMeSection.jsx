@@ -84,7 +84,6 @@ const AboutMeSection = () => {
       <div className="flex flex-row mt-[32px] gap-[16px]">
         <MyButton
           type="secondarybutton"
-          // onClick={() => window.open("https://read.cv/kiranbanstola", "_blank")}
           onClick={() =>
             window.open(
               "https://drive.google.com/file/d/1tQSOC2EpEo3VrcdCEvt25tSOK_O6iG5E/view?usp=sharing",

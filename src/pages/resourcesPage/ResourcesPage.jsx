@@ -7,10 +7,67 @@ import iphone14screen from "../../assets/image/shop/iphone14mockup.png";
 import stickynotes from "../../assets/image/shop/stickynotes.png";
 
 import SectionTitle from "../../components/ui/SectionTitle";
+import SEOComponent from "../../components/seo/SEOComponent";
 
 const ResourcesPage = () => {
   return (
     <PageView>
+      <SEOComponent
+        title=" Resources - Kiran Banstola "
+        description="Sharing the files that will be helpful for you."
+        meta={[
+          {
+            name: "og:title",
+            content: "Resources - Kiran Banstola ",
+          },
+          {
+            name: "og:description",
+            content: "Sharing the files that will be helpful for you.",
+          },
+          {
+            name: "twitter:card",
+            content: "summary",
+          },
+          {
+            name: "twitter:title",
+            content: "Resources - Kiran Banstola ",
+          },
+          {
+            name: "twitter:description",
+            content: "Sharing the files that will be helpful for you.",
+          },
+          {
+            name: "twitter:site",
+            content: "@kiranbanstola",
+          },
+          {
+            name: "og:title",
+            content: "Resources - Kiran Banstola ",
+          },
+          {
+            name: "og:description",
+            content: "Sharing the files that will be helpful for you.",
+          },
+          {
+            name: "og:image",
+            content:
+              "https://www.kiranbanstola.com/static/media/profile.273947ac1938509ae028.webp",
+          },
+          {
+            name: "og:url",
+            content: "https://www.kiranbanstola.com/resources",
+          },
+          {
+            name: "og:site_name",
+            content: "Resources - Kiran Banstola ",
+          },
+          {
+            name: "og:type",
+            content: "website",
+          },
+        ]}
+        key="ui kits, figma, figma community, figma resources, iphone mockup, iphone 15 mockup, mobile login, mobile login flow, mobile login ui, website login, website login flow, website login ui, sticky notes, ui components, ui design, ui inspiration, ui resources, free ui kits, ui kit downloads, iphone mockup downloads, login flow downloads, sticky notes downloads, iphone screens, mobile screens, mobile ui, website ui, web ui, ui elements, icons, illustrations, mobile templates, web templates, templates, resources, downloads, community files, ui designer resources, product designer resources, design resources, figma libraries, figma widgets, design systems, style guides, wireframe kits, prototype kits, icon sets, presentation templates, brand kits, sticker sheets, design freebies, mobile app design, mobile design, mobile ui design, app design, ios design, android design, login, sign up, register, account, profile, forgot password, website design, web design, web ui design, homepage, about, contact, blog, sticky notes, notes, widgets, reminders, memos, sketch, adobe xd, invision, zeplin, avocode, abstract, interaction design, visual design, user interface, user experience, usability, simplicity, consistency"
+      />
       {/* <section>
         <SectionTitle
           title="Prototypes and Experiments"
