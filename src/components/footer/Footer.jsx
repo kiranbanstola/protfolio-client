@@ -1,4 +1,5 @@
 import PageView from "../pageView/PageView";
+// import CardHover from "../ui/cardHover/CardHover";
 
 const followLinks = [
   {
@@ -38,15 +39,14 @@ const Footer = () => {
             Have a project or want to talk? Say{" "}
             <span
               className="highlight cursor-pointer text-content-primary hover:text-content-tertiary"
-              onClick={() =>
-                (window.location = "mailto:banstolakiran11@gmail.com")
-              }
+              onClick={() => (window.location = "mailto:hi@kiranbanstola.com")}
             >
-              {/* hi@kiranbanstola.com */}
-              banstolakiran11@gmail.com
+              hi@kiranbanstola.com
             </span>
           </p>
         </section>
+
+        {/* <CardHover></CardHover> */}
 
         {/* Follow Me Setion */}
         <section className="flex flex-col text-center mt-[120px]  gap-[32px]">
