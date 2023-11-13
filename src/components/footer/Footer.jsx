@@ -24,8 +24,6 @@ const followLinks = [
 ];
 
 const Footer = () => {
-  // Function to handle link visit
-
   return (
     <div className=" bg-background-default w-full  ">
       <PageView className=" flex flex-col gap-[140px] ">
@@ -44,7 +42,6 @@ const Footer = () => {
             </span>
           </p>
         </section>
-        {/* . */}
         {/* Follow Me Setion */}
         <section className="flex flex-col text-center mt-[120px]  gap-[32px]">
           <div className="heading-four uppercase text-content-tertiary">
