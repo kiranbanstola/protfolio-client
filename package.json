@@ -27,6 +27,7 @@
     "react-toastify": "9.0.3",
     "sanity-plugin-vercel-deploy": "^3.3.4",
     "split-type": "^0.3.3",
+    "strip-ansi-cjs": "^8.0.0",
     "tailwindcss-convert-px-to-rem": "^1.0.4",
     "web-vitals": "^2.1.4"
   },
