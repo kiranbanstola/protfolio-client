@@ -68,7 +68,7 @@ const Footer = () => {
             © 2023 Kiran Banstola. All Right Reserved
           </p>
           <p className="text-center md:text-right">
-            designed and built myself. updated 25th November, 2023.
+            designed and built myself. updated 25th October, 2023.
           </p>
         </section>
       </PageView>
