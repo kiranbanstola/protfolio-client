@@ -1,5 +1,4 @@
 import PageView from "../pageView/PageView";
-// import CardHover from "../ui/cardHover/CardHover";
 
 const followLinks = [
   {
@@ -45,8 +44,6 @@ const Footer = () => {
             </span>
           </p>
         </section>
-
-        {/* <CardHover></CardHover> */}
 
         {/* Follow Me Setion */}
         <section className="flex flex-col text-center mt-[120px]  gap-[32px]">
