@@ -44,7 +44,7 @@ const Footer = () => {
             </span>
           </p>
         </section>
-
+        {/* . */}
         {/* Follow Me Setion */}
         <section className="flex flex-col text-center mt-[120px]  gap-[32px]">
           <div className="heading-four uppercase text-content-tertiary">
