@@ -5,6 +5,7 @@ import SectionTitle from "../../components/ui/SectionTitle";
 import thecreativitychallenge from "../../assets/image/bookself/thecreativitychallenge.jpg";
 import steallikeanartist from "../../assets/image/bookself/steallikeanartist.jpg";
 import thedesignofeverydaythings from "../../assets/image/bookself/thedesignofeverydaythings.jpg";
+import thealmanackofnavalravikant from "../../assets/image/bookself/The Almanack of Naval Ravikant A Guide to Wealth and Happiness.jpg";
 import hooked from "../../assets/image/bookself/Front Hooked.png";
 import atomichabits from "../../assets/image/bookself/Front AH.jpg";
 import compoundeffect from "../../assets/image/bookself/compoundeffect.png";
@@ -94,6 +95,10 @@ const BookSelfPage = () => {
         <BookSelfCard
           booklink="https://www.goodreads.com/book/show/17290807-the-design-of-everyday-things"
           bookimage={thedesignofeverydaythings}
+        />
+        <BookSelfCard
+          booklink="https://www.goodreads.com/book/show/54898389-the-almanack-of-naval-ravikant"
+          bookimage={thealmanackofnavalravikant}
         />
         <BookSelfCard
           booklink="https://www.goodreads.com/book/show/13099738-steal-like-an-artist"

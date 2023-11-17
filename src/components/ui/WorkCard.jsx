@@ -1,4 +1,3 @@
-// Import React and other necessary dependencies
 import React from "react";
 import MyButton from "../../components/ui/MyButton.jsx";
 

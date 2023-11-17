@@ -22,7 +22,7 @@ const BookSelfCard = ({ booklink, bookimage, showPill, text, color }) => {
         <img
           src={bookimage}
           alt=""
-          className={`break-inside rounded-r-[16px] rounded-l-[8px] ${
+          className={`break-inside rounded-r-[16px] shadow-md  ${
             isHovered ? "hoverstate" : ""
           }`}
         />
@@ -32,3 +32,5 @@ const BookSelfCard = ({ booklink, bookimage, showPill, text, color }) => {
 };
 
 export default BookSelfCard;
+
+// drop-shadow(0 0.2rem 0.8rem rgba(0, 0, 0, 0.2));
