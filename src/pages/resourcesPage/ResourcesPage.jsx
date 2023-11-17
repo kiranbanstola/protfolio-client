@@ -116,11 +116,16 @@ const ResourcesPage = () => {
             <ResourcesCardSkeleton />
           </section>
         ) : (
-          <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2   gap-[24px]">
+          <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-[24px]">
             {allresources &&
               allresources.map((resources) => (
-                <a href={resources.link} target="_blank" rel="noreferrer">
-                  <ResourcesCard resources={resources} />
+                <a
+                  key={resources.name}
+                  href={resources.link}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <ResourcesCard resources={resources} imgalt="your-alt-text" />
                 </a>
               ))}
           </section>
