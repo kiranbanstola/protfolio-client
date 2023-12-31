@@ -4,18 +4,7 @@ import { useParams } from "react-router-dom";
 import client from "../../client.js";
 
 import AboutProject from "./section/AboutProject";
-import Problem from "./section/Problem";
-import Goal from "./section/Goal";
-import Background from "./section/Background";
-import Solution from "./section/Solution";
-import Research from "./section/Research";
-import Challenge from "./section/Challenge";
-import Wireframe from "./section/Wireframe";
-import UsabilityStudy from "./section/UsabilityStudy";
-import Mockups from "./section/Mockups";
-import Conclusion from "./section/Conclusion";
-import Accessibility from "./section/Accessibility";
-import Message from "./section/Message";
+import Detail from "./section/Detail.jsx";
 import CaseStudySkeleton from "../../components/skeletonLoading/CaseStudySkeleton";
 import SEOComponent from "../../components/seo/SEOComponent";
 
@@ -64,7 +53,7 @@ const CaseStudyDetails = () => {
         },
 
 
-        background{
+        detail{
           overview[]{
             ...,
             _type == "block" => {
@@ -76,152 +65,6 @@ const CaseStudyDetails = () => {
             }
           },
         },
-
-
-        goal{
-          overview[]{
-            ...,
-            _type == "block" => {
-              ...,
-            },
-            type == "image" => {
-              ...,
-              asset->
-            }
-          },
-          successmetrics[] {
-            heading,  
-            description,
-          },
-        },
-          
-        
-        solution{
-          overview[]{
-            ...,
-            _type == "block" => {
-              ...,
-            },
-            type == "image" => {
-              ...,
-              asset->
-            }
-          },
-        },
-
-        
-        research{
-          overview[]{
-            ...,
-            _type == "block" => {
-              ...,
-            },
-            type == "image" => {
-              ...,
-              asset->
-            }
-          },
-          successmetrics[] {
-            heading,  
-            description,
-          },
-
-          
-          painPoints[]{
-            heading,
-            description,
-          },
-        },
-
-
-        challenge{
-          overview[]{
-            ...,
-            _type == "block" => {
-              ...,
-            },
-            type == "image" => {
-              ...,
-              asset->
-            }
-          },
-          successmetrics[] {
-            heading,  
-            description,
-          },
-          points[] {
-            heading,
-            description,
-            image {
-              asset-> {
-                _id,
-                url
-              }
-            },
-          },
-        }, 
-
-
-        wireframe{
-          overview[]{
-            ...,
-            _type == "block" => {
-              ...,
-            },
-            type == "image" => {
-              ...,
-              asset->
-            }
-          },
-        },
-
-
-        usabilitystudies[]{
-          heading,  
-          description,
-        },
-
-
-        mockups{
-          overview[]{
-            ...,
-            _type == "block" => {
-              ...,
-            },
-            type == "image" => {
-              ...,
-              asset->
-            }
-          },
-        },   
-        
-        
-        accessibility[]{
-          heading,  
-          description,
-        },
-
-
-        conclusion{
-          outcome[]{
-            heading,
-            description
-          },
-          takeaways,
-        },
-
-
-        conclusion{
-          outcome[]{
-            heading,
-            description
-          },
-          takeaways,
-        },
-
-        message,
-
-
        }`,
         { slug }
       )
@@ -309,24 +152,7 @@ const CaseStudyDetails = () => {
           projectintro={casestudyDetails?.projectintro}
           projectlink={casestudyDetails?.projectlink}
         />
-        <Background id="background" background={casestudyDetails?.background} />
-        <Problem id="problem" problem={casestudyDetails?.problem} />
-        <Goal id="goal" goal={casestudyDetails.goal} />
-        <Solution id="solution" solution={casestudyDetails.solution} />
-        <Research id="research" research={casestudyDetails?.research} />
-        <Challenge id="challenge" challenge={casestudyDetails?.challenge} />
-        <Wireframe id="wireframe" wireframe={casestudyDetails.wireframe} />
-        <UsabilityStudy
-          id="usability"
-          usabilitystudies={casestudyDetails?.usabilitystudies}
-        />
-        <Mockups id="mockups" mockups={casestudyDetails?.mockups} />
-        <Accessibility
-          id="accessibility"
-          accessibility={casestudyDetails?.accessibility}
-        />
-        <Conclusion id="conclusion" conclusion={casestudyDetails?.conclusion} />
-        <Message message={casestudyDetails?.message} />
+        <Detail id="detail" detail={casestudyDetails?.detail} />
       </section>
     </PageView>
   );

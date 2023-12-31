@@ -1,19 +1,19 @@
 import React from "react";
 import CustomPortableText from "../../../components/CustomPortableText/CustomPortableText";
 
-const Background = ({ background }) => {
-  if (!background) {
+const Detail = ({ detail }) => {
+  if (!detail) {
     return null;
   }
   return (
     <section className="flex flex-col gap-[48px] ">
-      {background && (
+      {detail && (
         <div>
-          <CustomPortableText value={background.overview} />
+          <CustomPortableText value={detail.overview} />
         </div>
       )}
     </section>
   );
 };
 
-export default Background;
+export default Detail;
