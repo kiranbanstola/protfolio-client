@@ -40,6 +40,18 @@ export default defineType({
       type: 'string',
     },
 
+    {
+      name: 'isNDA',
+      title: 'Is the Case Study NDA',
+      type: 'boolean',
+    },
+
+    {
+      name: 'password',
+      title: 'Password for Casestudy Details',
+      type: 'string',
+    },
+
     //Project Intro
     defineField({
       name: 'project',

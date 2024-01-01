@@ -1,4 +1,11 @@
-const InputField = ({ inputName, header, type, placeHolder }) => {
+const InputField = ({
+  inputName,
+  header,
+  type,
+  placeHolder,
+  value,
+  onChange,
+}) => {
   return (
     <div className="flex flex-col w-full ">
       <label className="text-content-primary heading-four">{header}</label>
@@ -6,6 +13,8 @@ const InputField = ({ inputName, header, type, placeHolder }) => {
       <input
         type={type}
         name={inputName}
+        value={value}
+        onChange={onChange}
         placeholder={placeHolder}
         className=" customtextfield"
         required

@@ -2,14 +2,16 @@ import PageView from "../../components/pageView/PageView";
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import client from "../../client.js";
-
-import AboutProject from "./section/AboutProject";
-import Detail from "./section/Detail.jsx";
 import CaseStudySkeleton from "../../components/skeletonLoading/CaseStudySkeleton";
 import SEOComponent from "../../components/seo/SEOComponent";
 
+import AboutProject from "./section/AboutProject";
+import Detail from "./section/Detail.jsx";
+import PasswordEntry from "../../components/ui/PasswordEntry.jsx";
+
 const CaseStudyDetails = () => {
   const [casestudyDetails, setCasestudyDetails] = useState(null);
+  const [isLocked, setIsLocked] = useState(true);
   const { slug } = useParams();
 
   useEffect(() => {
@@ -17,6 +19,8 @@ const CaseStudyDetails = () => {
       .fetch(
         `*[slug.current == $slug]{
         slug,
+        isNDA,
+        password,
         keywords,
         project{
           title,
@@ -30,7 +34,6 @@ const CaseStudyDetails = () => {
             }
           },
         },
-          
 
         projectintro{
           overview[]{
@@ -45,13 +48,11 @@ const CaseStudyDetails = () => {
           },
         },
 
-
         projectlink{
           wlink,
           alink,
           ilink,
         },
-
 
         detail{
           overview[]{
@@ -71,9 +72,15 @@ const CaseStudyDetails = () => {
       .then((data) => {
         // console.log(data);
         setCasestudyDetails(data[0]);
+        setIsLocked(data[0]?.isNDA || true);
       })
       .catch(console.error);
   }, [slug]);
+
+  const handleUnlock = () => {
+    setIsLocked(false);
+  };
+
   if (!casestudyDetails)
     return (
       <div>
@@ -145,14 +152,24 @@ const CaseStudyDetails = () => {
         ]}
         key={casestudyDetails.keywords}
       />
-      <section className=" flex flex-col gap-[48px] mt-[80px]">
-        <AboutProject
-          id="about"
-          project={casestudyDetails?.project}
-          projectintro={casestudyDetails?.projectintro}
-          projectlink={casestudyDetails?.projectlink}
-        />
-        <Detail id="detail" detail={casestudyDetails?.detail} />
+
+      <section className="  mt-[80px]">
+        <div className="flex flex-col gap-[48px] ">
+          {casestudyDetails && (
+            <AboutProject
+              id="about"
+              project={casestudyDetails.project}
+              projectintro={casestudyDetails.projectintro}
+              projectlink={casestudyDetails.projectlink}
+            />
+          )}
+
+          {casestudyDetails.isNDA && isLocked ? (
+            <PasswordEntry onUnlock={handleUnlock} />
+          ) : (
+            <Detail id="detail" detail={casestudyDetails.detail} />
+          )}
+        </div>
       </section>
     </PageView>
   );
