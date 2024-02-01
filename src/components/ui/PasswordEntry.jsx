@@ -42,7 +42,8 @@ const PasswordEntry = ({ onUnlock }) => {
   };
 
   return (
-    <section className="flex flex-col gap-[80px] pt-[80px] z-50 bg-white  w-full  border-t-2 border-background-active  justify-center shadow-[0px_-120px_480px_-24px_rgba(255,255,255,100)] ">
+    <section className="flex flex-col gap-[80px] mt-[32px] pt-[32px]     border-background-active  justify-center shadow-[0px_-250px_750px_-48px_rgba(255,255,255,100)] ">
+      <div className="w-full h-[250px] bg-gradient-to-b from-[#fff] to-[#fff]/0"></div>
       <div className="heading-two">
         Read this Case Study of {casestudyDetails?.project.title}.
       </div>

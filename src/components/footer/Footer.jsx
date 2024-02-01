@@ -1,5 +1,3 @@
-import PageView from "../pageView/PageView";
-
 const followLinks = [
   {
     id: "linkedin",
@@ -25,10 +23,10 @@ const followLinks = [
 
 const Footer = () => {
   return (
-    <div className=" bg-background-default w-full  ">
-      <PageView className=" flex flex-col gap-[140px] ">
+    <div className=" w-full lg:p-[64px] md:p-[48px] sm:p-[32px] p-[24px]   ">
+      <section className="bg-background-default flex flex-col gap-[80px] rounded-[120px] p-[120px] ">
         {/* Contact Me Setion */}
-        <section className="flex flex-col text-center mt-[120px]  gap-[32px] ">
+        <section className=" flex flex-col text-center   gap-[32px] ">
           <p className="display-main leading-[100%] text-primary-main">
             Let's make something great together.
           </p>
@@ -45,7 +43,7 @@ const Footer = () => {
         {/* Follow Me Setion */}
         <section className="flex flex-col text-center mt-[120px]  gap-[32px]">
           <div className="heading-four uppercase text-content-tertiary">
-            Connect with me
+            Say Hello!
           </div>
           <div className="flex flex-col items-center justify-center mt-[16px] gap-[48px] md:flex-row">
             {followLinks.map((item) => (
@@ -61,17 +59,16 @@ const Footer = () => {
             ))}
           </div>
         </section>
-
-        {/* Copyright */}
-        <section className=" w-full mt-[120px] mb-[120px] flex flex-col md:flex-row justify-between  text-content-tertiary body-one ">
-          <p className=" text-center md:text-left">
-            © 2023 Kiran Banstola. All Right Reserved
-          </p>
-          <p className="text-center md:text-right">
-            designed and built myself. updated 25th October, 2023.
-          </p>
-        </section>
-      </PageView>
+      </section>
+      {/* Copyright */}
+      <section className=" w-full mt-[120px] mb-[120px] flex flex-col md:flex-row justify-between  text-content-tertiary body-one ">
+        <p className=" text-center md:text-left">
+          © 2023 Kiran Banstola. All Right Reserved
+        </p>
+        <p className="text-center md:text-right">
+          designed and built myself. updated 15th January, 2024.
+        </p>
+      </section>
     </div>
   );
 };

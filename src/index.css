@@ -5,25 +5,28 @@
 /*Font Face  */
 
 @font-face {
-  font-family: "GTWalsheimPro-Regular";
-  src: url("/public/font/GTWalsheimPro-Regular.woff2");
+  font-family: "MessinaSans-Black";
+  src: url("/public/font/MessinaSans-Black.woff2");
 }
 @font-face {
-  font-family: "GTWalsheimPro-Medium";
-  src: url("/public/font/GTWalsheimPro-Medium.woff2");
+  font-family: "MessinaSans-Bold";
+  src: url("/public/font/MessinaSans-Bold.woff2");
 }
 @font-face {
-  font-family: "GTWalsheimPro-MediumOblique";
-  src: url("/public/font/GTWalsheimPro-MediumOblique.woff2");
-}
-
-@font-face {
-  font-family: "CabinetGrotesk-Black";
-  src: url("/public/font/CabinetGrotesk-Black.woff2");
+  font-family: "MessinaSans-Book";
+  src: url("/public/font/MessinaSans-Book.woff2");
 }
 @font-face {
-  font-family: "CabinetGrotesk-ExtraBold";
-  src: url("/public/font/CabinetGrotesk-Extrabold.woff2");
+  font-family: "MessinaSans-SemiBold";
+  src: url("/public/font/MessinaSans-SemiBold.woff2");
+}
+@font-face {
+  font-family: "MessinaSans-Regular";
+  src: url("/public/font/MessinaSans-Regular.woff2");
+}
+@font-face {
+  font-family: "MessinaSans-Light";
+  src: url("/public/font/MessinaSans-Light.woff2");
 }
 
 @layer utilities {
@@ -44,37 +47,37 @@
 @layer components {
   /*Font*/
   .display-main {
-    @apply font-CGblack text-[32px] md:text-[48px] lg:text-[72px] leading-[150%];
+    @apply font-MessinaSansBlack text-[32px] md:text-[48px] lg:text-[72px] leading-[150%];
   }
   .display-section {
-    @apply font-CGblack text-[32px] lg:text-[48px] leading-[150%];
+    @apply font-MessinaSansBlack text-[32px] lg:text-[48px] leading-[150%];
   }
   .heading-one {
-    @apply font-CGextrabold text-[30px];
+    @apply font-MessinaSansBold text-[30px];
   }
   .heading-two {
-    @apply font-CGextrabold text-[26px];
+    @apply font-MessinaSansBold text-[26px];
   }
   .heading-three {
-    @apply font-CGextrabold text-[22px];
+    @apply font-MessinaSansBold text-[22px];
   }
   .heading-four {
-    @apply font-CGextrabold text-[18px];
+    @apply font-MessinaSansBold text-[18px];
   }
   .tagline {
-    @apply font-GTregular text-[16px] md:text-[18px] lg:text-[22px]  leading-[190%];
+    @apply font-MessinaSansRegular text-[16px] md:text-[18px] lg:text-[22px]  leading-[190%];
   }
   .body-one {
-    @apply font-GTregular text-[16px] leading-[190%];
+    @apply font-MessinaSansRegular text-[16px] leading-[190%];
   }
   .body-two {
-    @apply font-GTregular text-[14px] leading-[190%];
+    @apply font-MessinaSansRegular text-[14px] leading-[190%];
   }
   .button-text {
-    @apply font-GTmedium text-[14px] md:text-[18px];
+    @apply font-MessinaSansSemibold text-[14px] md:text-[18px];
   }
   .highlight {
-    @apply font-GTmediumoblique text-primary-main underline;
+    @apply font-MessinaSansSemibold italic text-primary-main underline;
   }
 
   .cookiefont {

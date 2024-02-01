@@ -33,13 +33,12 @@ export const theme = {
       },
     },
     fontFamily: {
-      CGblack: ["CabinetGrotesk-Black", "sans-serif"],
-      CGextrabold: ["CabinetGrotesk-ExtraBold", "sans-serif"],
-
-      GTregular: ["GTWalsheimPro-Regular", "sans-serif"],
-      GTmedium: ["GTWalsheimPro-Medium", "sans-serif"],
-      GTmediumoblique: ["GTWalsheimPro-MediumOblique", "sans-serif"],
-      
+      MessinaSansRegular: ["MessinaSans-Regular", "sans-serif"],
+      MessinaSansLight: ["MessinaSans-Light", "sans-serif"],
+      MessinaSansBlack: ["MessinaSans-Black", "sans-serif"],
+      MessinaSansBold: ["MessinaSans-Bold", "sans-serif"],
+      MessinaSansSemibold: ["MessinaSans-SemiBold", "sans-serif"],
+      MessinaSansBook: ["MessinaSans-Book", "sans-serif"],
     },
   },
   backgroundSize: {
