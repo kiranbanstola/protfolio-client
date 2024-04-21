@@ -2,12 +2,12 @@
 import React, { useEffect, useState } from "react";
 import client from "../../client";
 import { useParams } from "react-router-dom";
-import InputField from "../textField/InputField";
-import MyButton from "./MyButton";
+import { ArrowRight } from "@phosphor-icons/react";
 
 const PasswordEntry = ({ onUnlock }) => {
   const [casestudyDetails, setCasestudyDetails] = useState(null);
   const [password, setPassword] = useState("");
+  const [error, setError] = useState("");
 
   const { slug } = useParams();
 
@@ -37,31 +37,37 @@ const PasswordEntry = ({ onUnlock }) => {
     if (password === casestudyDetails?.password) {
       onUnlock();
     } else {
-      alert("Incorrect password. Please try again.");
+      setError("Incorrect password. Please content for further information");
     }
   };
 
   return (
-    <section className="flex flex-col gap-[80px] mt-[32px] pt-[32px]     border-background-active  justify-center shadow-[0px_-250px_750px_-48px_rgba(255,255,255,100)] ">
-      <div className="w-full h-[250px] bg-gradient-to-b from-[#fff] to-[#fff]/0"></div>
-      <div className="heading-two">
-        Read this Case Study of {casestudyDetails?.project.title}.
-      </div>
-      <form onSubmit={handleSubmit} className=" flex flex-col gap-[48px]">
-        <InputField
-          header="Enter password to view the full Casestudy."
+    <section className=" w-full py-[80px] flex flex-col gap-[32px] justify-center items-center shadow-[0px_-180px_0px_0px_rgba(255,255,255,.80)] ">
+      <span className=" w-full text-center heading-one text-charcoal_grey-900">
+        Continue Reading Casestudy
+      </span>
+      <form
+        onSubmit={handleSubmit}
+        className="max-w-[620px] flex  flex-row border-[2px] rounded-full p-2 bg-base-white  hover:border-charcoal_grey-300 focus-within:bg-charcoal_grey-25  focus-within:border-charcoal_grey-600 transition ease-in-out duration-[600ms]"
+      >
+        <input
+          className="px-6 py-4 rounded-full body-one w-full focus:outline-none bg-transparent "
+          placeholder="Enter password to unlock"
           type="password"
           value={password}
-          onChange={(e) => setPassword(e.target.value)}
+          onChange={(e) => {
+            setPassword(e.target.value);
+            setError("");
+          }}
         />
-
-        <button type="submit" className="flex flex-col">
-          <MyButton type="primarybutton" className="w-full">
-            {" "}
-            Continue Reading
-          </MyButton>
+        <button
+          type="submit"
+          className="bg-mint_green-400 text-charcoal_grey-900 rounded-full flex items-center justify-center p-4"
+        >
+          <ArrowRight size={32}></ArrowRight>
         </button>
       </form>
+      {error && <p className="text-red-500">{error}</p>}
     </section>
   );
 };

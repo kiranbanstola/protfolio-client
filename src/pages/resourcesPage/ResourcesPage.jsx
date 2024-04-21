@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 import PageView from "../../components/pageView/PageView";
 import Buymecoffee from "../../components/ui/Buymecoffee";
-import ResourcesCard from "../../components/ui/ResourcesCard";
+import ResourcesCard from "../../components/ui/card/ResourcesCard";
 
 import SectionTitle from "../../components/ui/SectionTitle";
 import SEOComponent from "../../components/seo/SEOComponent";
 import client from "../../client.js";
 import ResourcesCardSkeleton from "../../components/skeletonLoading/ResourcesCardSkeleton.jsx";
+import { Link } from "react-router-dom";
 
 const ResourcesPage = () => {
   const [allresources, setallresources] = useState([]);
@@ -119,14 +120,14 @@ const ResourcesPage = () => {
           <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-[24px]">
             {allresources &&
               allresources.map((resources) => (
-                <a
+                <Link
                   key={resources.name}
                   href={resources.link}
                   target="_blank"
                   rel="noreferrer"
                 >
                   <ResourcesCard resources={resources} imgalt="your-alt-text" />
-                </a>
+                </Link>
               ))}
           </section>
         )}

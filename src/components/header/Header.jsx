@@ -85,7 +85,7 @@ const Header = () => {
   if (width < 786) {
     return (
       <>
-        <nav className="flex  mt-[24px] mx-[16px] justify-between fixed top-0 left-0 right-0 z-50">
+        <nav className="flex  mt-[24px] mx-[16px] justify-between fixed top-0 left-0 right-0 z-[100]">
           <div className="header-bg-square">
             <Link to="/">
               <img src={logo} alt="logo" className="w-[40px]  aspect-auto" />
@@ -110,7 +110,7 @@ const Header = () => {
 
   return (
     <nav
-      className={`max-w-[960px]  mt-[32px] mx-auto justify-center z-50 fixed top-0 left-0 right-0 ${
+      className={`max-w-[1160px]  mt-[32px] mx-auto justify-center z-[100] fixed top-0 left-0 right-0 ${
         isFocused && !isScrollingUp ? "translate-y-0" : ""
       } ${
         isScrollingUp ? "translate-y-0" : "-translate-y-[200%]"
@@ -142,6 +142,7 @@ const Header = () => {
             </Link>
           ))}
         </div>
+
         <div
           className="header-bg-square"
           onClick={() => setDropdownMenuOpen((state) => !state)}

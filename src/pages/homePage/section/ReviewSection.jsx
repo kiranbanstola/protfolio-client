@@ -1,4 +1,4 @@
-import ReviewCard from "../../../components/ui/ReviewCard";
+import ReviewCard from "../../../components/ui/card/ReviewCard";
 import SectionTitle from "../../../components/ui/SectionTitle";
 
 const ReviewSection = () => {

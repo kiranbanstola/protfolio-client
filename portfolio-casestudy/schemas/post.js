@@ -13,6 +13,18 @@ export default defineType({
     },
 
     {
+      name: 'isfeatured',
+      title: 'Is the project Featured?',
+      type: 'boolean',
+    },
+
+    {
+      name: 'featuredorder',
+      title: 'Give the Number based on the priority',
+      type: 'string',
+    },
+
+    {
       name: 'slug',
       title: 'Slug',
       type: 'slug',
@@ -86,6 +98,14 @@ export default defineType({
         {
           name: 'mainImage',
           title: 'Card Image (1900*1500px)',
+          type: 'image',
+          options: {
+            hotspot: true,
+          },
+        },
+        {
+          name: 'featuredImage',
+          title: 'Featured Image in the ration of 21:9',
           type: 'image',
           options: {
             hotspot: true,
@@ -196,6 +216,7 @@ export default defineType({
     select: {
       title: 'project.title',
       media: 'project.logoImage',
+      subtitle: 'featuredorder',
     },
   },
 })

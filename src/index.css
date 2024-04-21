@@ -5,28 +5,17 @@
 /*Font Face  */
 
 @font-face {
-  font-family: "MessinaSans-Black";
-  src: url("/public/font/MessinaSans-Black.woff2");
+  font-family: "Alaska-Variable";
+  src: url("/public/font/Alaska-VF.woff2");
+}
+
+@font-face {
+  font-family: "NeueHaasUnica-Medium";
+  src: url("/public/font/NeueHaasUnica-Medium.woff2");
 }
 @font-face {
-  font-family: "MessinaSans-Bold";
-  src: url("/public/font/MessinaSans-Bold.woff2");
-}
-@font-face {
-  font-family: "MessinaSans-Book";
-  src: url("/public/font/MessinaSans-Book.woff2");
-}
-@font-face {
-  font-family: "MessinaSans-SemiBold";
-  src: url("/public/font/MessinaSans-SemiBold.woff2");
-}
-@font-face {
-  font-family: "MessinaSans-Regular";
-  src: url("/public/font/MessinaSans-Regular.woff2");
-}
-@font-face {
-  font-family: "MessinaSans-Light";
-  src: url("/public/font/MessinaSans-Light.woff2");
+  font-family: "NeueHaasUnica-Regular";
+  src: url("/public/font/NeueHaasUnica-Regular.woff2");
 }
 
 @layer utilities {
@@ -44,142 +33,137 @@
   }
 }
 
+.shadow-highlight-blurple {
+  --tw-shadow: inset 0 -0.8em 0 0 #c6efb6;
+  box-shadow: var(--tw-shadow);
+}
+
 @layer components {
   /*Font*/
-  .display-main {
-    @apply font-MessinaSansBlack text-[32px] md:text-[48px] lg:text-[72px] leading-[150%];
+  .display-one {
+    @apply font-AlaskaVariable font-bold text-[48px] md:text-[56px] lg:text-[88px] leading-[150%];
+    font-variation-settings: "wdth" 50, "wght" 800, "CNTR" 85;
   }
-  .display-section {
-    @apply font-MessinaSansBlack text-[32px] lg:text-[48px] leading-[150%];
+  .display-two {
+    @apply font-AlaskaVariable font-semibold text-[32px] lg:text-[48px] leading-[150%];
+    font-variation-settings: "wdth" 50, "wght" 700, "CNTR" 85;
   }
   .heading-one {
-    @apply font-MessinaSansBold text-[30px];
+    @apply font-AlaskaVariable font-medium text-[24px] md:text-[30px];
+    font-variation-settings: "wdth" 50, "wght" 700, "CNTR" 85;
   }
   .heading-two {
-    @apply font-MessinaSansBold text-[26px];
+    @apply font-AlaskaVariable font-medium text-[26px];
+    font-variation-settings: "wdth" 50, "wght" 700, "CNTR" 85;
   }
   .heading-three {
-    @apply font-MessinaSansBold text-[22px];
+    @apply font-AlaskaVariable font-medium text-[22px];
+    font-variation-settings: "wdth" 50, "wght" 700, "CNTR" 85;
   }
   .heading-four {
-    @apply font-MessinaSansBold text-[18px];
+    @apply font-AlaskaVariable  font-medium text-[18px];
+    font-variation-settings: "wdth" 50, "wght" 700, "CNTR" 85;
   }
   .tagline {
-    @apply font-MessinaSansRegular text-[16px] md:text-[18px] lg:text-[22px]  leading-[190%];
+    @apply font-NeueHassRegular text-[18px]  lg:text-[22px]  leading-[190%];
   }
   .body-one {
-    @apply font-MessinaSansRegular text-[16px] leading-[190%];
+    @apply font-NeueHassRegular text-[16px] leading-[190%];
   }
   .body-two {
-    @apply font-MessinaSansRegular text-[14px] leading-[190%];
+    @apply font-NeueHassRegular text-[14px] leading-[190%];
   }
   .button-text {
-    @apply font-MessinaSansSemibold text-[14px] md:text-[18px];
+    @apply font-NeueHassMedium text-[14px] md:text-[18px];
   }
   .highlight {
-    @apply font-MessinaSansSemibold italic text-primary-main underline;
+    @apply font-NeueHassRegular italic  underline;
   }
 
   .cookiefont {
     font-family: "Cookie", cursive;
   }
 
-  /*color change*/
-  .bgprimaryvar {
-    @apply bg-primary-main hover:bg-primary-hover;
-  }
-  .bgaccentvar {
-    @apply bg-accent-main hover:bg-accent-hover;
-  }
-  .textprimaryvar {
-    @apply text-primary-main hover:text-primary-hover;
-  }
-  .textaccentvar {
-    @apply text-accent-main hover:text-accent-hover;
+  .variation {
+    @apply font-AlaskaVariable;
+    font-variation-settings: "wdth" 150, "wght" 350, "CNTR" 75;
   }
 
   /*Animation Typw*/
   .hoverstate {
-    @apply hover:scale-105 transition ease-in-out duration-[600ms] hover:shadow-[0_0_8px_0_rgba(0,0,0,0.1)];
+    @apply hover:bg-charcoal_grey-25 hover:scale-105 transition ease-in-out duration-[600ms] hover:shadow-[0_0_8px_0_rgba(0,0,0,0.1)];
+  }
+  .hoverstate2 {
+    @apply hover:bg-mint_green-100 hover:scale-105 transition ease-in-out duration-[600ms] hover:shadow-[0_0_8px_0_rgba(0,0,0,0.1)];
   }
 
-  /*card details*/
-  .card-24 {
-    @apply bg-background-neutral border-[1.5px] border-border-primary/[.12] rounded-[24px] hover:bg-background-default hover:shadow-sm;
-  }
-  .card-24v2 {
-    @apply bg-background-default  rounded-[24px];
-  }
-  .card-16 {
-    @apply bg-background-neutral border-[1.5px] border-border-primary/[.12] rounded-[16px] hover:bg-background-default hover:shadow-sm;
-  }
-  .card-16v2 {
-    @apply bg-background-default border-[1.5px] border-border-primary/[.12] rounded-[16px];
+  .iconhover {
+    @apply transition ease-in-out duration-[600ms] flex h-[60px] w-[60px] rounded-full hover:bg-charcoal_grey-200 items-center justify-center text-charcoal_grey-500 hover:text-charcoal_grey-900;
   }
 
   /*Button*/
   .primary-btn {
-    @apply px-[24px] py-[16px] button-text rounded-[12px] button-text
-     bg-primary-main text-shade-white  hover:text-shade-white hover:bg-primary-active;
+    @apply px-[24px] py-[12px] h-fit button-text rounded-full
+     text-charcoal_grey-800 hover:text-charcoal_grey-900
+      bg-mint_green-400 hover:bg-mint_green-300;
   }
-  .disable-btn {
-    @apply px-[24px] py-[16px] border-[2px] rounded-[12px] button-text
-     border-primary-main  text-primary-main cursor-not-allowed grayscale opacity-30;
-  }
+
   .secondary-btn {
-    @apply px-[24px] py-[16px] border-[2px] rounded-[12px] button-text
-     border-primary-main  text-primary-main hover:text-primary-active  hover:bg-background-default;
+    @apply px-[24px] py-[12px] h-fit border-[2px] rounded-full button-text
+    border-charcoal_grey-300  text-charcoal_grey-800;
   }
   .tertiary-btn {
-    @apply px-[24px] py-[16px] button-text
-      text-primary-main hover:bg-background-default underline;
+    @apply button-text underline
+      text-charcoal_grey-900;
   }
+
+  /* .hoverunderline {
+    --tw-shadow: inset 0 -0.5em 0 0 #c6efb6;
+  } */
 
   /* Nav Bar */
   .header-bg {
-    @apply flex p-[8px] backdrop-blur-[10px] bg-background-default/40 rounded-full;
+    @apply flex p-[8px] backdrop-blur-[16px] bg-charcoal_grey-50/20 shadow-[0_24px_48px_8px_rgba(0,0,0,0.1)] rounded-full;
   }
   .header-bg-square {
-    @apply flex items-center h-[60px] w-[60px] justify-center backdrop-blur-[10px] bg-background-neutral/40 rounded-full shadow-[0_24px_48px_8px_rgba(0,0,0,0.1)] opacity-100 hover:scale-90 transition ease-linear duration-[300ms] cursor-pointer;
+    @apply flex items-center justify-center
+    h-[60px] w-[60px] rounded-full
+    backdrop-blur-[16px] bg-base-white/20  shadow-[0_24px_48px_8px_rgba(0,0,0,0.1)]  
+    hover:scale-90 transition ease-linear duration-[300ms] cursor-pointer;
   }
   .header-active {
-    @apply body-one  py-[8px] px-[16px] bg-background-neutral text-primary-main rounded-full shadow-[0_8px_16px_0px_rgba(0,0,0,0.1)] opacity-100;
+    @apply body-one  py-[8px] px-[16px] bg-base-white text-charcoal_grey-900 rounded-full shadow-[0_8px_16px_0px_rgba(0,0,0,0.1)] opacity-100;
   }
 
   .header-inactive {
-    @apply body-one py-[8px] px-[16px] rounded-full text-primary-main  opacity-100;
-  }
-
-  /* textfield Css  */
-  .customtextfield {
-    @apply py-[8px] tagline cursor-text text-content-primary  placeholder:text-content-tertiary border-b-[2px] border-border-primary/[.12]  focus:outline-none focus:border-border-primary;
+    @apply body-one py-[8px] px-[16px] rounded-full text-charcoal_grey-900  opacity-100;
   }
 
   /*Casestudy text css*/
   .sectiontitle {
-    @apply heading-one text-content-primary;
+    @apply heading-one text-charcoal_grey-900;
   }
   .sectionheading {
-    @apply heading-two text-content-primary;
+    @apply heading-two text-charcoal_grey-900;
   }
   .sectionsubheading {
-    @apply heading-three text-content-primary;
+    @apply heading-three text-charcoal_grey-900;
   }
   .sectiontagline {
-    @apply tagline text-content-secondary;
+    @apply tagline text-charcoal_grey-600;
   }
   .sectionbody {
-    @apply body-one text-content-primary;
+    @apply body-one text-charcoal_grey-900;
   }
   .imagecaption {
-    @apply body-one italic text-content-tertiary text-center;
+    @apply body-one italic text-charcoal_grey-600 text-center;
   }
 
   /* Menu Color */
   .menuoption {
-    @apply flex items-center bg-background-neutral hover:bg-background-default rounded-[10px] gap-[8px] px-[16px] py-[8px] text-content-tertiary hover:text-content-primary heading-four;
+    @apply flex items-center bg-base-white hover:bg-mint_green-200 rounded-[10px] gap-[8px] px-[16px] py-[8px] text-charcoal_grey-600 hover:text-charcoal_grey-900 heading-four;
   }
   .menubg {
-    @apply shadow-[0px_0px_2px_2px_rgba(0,0,0,0.06)] p-[6px] rounded-[16px] w-[180px] bg-background-neutral;
+    @apply shadow-[0px_0px_2px_2px_rgba(0,0,0,0.06)] p-[6px] rounded-[16px] w-[180px] bg-base-white;
   }
 }

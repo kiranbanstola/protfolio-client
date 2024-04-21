@@ -1,43 +1,81 @@
-import blacktech from "../../../assets/image/about/experienceCompany/blacktech.png";
-import clinchtech from "../../../assets/image/about/experienceCompany/clinchtech.png";
+import { useState } from "react";
 import SectionTitle from "../../../components/ui/SectionTitle";
-import WorkExperience from "../../../components/ui/WorkExperience";
+import WorkExperience from "../../../components/ui/card/WorkExperience";
+import client from "../../../client";
+import { useEffect } from "react";
+import WorkExperienceSkeleton from "../../../components/skeletonLoading/WorkExperienceSkeleton";
 
 const WorkExpereinceSection = () => {
+  const [allwork, setallwork] = useState();
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    client
+      .fetch(
+        `*[_type == "work"]{
+          order,
+          image{
+            asset->{
+              _id,
+              url
+            },
+          },
+          name,
+          role,
+          duration,
+          description{
+            overview[]{
+              ...,
+              _type == "block" => {
+                ...,
+              },
+              type == "image" => {
+                ...,
+                asset->
+              }
+            },
+          },
+  
+        }`
+      )
+      .then((data) => {
+        data.sort((a, b) => parseInt(b.order) - parseInt(a.order));
+
+        // console.log(data);
+        setallwork(data);
+        setLoading(false);
+      })
+      .catch(console.error);
+  }, []);
   return (
-    <>
+    <section>
       <SectionTitle
         title="Professional Experience"
         description="During my work experience, I had the opportunity to work with small
       and large groups of people, where I learnt many things from the bottom
       up."
       />
-
-      <section className=" w-full flex flex-col gap-[24px] ">
-        <WorkExperience
-          companyLogo={clinchtech}
-          companyLink="https://www.clinchtech.net/"
-          companyName="Clinch Tech"
-          role="Product Designer"
-          time="Nov, 2022 - Current"
-          projects="1Sys, Meropadhai, Everest Buzz, Mero Homestay"
-        />
-        <WorkExperience
-          companyName="Freelance"
-          role="UI/UX Designer"
-          time="Mar, 2022 - Current"
-          projects="Edge Tracker, Next Step Funded, Kamoon Creation"
-        />
-        <WorkExperience
-          companyLogo={blacktech}
-          companyLink="https://www.blacktech.com.np/"
-          companyName="Black Tech."
-          role="Junior UI/UX Designer"
-          time="Mar, 2022 - Nov, 2022"
-          projects="RestorX, Book Lifter, Trippy Bug"
-        />
-      </section>
-    </>
+      {loading ? (
+        <section className="flex flex-col gap-[56px]">
+          <div className="opacity-90">
+            <WorkExperienceSkeleton />
+          </div>
+          <div className="opacity-60">
+            <WorkExperienceSkeleton />
+          </div>
+          <div className="opacity-30">
+            <WorkExperienceSkeleton />
+          </div>
+        </section>
+      ) : (
+        <section className="flex flex-col gap-[56px]">
+          {allwork &&
+            allwork.map((work) => (
+              <WorkExperience work={work} imgalt="your-alt-text" />
+            ))}
+        </section>
+      )}
+    </section>
   );
 };
 

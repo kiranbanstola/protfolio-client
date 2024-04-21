@@ -4,7 +4,7 @@ import client from "../../client.js";
 import PageView from "../../components/pageView/PageView";
 import SectionTitle from "../../components/ui/SectionTitle";
 import CaseStudyCardSkeleton from "../../components/skeletonLoading/CaseStudyCardSkeleton.jsx";
-import WorkCard from "../../components/ui/WorkCard.jsx";
+import WorkCard from "../../components/ui/card/WorkCard.jsx";
 import SEOComponent from "../../components/seo/SEOComponent.jsx";
 
 const WorkPage = () => {
@@ -133,7 +133,7 @@ const WorkPage = () => {
           </span>
         </section>
       ) : (
-        <section className="flex flex-col gap-[24px]">
+        <section className="flex flex-col gap-[48px]">
           {allposts &&
             allposts.map((post) => (
               <div key={post.id}>

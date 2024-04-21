@@ -9,26 +9,28 @@ const ScrollTextReveal = ({ children, start = "top 80%", end = "top 20%" }) => {
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
 
-    const text = new SplitType(revealTypeRef.current, { types: "chars" });
+    const text = new SplitType(revealTypeRef.current, {
+      types: "words",
+    });
 
-    gsap.to(text.chars, {
-      color: "#343740",
+    gsap.to(text.words, {
+      color: "#1b1b1b",
       duration: 2,
-      stagger: 0.1,
+      stagger: 0.15,
 
       scrollTrigger: {
         trigger: revealTypeRef.current,
-        start: start, // Use the provided start prop
-        end: end, // Use the provided end prop
-        scrub: 2,
-        markers: true,
+        start: start,
+        end: end,
+        scrub: 3,
+        // markers: true,
         toggleActions: "play play reverse reverse",
       },
     });
-  }, [start, end]); // Add start and end to the dependency array
+  }, [start, end]);
 
   return (
-    <div className="text-content-tertiary" ref={revealTypeRef}>
+    <div className="text-charcoal_grey-50 w-full" ref={revealTypeRef}>
       {children}
     </div>
   );

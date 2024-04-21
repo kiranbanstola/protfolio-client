@@ -1,36 +1,135 @@
+import { useRef, useState } from "react";
 import PageView from "../../components/pageView/PageView";
-import { useRef, useState } from "react"; // Import useState
-import { ToastContainer, toast } from "react-toastify";
-import "react-toastify/dist/ReactToastify.css";
-import emailjs from "@emailjs/browser";
+import {
+  ArrowUp,
+  FigmaLogo,
+  LinkedinLogo,
+  ReadCvLogo,
+} from "@phosphor-icons/react";
 import SectionTitle from "../../components/ui/SectionTitle";
-import InputField from "../../components/textField/InputField";
-import TextAreaField from "../../components/textField/TextAreaField";
-import { ChatsCircle, CheckCircle } from "@phosphor-icons/react";
+import Usertail from "../../assets/svg/imessage/User.svg";
+import Bottail from "../../assets/svg/imessage/Bot.svg";
+import profileimage from "../../assets/image/about/image.png";
+import emailjs from "@emailjs/browser";
 import SEOComponent from "../../components/seo/SEOComponent";
 
 const ContactPage = () => {
   const form = useRef();
-  const [loading, setLoading] = useState(false); // Add loading state
+  // const [loading, setLoading] = useState(false);
+  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [messages, setMessages] = useState([
+    {
+      sender: "Kiran",
+      text: "So what do you want to talk about?",
+    },
+  ]);
+  const [newMessage, setNewMessage] = useState("");
+  const [botIndex, setBotIndex] = useState(0);
+  const [userResponses, setUserResponses] = useState({
+    name: "",
+    email: "",
+    otherMessage: "",
+    message: "",
+  });
 
-  const sendEmail = (event) => {
-    event.preventDefault();
-    setLoading(true); // Set loading to true when sending email
+  const botMessages = [
+    ["ahhh, I see.", "So what can I call you? I mean your name"],
+    ["Nice to meet you!", "What's your email?"],
+    ["Thanks!", "Anything else you want to tell me?"],
+    [
+      "ok, got it",
+      "I will hit you back as soon as I can. Talk soon.",
+      "Thank you! Your submission has been received.",
+    ],
+  ];
 
-    emailjs
-      .sendForm(
-        "service_10icrls",
-        "contact_form",
-        form.current,
-        "o_o3vQRY-Rximf10R"
-      )
-      .then((result) => {
-        toast.success("Thank you for your message.", {
-          icon: <CheckCircle size={24} weight="bold" color="#01A000" />,
-        });
-        form.current.reset(); // Reset form fields
-        setLoading(false); // Set loading back to false
-      });
+  const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    // setLoading(true);
+
+    if (newMessage.trim()) {
+      setMessages((prevMessages) => [
+        ...prevMessages,
+        { sender: "person", text: newMessage },
+      ]);
+
+      let updatedResponses = { ...userResponses };
+
+      switch (botIndex) {
+        case 0:
+          updatedResponses.message = newMessage;
+          break;
+        case 1:
+          updatedResponses.name = newMessage;
+          break;
+        case 2:
+          updatedResponses.email = newMessage;
+          break;
+        case 3:
+          updatedResponses.otherMessage = newMessage;
+          break;
+        default:
+          break;
+      }
+
+      setUserResponses(updatedResponses);
+
+      const botMessageSequence = botMessages[botIndex];
+
+      if (botMessageSequence) {
+        for (let msgText of botMessageSequence) {
+          await delay(1000); // Simulate typing effect
+          setMessages((prevMessages) => [
+            ...prevMessages,
+            { sender: "Kiran", text: msgText },
+          ]);
+        }
+
+        setBotIndex((prevIndex) => prevIndex + 1);
+        setNewMessage("");
+      }
+    }
+
+    if (botIndex === 3) {
+      try {
+        await emailjs.sendForm(
+          "service_10icrls",
+          "contact_form",
+          form.current,
+          "o_o3vQRY-Rximf10R",
+          userResponses
+        );
+
+        setIsSubmitted(true);
+      } catch (error) {
+        console.error("Email sending error:", error);
+      }
+
+      // setLoading(false);
+      return;
+    }
+
+    // setLoading(false);
+  };
+
+  const restartConversation = () => {
+    setMessages([
+      {
+        sender: "Kiran",
+        text: "So what do you want to talk about?",
+      },
+    ]);
+    setBotIndex(0);
+    setUserResponses({
+      name: "",
+      email: "",
+      otherMessage: "",
+      message: "",
+    });
+    setNewMessage("");
+    setIsSubmitted(false);
   };
 
   return (
@@ -69,11 +168,11 @@ const ContactPage = () => {
           // Title
           {
             name: "og:title",
-            content: "Contact - Kiran Banstola",
+            content: "Contact - bot Banstola",
           },
           {
             name: "twitter:title",
-            content: "Contact - Kiran Banstola",
+            content: "Contact - bot Banstola",
           },
           // Description
           {
@@ -107,77 +206,138 @@ const ContactPage = () => {
         link="https://www.linkedin.com/in/kiranbanstola/"
         text="LinkedIn."
       />
-
-      <form name="contactform" ref={form} onSubmit={sendEmail}>
-        <section className="flex  flex-col  gap-[32px]">
-          <InputField
-            header="What's your Name?"
-            type="text"
-            inputName="name"
-            placeHolder="John Doe *"
-          />
-          <InputField
-            header="What's your email?"
-            type="email"
-            InputField="email"
-            placeHolder="john@doe.com*"
-          />
-
-          <InputField
-            header="What services are you looking for?"
-            type="text"
-            inputName="service"
-            placeHolder="Interface Design, Resdesign my ... *"
-          />
-          <TextAreaField
-            header="Your message"
-            type="text"
-            inputName="message"
-            placeHolder="Hello, can you help me with ... *"
-          />
-        </section>
-        <button type="submit" className=" mt-[16px]" disabled={loading}>
-          {loading ? (
-            <span className=" h-[120px] w-[120px] flex flex-col justify-center items-center gap-[8px] bg-primary-main text-accent-main hover:bg-accent-main hover:text-primary-main rounded-full ">
-              <svg
-                aria-hidden="true"
-                role="status"
-                class="w-6 h-6 animate-spin"
-                viewBox="0 0 100 101"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
+      <section className="bg-charcoal_grey-100 flex flex-col rounded-[48px] p-[32px] h-[620px] justify-end">
+        <div className="flex flex-col h-full p-[16px] overflow-hidden justify-end">
+          {messages.map((msg, index) => (
+            <div key={index}>
+              <div
+                className={`message flex ${
+                  msg.sender === "Kiran"
+                    ? "yours justify-start"
+                    : "mine justify-end"
+                } mb-2`}
               >
-                <path
-                  d="M100 50.5908C100 78.2051 77.6142 100.591 50 100.591C22.3858 100.591 0 78.2051 0 50.5908C0 22.9766 22.3858 0.59082 50 0.59082C77.6142 0.59082 100 22.9766 100 50.5908ZM9.08144 50.5908C9.08144 73.1895 27.4013 91.5094 50 91.5094C72.5987 91.5094 90.9186 73.1895 90.9186 50.5908C90.9186 27.9921 72.5987 9.67226 50 9.67226C27.4013 9.67226 9.08144 27.9921 9.08144 50.5908Z"
-                  fill="#0C0F0D"
-                />
-
-                <path
-                  d="M93.9676 39.0409C96.393 38.4038 97.8624 35.9116 97.0079 33.5539C95.2932 28.8227 92.871 24.3692 89.8167 20.348C85.8452 15.1192 80.8826 10.7238 75.2124 7.41289C69.5422 4.10194 63.2754 1.94025 56.7698 1.05124C51.7666 0.367541 46.6976 0.446843 41.7345 1.27873C39.2613 1.69328 37.813 4.19778 38.4501 6.62326C39.0873 9.04874 41.5694 10.4717 44.0505 10.1071C47.8511 9.54855 51.7191 9.52689 55.5402 10.0491C60.8642 10.7766 65.9928 12.5457 70.6331 15.2552C75.2735 17.9648 79.3347 21.5619 82.5849 25.841C84.9175 28.9121 86.7997 32.2913 88.1811 35.8758C89.083 38.2158 91.5421 39.6781 93.9676 39.0409Z"
-                  fill="#14CF93"
-                />
-              </svg>
-
-              <span className="button-text ">Sending</span>
-            </span> // Render loading state
-          ) : (
-            <span className=" h-[120px] w-[120px] flex flex-col justify-center items-center gap-[8px] bg-primary-main text-accent-main hover:bg-accent-main hover:text-primary-main rounded-full ">
-              <ChatsCircle size={24} weight="bold" />
-              <span className="button-text ">Send Mail</span>
-            </span>
-          )}
-          <ToastContainer
-            bodyClassName="text-content-primary"
-            position="top-right"
-            autoClose={4000}
-            hideProgressBar={false}
-            closeOnClick
-            draggable
-            limit={1}
-            theme="light"
-          />
-        </button>
-      </form>
+                <div
+                  className={`rounded-[30px] py-[10px] px-[16px] relative ${
+                    msg.sender === "Kiran"
+                      ? "bg-mint_green-400 transition-all duration-300 ease-in-out ml-[48px] mb-[48px]"
+                      : msg.sender === "loading"
+                      ? "bg-gray-300 animate-pulse"
+                      : "bg-charcoal_grey-300 text-charcoal_grey-900"
+                  }`}
+                >
+                  {msg.sender === "person" && (
+                    <>
+                      <div className="body-one absolute -top-[32px]  right-[24px] text-charcoal_grey-600">
+                        You
+                      </div>
+                      <img
+                        src={Usertail}
+                        alt=""
+                        className="h-[24px] absolute right-[-8px] bottom-0"
+                      />
+                    </>
+                  )}
+                  {msg.sender === "Kiran" && (
+                    <>
+                      <div className="body-one absolute -top-[32px] left-[24px] text-charcoal_grey-600">
+                        Kiran
+                      </div>
+                      <img
+                        src={profileimage}
+                        alt=""
+                        className="h-[48px] w-[48px] rounded-full absolute -left-[56px] bottom-0"
+                      />
+                      <img
+                        src={Bottail}
+                        alt=""
+                        className="h-[24px] absolute left-[-8px] bottom-0"
+                      />
+                    </>
+                  )}
+                  <span className="body-one">{msg.text}</span>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        <section className="flex flex-row gap-[32px]">
+          <div className=" hidden md:flex">
+            <div className="iconhover">
+              <a href="https://www.linkedin.com/in/kiranbanstola/">
+                <LinkedinLogo size={32} weight="fill" />
+              </a>
+            </div>
+            <div className="iconhover">
+              <a href="https://www.figma.com/@kiranbanstola">
+                <FigmaLogo size={32} weight="fill" />
+              </a>
+            </div>
+            <div className="iconhover">
+              <a href="https://drive.google.com/file/d/1tQSOC2EpEo3VrcdCEvt25tSOK_O6iG5E/view?usp=sharing">
+                <ReadCvLogo size={32} weight="fill" />
+              </a>
+            </div>
+          </div>
+          <form
+            onSubmit={handleSubmit}
+            className="w-full flex border-[2px] rounded-full p-2 bg-base-white  hover:border-charcoal_grey-300 focus-within:border-charcoal_grey-600 transition ease-in-out duration-[600ms]"
+            name="contactform"
+            ref={form}
+          >
+            {!isSubmitted && botIndex < 4 && (
+              <input
+                type="text"
+                name={
+                  botIndex === 0
+                    ? "message"
+                    : botIndex === 1
+                    ? "name"
+                    : botIndex === 2
+                    ? "email"
+                    : "otherMessage"
+                }
+                placeholder={
+                  botIndex === 0
+                    ? "Enter your message..."
+                    : botIndex === 1
+                    ? "Enter your Name"
+                    : botIndex === 2
+                    ? "Enter your Email"
+                    : "Any other message you want to tell..."
+                }
+                className=" w-full ml-4  focus:outline-none  body-one "
+                value={newMessage}
+                onChange={(e) => setNewMessage(e.target.value)}
+              />
+            )}
+            <input type="hidden" name="message" value={userResponses.message} />
+            <input type="hidden" name="name" value={userResponses.name} />
+            <input type="hidden" name="email" value={userResponses.email} />
+            <input
+              type="hidden"
+              name="otherMessage"
+              value={userResponses.otherMessage}
+            />
+            {!isSubmitted && botIndex < 4 ? (
+              <button
+                type="submit"
+                className="bg-mint_green-400 text-charcoal_grey-900 rounded-full p-2 "
+              >
+                <ArrowUp size={24}></ArrowUp>
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={restartConversation}
+                className="bg-mint_green-400 text-charcoal_grey-900 rounded-full p-2 w-full"
+              >
+                Send Another Message
+              </button>
+            )}
+          </form>
+        </section>
+      </section>
     </PageView>
   );
 };

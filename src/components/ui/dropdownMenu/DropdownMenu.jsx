@@ -14,7 +14,7 @@ const DropdownMenu = () => {
             >
               <span className="menuoption">
                 {item.icon}
-                <span className="body-one text-content-secondary">
+                <span className="body-one text-charcoal_grey-600">
                   {item.name}
                 </span>
               </span>
@@ -23,7 +23,7 @@ const DropdownMenu = () => {
             <a href={item.link}>
               <span className="menuoption">
                 {item.icon}
-                <span className="body-one text-content-secondary">
+                <span className="body-one text-charcoal_grey-600">
                   {item.name}
                 </span>
               </span>

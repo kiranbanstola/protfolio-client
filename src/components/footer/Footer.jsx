@@ -1,3 +1,5 @@
+import MyButton from "../ui/MyButton";
+
 const followLinks = [
   {
     id: "linkedin",
@@ -24,35 +26,38 @@ const followLinks = [
 const Footer = () => {
   return (
     <div className=" w-full lg:p-[64px] md:p-[48px] sm:p-[32px] p-[24px]   ">
-      <section className="bg-background-default flex flex-col gap-[80px] rounded-[120px] p-[120px] ">
+      <section className="bg-charcoal_grey-100 flex flex-col gap-[32px] mg:gap-[80px] rounded-[60px] md:rounded-[120px] p-[48px] md:p-[120px] ">
         {/* Contact Me Setion */}
         <section className=" flex flex-col text-center   gap-[32px] ">
-          <p className="display-main leading-[100%] text-primary-main">
+          <p className="display-one leading-[100%] text-charcoal_grey-900 ">
             Let's make something great together.
           </p>
-          <p className="tagline text-content-secondary">
-            Have a project or want to talk? Say{" "}
-            <span
-              className="highlight cursor-pointer text-content-primary hover:text-content-tertiary"
-              onClick={() => (window.location = "mailto:hi@kiranbanstola.com")}
-            >
-              hi@kiranbanstola.com
-            </span>
+          <p className="tagline text-charcoal_grey-600 flex flex-col md:flex-row items-center gap-[16px] justify-center">
+            <p>Have a project or want to talk? Say</p>
+            <MyButton type="primarybutton">
+              <span
+                onClick={() =>
+                  (window.location = "mailto:hi@kiranbanstola.com")
+                }
+              >
+                hi@kiranbanstola.com
+              </span>
+            </MyButton>
           </p>
         </section>
         {/* Follow Me Setion */}
-        <section className="flex flex-col text-center mt-[120px]  gap-[32px]">
+        <section className="flex flex-col text-center md:mt-[120px]  gap-[32px]">
           <div className="heading-four uppercase text-content-tertiary">
             Say Hello!
           </div>
-          <div className="flex flex-col items-center justify-center mt-[16px] gap-[48px] md:flex-row">
+          <div className="flex flex-col items-center justify-center mt-[16px] gap-[24px] md:gap-[48px] md:flex-row">
             {followLinks.map((item) => (
               <a
                 key={item.id}
                 href={item.link}
                 target="_blank"
                 rel="noreferrer"
-                className="heading-one text-primary-main hover:text-accent-main"
+                className="heading-one text-charcoal_grey-900 hover:text-mint_green-500"
               >
                 {item.name}
               </a>
@@ -61,12 +66,12 @@ const Footer = () => {
         </section>
       </section>
       {/* Copyright */}
-      <section className=" w-full mt-[120px] mb-[120px] flex flex-col md:flex-row justify-between  text-content-tertiary body-one ">
+      <section className=" w-full mt-[120px] mb-[120px] flex flex-col md:flex-row justify-between  text-charcoal_grey-600 body-one ">
         <p className=" text-center md:text-left">
-          © 2023 Kiran Banstola. All Right Reserved
+          © 2024 Kiran Banstola. All Right Reserved
         </p>
         <p className="text-center md:text-right">
-          designed and built myself. updated 15th January, 2024.
+          designed and built myself. updated 20th April, 2024.
         </p>
       </section>
     </div>

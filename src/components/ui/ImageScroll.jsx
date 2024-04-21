@@ -1,12 +1,9 @@
 import React, { useEffect, useRef, useState } from "react";
-import MyButton from "./MyButton";
-import { useNavigate } from "react-router-dom";
 import client from "../../client";
 import gsap, { ScrollTrigger } from "gsap/all";
 
 const ImageScroll = () => {
   const [allimage, setAllImage] = useState([]);
-  const navigate = useNavigate();
   const imageContainerRef = useRef();
 
   useEffect(() => {
@@ -111,11 +108,6 @@ const ImageScroll = () => {
           )}
         </React.Fragment>
       ))}
-      <span className="flex w-full justify-center items-start ">
-        <MyButton type="primarybutton" onClick={() => navigate("/works")}>
-          Explore Work
-        </MyButton>
-      </span>
     </div>
   );
 };

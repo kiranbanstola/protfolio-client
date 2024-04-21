@@ -1,5 +1,5 @@
 import PageView from "../../components/pageView/PageView";
-import BookSelfCard from "../../components/ui/BookSelfCard";
+import BookSelfCard from "../../components/ui/card/BookSelfCard";
 import SectionTitle from "../../components/ui/SectionTitle";
 
 import thecreativitychallenge from "../../assets/image/bookself/thecreativitychallenge.jpg";

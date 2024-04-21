@@ -41,8 +41,9 @@ export default defineType({
 
   preview: {
     select: {
-      title: 'name',
       media: 'image',
+      title: 'name',
+      subtitle: 'downloads',
     },
   },
 })

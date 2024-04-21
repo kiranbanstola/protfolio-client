@@ -25,7 +25,7 @@ const Pill = ({ text, color }) => {
       break;
 
     default:
-      bgColorClasses = "bg-primary-active/30 text-white ";
+      bgColorClasses = "bg-mint_green-200 text-charcoal_grey-900 ";
       break;
   }
 

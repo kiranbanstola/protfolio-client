@@ -1,9 +1,46 @@
+import { useState } from "react";
 import PageView from "../../components/pageView/PageView";
 import SEOComponent from "../../components/seo/SEOComponent";
-import BlogCard from "../../components/ui/BlogCard";
+import BlogCard from "../../components/ui/card/BlogCard";
 import SectionTitle from "../../components/ui/SectionTitle";
+import client from "../../client";
+import { useEffect } from "react";
+import CaseStudyCardSkeleton from "../../components/skeletonLoading/CaseStudyCardSkeleton";
 
 const BlogPage = () => {
+  const [allblog, setallblog] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    client
+      .fetch(
+        `*[_type == "blog"]{
+          name,
+          intro,
+          link,
+          readTime,
+          publishedDate,
+          tag,
+            image{
+              asset->{
+                _id,
+                url
+              },
+          },
+        }`
+      )
+      .then((data) => {
+        data.sort(
+          (a, b) => parseInt(b.publishedDate) - parseInt(a.publishedDate)
+        );
+
+        // console.log(data);
+        setallblog(data);
+        setLoading(false);
+      })
+      .catch(console.error);
+  }, []);
+
   return (
     <PageView>
       <SEOComponent
@@ -78,28 +115,27 @@ const BlogPage = () => {
       development, case studies, and personal experiences through writing."
       />
 
-      <section className="flex flex-col gap-[48px]">
-        <BlogCard
-          blogLink="https://kiranbanstola.medium.com/enhancing-ui-ux-design-with-story-scenarios-and-user-9ce02085ccf2"
-          showPill={true}
-          text="Storytelling"
-          color="neutral"
-          blogTitle="Enhancing UI/UX Design with Story Scenarios"
-          blogDate="July 29, 2023"
-          blogRead="2 min Read"
-          buttonLabel="Read full Article"
-        />
-        <BlogCard
-          blogLink="https://medium.com/@kiranbanstola/building-a-strong-brand-identity-with-a-design-system-51a72e40ca05"
-          showPill={true}
-          text="Design System"
-          color="neutral"
-          blogTitle="Building a Strong Brand Identity with a Design System"
-          blogDate="31 Dec, 2022"
-          blogRead="3 min Read"
-          buttonLabel="Read full Article"
-        />
-      </section>
+      {loading ? (
+        <section className="flex flex-col   gap-[24px]">
+          <CaseStudyCardSkeleton />
+          <CaseStudyCardSkeleton />
+          <CaseStudyCardSkeleton />
+        </section>
+      ) : (
+        <section className="flex flex-col gap-[24px]  ">
+          {allblog &&
+            allblog.map((blog) => (
+              <a
+                key={blog.name}
+                href={blog.link}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <BlogCard blog={blog} imgalt="your-alt-text" />
+              </a>
+            ))}
+        </section>
+      )}
     </PageView>
   );
 };

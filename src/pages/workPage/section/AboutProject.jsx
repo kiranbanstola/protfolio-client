@@ -10,7 +10,7 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
     <section className="flex flex-col gap-[32px] ">
       {/* Heading and Link */}
       <div className="flex flex-row gap-[24px] items-center">
-        <div className="display-section w-full text-content-primary ">
+        <div className="display-two w-full text-charcoal_grey-900 ">
           {project.title}
         </div>
 
@@ -20,7 +20,7 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
             {projectlink.wlink && (
               <a
                 href={projectlink.wlink}
-                className="p-[16px] bg-background-default text-primary-main cursor-pointer rounded-full hoverstate"
+                className="p-[16px] bg-charcoal_grey-100 text-charcoal_grey-900 cursor-pointer rounded-full hoverstate"
               >
                 <ArrowUpRight size={24} weight="bold" />
               </a>
@@ -28,7 +28,7 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
             {projectlink.alink && (
               <a
                 href={projectlink.alink}
-                className="p-[16px] bg-background-default text-primary-main cursor-pointer rounded-full hoverstate"
+                className="p-[16px] bg-charcoal_grey-100 text-charcoal_grey-900 cursor-pointer rounded-full hoverstate"
               >
                 <GooglePlayLogo size={24} weight="bold" />
               </a>
@@ -36,7 +36,7 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
             {projectlink.ilink && (
               <a
                 href={projectlink.ilink}
-                className="p-[16px] bg-background-default text-primary-main cursor-pointer rounded-full hoverstate"
+                className="p-[16px] bg-charcoal_grey-100 text-charcoal_grey-900 cursor-pointer rounded-full hoverstate"
               >
                 <AppStoreLogo size={24} weight="bold" />
               </a>

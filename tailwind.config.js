@@ -3,42 +3,44 @@ export const content = ["./src/**/*.{js,jsx,ts,tsx}"];
 export const theme = {
   extend: {
     colors: {
-      primary: {
-        main: "#002612",
-        hover: "#001f0f",
-        active: "#0C0F0D",
+      mint_green: {
+        100: "#f9fff6",
+        200: "#e8fedf",
+        300: "#d7fec8",
+        400: "#c6efb6",
+        500: "#abd799",
+        600: "#89ae79",
+        700: "#7d9374",
+        800: "#6b7e62",
+        900: "#5c6d55",
       },
-      accent: {
-        main: "#14CF93",
-        hover: "#42E1AC",
+
+      charcoal_grey: {
+        25: "#fafafa",
+        50: "#f5f5f5",
+        100: "#f0f0f0",
+        200: "#e3e3e3",
+        300: "#cfcfcf",
+        400: "#b5b5b5",
+        500: "#858585",
+        600: "#696969",
+        700: "#474747",
+        800: "#2c2c2c",
+        900: "#1b1b1b",
       },
-      content: {
-        primary: "#0C0F0D",
-        secondary: "#454746",
-        tertiary: "#6B6B6B",
-      },
-      border: {
-        primary: "#0E0F0C",
-      },
-      background: {
-        neutral: "#ffffff",
-        code: "#003319",
-        default: "#EBEFED",
-        hover: "#DEE5E1",
-        active: "#D1DAD5",
-      },
-      shade: {
+
+      base: {
         white: "#ffffff",
-        black: "#0C0F0D",
+        black: "##0000",
       },
     },
     fontFamily: {
-      MessinaSansRegular: ["MessinaSans-Regular", "sans-serif"],
-      MessinaSansLight: ["MessinaSans-Light", "sans-serif"],
-      MessinaSansBlack: ["MessinaSans-Black", "sans-serif"],
-      MessinaSansBold: ["MessinaSans-Bold", "sans-serif"],
-      MessinaSansSemibold: ["MessinaSans-SemiBold", "sans-serif"],
-      MessinaSansBook: ["MessinaSans-Book", "sans-serif"],
+      AlaskaVariable: ["Alaska-Variable", "sans-serif"],
+
+      Greed: ["Greed", "sans-serif"],
+
+      NeueHassMedium: ["NeueHaasUnica-Medium", "sans-serif"],
+      NeueHassRegular: ["NeueHaasUnica-Regular", "sans-serif"],
     },
   },
   backgroundSize: {

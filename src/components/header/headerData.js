@@ -34,17 +34,6 @@ const headerData = [
     title: "Blog",
     link: "/blogs",
   },
-  // {
-  //   id: 5,
-  //   title: "Approach",
-  //   link: "/approach",
-  // },
-
-  // {
-  //   id: 6,
-  //   title: "Tech Stack",
-  //   link: "/techstack",
-  // },
 ];
 
 export default headerData;
