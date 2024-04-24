@@ -46,27 +46,29 @@ const PasswordEntry = ({ onUnlock }) => {
       <span className=" w-full text-center heading-one text-charcoal_grey-900">
         Continue Reading Casestudy
       </span>
-      <form
-        onSubmit={handleSubmit}
-        className="max-w-[620px] flex  flex-row border-[2px] rounded-full p-2 bg-base-white  hover:border-charcoal_grey-300 focus-within:bg-charcoal_grey-25  focus-within:border-charcoal_grey-600 transition ease-in-out duration-[600ms]"
-      >
-        <input
-          className="px-6 py-4 rounded-full body-one w-full focus:outline-none bg-transparent "
-          placeholder="Enter password to unlock"
-          type="password"
-          value={password}
-          onChange={(e) => {
-            setPassword(e.target.value);
-            setError("");
-          }}
-        />
-        <button
-          type="submit"
-          className="bg-mint_green-400 text-charcoal_grey-900 rounded-full flex items-center justify-center p-4"
+      <div>
+        <form
+          onSubmit={handleSubmit}
+          className="max-w-[480px]  flex flex-row border-[2px] rounded-full p-2 bg-base-white  hover:border-charcoal_grey-300 focus-within:bg-charcoal_grey-25  focus-within:border-charcoal_grey-600 transition ease-in-out duration-[600ms]"
         >
-          <ArrowRight size={32}></ArrowRight>
-        </button>
-      </form>
+          <input
+            className="px-6 py-4 rounded-full body-one w-full focus:outline-none bg-transparent "
+            placeholder="Password to Unlock"
+            type="password"
+            value={password}
+            onChange={(e) => {
+              setPassword(e.target.value);
+              setError("");
+            }}
+          />
+          <button
+            type="submit"
+            className="bg-mint_green-400 text-charcoal_grey-900 rounded-full flex items-center justify-center p-4"
+          >
+            <ArrowRight size={32}></ArrowRight>
+          </button>
+        </form>
+      </div>
       {error && <p className="text-red-500">{error}</p>}
     </section>
   );

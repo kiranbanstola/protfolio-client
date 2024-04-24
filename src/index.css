@@ -105,12 +105,15 @@
   .primary-btn {
     @apply px-[24px] py-[12px] h-fit button-text rounded-full
      text-charcoal_grey-800 hover:text-charcoal_grey-900
-      bg-mint_green-400 hover:bg-mint_green-300;
+      bg-mint_green-400 hover:bg-mint_green-300
+      transition ease-in-out duration-[600ms];
   }
 
   .secondary-btn {
     @apply px-[24px] py-[12px] h-fit border-[2px] rounded-full button-text
-    border-charcoal_grey-300  text-charcoal_grey-800;
+    border-charcoal_grey-300  text-charcoal_grey-800 
+    hover:border-charcoal_grey-900 hover:bg-charcoal_grey-900 hover:text-base-white
+    transition ease-in-out duration-[600ms];
   }
   .tertiary-btn {
     @apply button-text underline
