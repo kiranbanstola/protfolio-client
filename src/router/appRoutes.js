@@ -6,6 +6,7 @@ import ContactPage from "../pages/contactPage/ContactPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
 import BookSelfPage from "../pages/bookselfPage/BookSelfPage";
 import CaseStudyDetails from "../pages/workPage/CaseStudyDetails";
+import SubmitReview from "../pages/submitreviewPage/SubmitReview";
 
 const appRoutes = [
   {
@@ -55,6 +56,13 @@ const appRoutes = [
     path: "/contact",
     exact: true,
     component: ContactPage,
+  },
+
+  {
+    id: "submitreview",
+    path: "/submitreview",
+    exact: true,
+    component: SubmitReview,
   },
 
   {

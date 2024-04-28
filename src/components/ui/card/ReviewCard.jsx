@@ -1,17 +1,24 @@
 import quote from "../../../assets/svg/quote.svg";
+import CustomPortableText from "../../CustomPortableText/CustomPortableText";
 
-const ReviewCard = ({ review, name, link, country }) => {
+const ReviewCard = ({ review }) => {
   return (
-    <a href={link}>
-      <div className="break-inside flex flex-col items-start p-[24px] hoverstate card-24 mb-[24px] gap-[16px]  ">
-        <img src={quote} alt="" className="h-[24px] left-0" />
-        <div className="tagline text-charcoal_grey-600">{review}</div>
-        <div className="flex flex-col ">
-          <span className="text-charcoal_grey-900 heading-three">{name}</span>
-          <span className="text-content-tertiary body-one">{country}</span>
-        </div>
+    <section className="h-[560px] flex flex-col items-start p-[24px] rounded-[24px] bg-charcoal_grey-50 mb-[24px] gap-[16px]   ">
+      <img src={quote} alt="" className="h-[24px] left-0" />
+
+      <div className="h-full text-charcoal_grey-600">
+        <CustomPortableText value={review.message.overview} />
       </div>
-    </a>
+
+      <div className="flex flex-col ">
+        <span className="text-charcoal_grey-900 heading-three">
+          {review.username}
+        </span>
+        <span className="text-content-tertiary body-one">
+          {review.rolecompany}
+        </span>
+      </div>
+    </section>
   );
 };
 

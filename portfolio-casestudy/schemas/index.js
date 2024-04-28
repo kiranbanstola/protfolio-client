@@ -3,5 +3,6 @@ import resources from './resources'
 import carousel from './carousel'
 import blog from './blog'
 import work from './work'
+import review from './review'
 
-export const schemaTypes = [post, resources, carousel, blog, work]
+export const schemaTypes = [post, resources, carousel, blog, work, review]

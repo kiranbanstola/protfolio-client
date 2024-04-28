@@ -25,7 +25,7 @@ const WorkExperience = ({ work }) => {
           </div>
         </div>
       </a>
-      <div className="tagline text-charcoal_grey-600  ">
+      <div>
         <CustomPortableText value={work.description.overview} />
       </div>
     </section>

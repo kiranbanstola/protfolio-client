@@ -2,7 +2,7 @@ import "./CardHover.css";
 
 import React from "react";
 
-const CardHover = ({ imageURL }) => {
+const CardHover = ({ review }) => {
   return (
     <div className="cards flex gap-[16px]">
       <div className="card relative w-[300px] h-[400px] rounded-[16px] cursor-pointer group">
@@ -29,7 +29,7 @@ const CardHover = ({ imageURL }) => {
           </p>
         </div>
         <div className="absolute w-[125px] h-[100px] bottom-0">
-          <img src={imageURL} alt="" className="object-contain" />
+          {/* <img src={} alt="" className="object-contain" /> */}
         </div>
       </div>
     </div>
