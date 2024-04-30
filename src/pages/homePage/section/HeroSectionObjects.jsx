@@ -34,7 +34,7 @@ const HeroSectionObjects = ({ alt }) => {
     <div className="absolute w-full h-full flex items-center justify-center">
       <img
         src={Image}
-        className="  h-[320px] sm:h-[420px] md:h-[560px] lg:h-[840px] drop-shadow-2xl opacity-30 "
+        className="  h-[320px] sm:h-[420px] md:h-[560px] lg:h-[840px] drop-shadow-2xl opacity-40 "
         style={ImageTop}
         alt={alt}
       />

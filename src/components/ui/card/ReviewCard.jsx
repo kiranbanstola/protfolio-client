@@ -3,7 +3,7 @@ import CustomPortableText from "../../CustomPortableText/CustomPortableText";
 
 const ReviewCard = ({ review }) => {
   return (
-    <section className="h-[560px] flex flex-col items-start p-[24px] rounded-[24px] bg-charcoal_grey-50 mb-[24px] gap-[16px]   ">
+    <section className="h-fit md:h-[560px] flex flex-col items-start p-[24px] rounded-[24px] bg-charcoal_grey-50 mb-[24px] gap-[16px]   ">
       <img src={quote} alt="" className="h-[24px] left-0" />
 
       <div className="h-full text-charcoal_grey-600">

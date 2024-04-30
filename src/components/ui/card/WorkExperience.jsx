@@ -15,11 +15,17 @@ const WorkExperience = ({ work }) => {
           className="rounded-full h-[64px] w-[64px] shadow-[0_12px_35px_-8px_rgba(0,0,0,0.12)] "
         />
         <div className="flex flex-col">
-          <div className="flex flex-row gap-4 items-center heading-three text-charcoal_grey-900">
-            <span>{work.name}</span> |<span>{work.role}</span>
+          <div className="flex flex-col md:flex-row gap-[8px] items-left heading-three text-charcoal_grey-900">
+            <span>{work.name}</span>{" "}
+            <span className="md:block" hidden>
+              |
+            </span>{" "}
+            <span className="heading-three text-charcoal_grey-800">
+              {work.role}
+            </span>
           </div>
           <div className="flex flex-row gap-4 items-center heading-three text-charcoal_grey-900">
-            <span className="body-one text-content-tertiary">
+            <span className="body-one text-charcoal_grey-600">
               {work.duration}
             </span>
           </div>

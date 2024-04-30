@@ -3,7 +3,7 @@ import HeroSectionObjects from "./HeroSectionObjects";
 
 const HeroSection = () => {
   return (
-    <section className=" flex flex-col w-full h-screen top-0  z-[50] gap-[32px] bg-gradient-to-b from-mint_green-200/50 to-white ">
+    <section className=" flex flex-col w-full h-screen z-[50] gap-[32px] bg-gradient-to-b from-mint_green-200/20 to-white ">
       <HeroSectionBg />
       <HeroSectionObjects />
       <section className="flex flex-col max-w-[1160px] items-center justify-center m-auto z-50">
@@ -15,8 +15,8 @@ const HeroSection = () => {
         </span>
         <span className="flex flex-col gap-[24px] ">
           <div className="tagline  text-charcoal_grey-900 text-center w-3/4 mx-auto">
-            I'm Kiran, Product Designer creating seamless mobile and web
-            experiences, prioritizing user needs.
+            Product Designer creating seamless mobile and web experiences,
+            prioritizing user needs.
           </div>
           {/* <div className="tagline  w-full text-center text-content-tertiary ">
           Currently at{" "}

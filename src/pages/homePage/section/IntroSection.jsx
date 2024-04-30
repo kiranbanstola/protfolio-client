@@ -9,7 +9,7 @@ const IntroSection = () => {
   const navigate = useNavigate();
 
   return (
-    <section className="flex flex-col gap-[16px] pt-[80px] pb-[180px] ">
+    <section className="flex flex-col gap-[16px] md:pt-[80px] pb-[180px] ">
       <p className="body-two uppercase tracking-widest">INRODUCTION</p>
       <hr />
       <p className="variation text-[18px] sm:text-[32px] md:text-[48px] leading-[180%]">
@@ -20,10 +20,10 @@ const IntroSection = () => {
         </ScrollTextReveal>
       </p>
       <ContentReveal>
-        <div className="w-full flex flex-col mt-[32px] md:flex-row gap-[16px] ">
+        <div className="w-full flex flex-wrap md:flex-row mt-[32px]  gap-[16px] ">
           <MyButton
             type="secondarybutton"
-            className="h-fit flex flex-row gap-[12px]  items-center "
+            className="h-fit w-fit flex flex-row gap-[12px]  items-center "
             onClick={() => navigate("/about")}
           >
             About Me
@@ -32,7 +32,7 @@ const IntroSection = () => {
 
           <MyButton
             type="secondarybutton"
-            className="h-fit flex flex-row gap-[12px] items-center "
+            className="h-fit w-fit flex flex-row gap-[12px] items-center "
             onClick={() =>
               window.open(
                 "https://drive.google.com/file/d/1tQSOC2EpEo3VrcdCEvt25tSOK_O6iG5E/view?usp=sharing",
@@ -46,7 +46,7 @@ const IntroSection = () => {
 
           <MyButton
             type="secondarybutton"
-            className="h-fit flex flex-row gap-[12px] items-center "
+            className="h-fit w-fit flex flex-row gap-[12px] items-center "
             onClick={() => (window.location = "mailto:hi@kiranbanstola.com")}
           >
             Email
@@ -55,7 +55,7 @@ const IntroSection = () => {
 
           <MyButton
             type="secondarybutton"
-            className="h-fit flex flex-row gap-[12px] items-center "
+            className="h-fit w-fit flex flex-row gap-[12px] items-center "
             onClick={() => navigate("/contact")}
           >
             Contact

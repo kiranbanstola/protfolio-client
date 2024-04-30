@@ -37,7 +37,7 @@ const ReviewSection = () => {
       .then((data) => {
         data.sort((a, b) => parseInt(a.order) - parseInt(b.order));
         setallreview(data);
-        console.log(data);
+        // console.log(data);
       })
       .catch(console.error);
   }, []);

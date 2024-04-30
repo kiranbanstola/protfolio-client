@@ -6,11 +6,12 @@ import SEOComponent from "../../components/seo/SEOComponent";
 import FeaturedProjectsSection from "./section/FeaturedProjects";
 import FeaturedResources from "./section/FeaturedResources";
 import AchievementSection from "./section/AchievementSection";
-// import WebsiteShowcase from "./section/WebsiteShowcase";
+import WebsiteShowcase from "./section/WebsiteShowcase";
+// import WorkBrand from "./section/WorkBrand";
 
 const HomePage = () => {
   return (
-    <section>
+    <>
       <SEOComponent
         title="Kiran Banstola | Product Designer"
         description="Crafting Digital Experiences over 2 years. Eager to take on new challenges & expand my skills to tackle complex design problems by applying creative solutions."
@@ -80,12 +81,13 @@ const HomePage = () => {
       <PageView>
         <IntroSection />
         <FeaturedProjectsSection />
-        {/* <WebsiteShowcase /> */}
+        {/* <WorkBrand /> */}
+        <WebsiteShowcase />
         <ReviewSection />
         <FeaturedResources />
         <AchievementSection />
       </PageView>
-    </section>
+    </>
   );
 };
 
