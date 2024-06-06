@@ -10,12 +10,13 @@
 }
 
 @font-face {
-  font-family: "NeueHaasUnica-Medium";
-  src: url("/public/font/NeueHaasUnica-Medium.woff2");
+  font-family: "Epilogue-Medium";
+  src: url("/public/font/Epilogue-Medium.ttf");
 }
+
 @font-face {
-  font-family: "NeueHaasUnica-Regular";
-  src: url("/public/font/NeueHaasUnica-Regular.woff2");
+  font-family: "Epilogue-Regular";
+  src: url("/public/font/Epilogue-Regular.ttf");
 }
 
 @layer utilities {
@@ -65,19 +66,19 @@
     font-variation-settings: "wdth" 50, "wght" 700, "CNTR" 85;
   }
   .tagline {
-    @apply font-NeueHassRegular text-[18px]  lg:text-[22px]  leading-[190%];
+    @apply font-EpilogueRegular text-[18px]  lg:text-[22px]  leading-[190%];
   }
   .body-one {
-    @apply font-NeueHassRegular text-[16px] leading-[190%];
+    @apply font-EpilogueRegular text-[16px] leading-[190%];
   }
   .body-two {
-    @apply font-NeueHassRegular text-[14px] leading-[190%];
+    @apply font-EpilogueRegular text-[14px] leading-[190%];
   }
   .button-text {
-    @apply font-NeueHassMedium text-[14px] md:text-[18px];
+    @apply font-EpilogueMedium text-[14px] md:text-[18px];
   }
   .highlight {
-    @apply font-NeueHassRegular italic  underline;
+    @apply font-EpilogueRegular italic  underline;
   }
 
   .cookiefont {

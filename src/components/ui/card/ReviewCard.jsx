@@ -10,13 +10,20 @@ const ReviewCard = ({ review }) => {
         <CustomPortableText value={review.message.overview} />
       </div>
 
-      <div className="flex flex-col ">
-        <span className="text-charcoal_grey-900 heading-three">
-          {review.username}
-        </span>
-        <span className="text-content-tertiary body-one">
-          {review.rolecompany}
-        </span>
+      <div className="flex flex-row gap-[16px] items-center">
+        <img
+          src={review.image.asset.url}
+          alt={review.username}
+          className="h-[40px] aspect-square rounded-full"
+        />
+        <div className="flex flex-col ">
+          <span className="text-charcoal_grey-900 heading-three">
+            {review.username}
+          </span>
+          <span className="text-content-tertiary body-one">
+            {review.rolecompany}
+          </span>
+        </div>
       </div>
     </section>
   );

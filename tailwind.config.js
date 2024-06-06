@@ -37,10 +37,8 @@ export const theme = {
     fontFamily: {
       AlaskaVariable: ["Alaska-Variable", "sans-serif"],
 
-      Greed: ["Greed", "sans-serif"],
-
-      NeueHassMedium: ["NeueHaasUnica-Medium", "sans-serif"],
-      NeueHassRegular: ["NeueHaasUnica-Regular", "sans-serif"],
+      EpilogueMedium: ["Epilogue-Medium", "sans-serif"],
+      EpilogueRegular: ["Epilogue-Regular", "sans-serif"],
     },
   },
   backgroundSize: {

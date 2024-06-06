@@ -3,10 +3,15 @@ import client from "../../../client";
 import ResourcesCardSkeleton from "../../../components/skeletonLoading/ResourcesCardSkeleton";
 import ResourcesCard from "../../../components/ui/card/ResourcesCard";
 import SectionTitle from "../../../components/ui/SectionTitle";
+import MyButton from "../../../components/ui/MyButton";
+import { useNavigate } from "react-router-dom";
+import { ArrowRight } from "@phosphor-icons/react";
 
 const FeaturedResources = () => {
   const [allresources, setallresources] = useState([]);
   const [loading, setLoading] = useState(true);
+
+  const navigate = useNavigate();
 
   useEffect(() => {
     client
@@ -47,18 +52,28 @@ const FeaturedResources = () => {
           <ResourcesCardSkeleton />
         </section>
       ) : (
-        <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-[24px]">
-          {allresources &&
-            allresources.map((resources) => (
-              <a
-                key={resources.name}
-                href={resources.link}
-                target="_blank"
-                rel="noreferrer"
-              >
-                <ResourcesCard resources={resources} imgalt="your-alt-text" />
-              </a>
-            ))}
+        <section className="w-full flex flex-col gap-[48px]">
+          <div className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-[24px]">
+            {allresources &&
+              allresources.map((resources) => (
+                <a
+                  key={resources.name}
+                  href={resources.link}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <ResourcesCard resources={resources} imgalt="your-alt-text" />
+                </a>
+              ))}
+          </div>
+          <MyButton
+            className="text-center flex w-fit items-center gap-[8px]"
+            type="primarybutton"
+            onClick={() => navigate("/resources")}
+            icon={<ArrowRight />}
+          >
+            More resources
+          </MyButton>
         </section>
       )}
     </section>
