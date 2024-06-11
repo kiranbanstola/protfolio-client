@@ -7,7 +7,6 @@ import SectionTitle from "../../components/ui/SectionTitle";
 import SEOComponent from "../../components/seo/SEOComponent";
 import client from "../../client.js";
 import ResourcesCardSkeleton from "../../components/skeletonLoading/ResourcesCardSkeleton.jsx";
-import { Link } from "react-router-dom";
 
 const ResourcesPage = () => {
   const [allresources, setallresources] = useState([]);
@@ -120,14 +119,14 @@ const ResourcesPage = () => {
           <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-[24px]">
             {allresources &&
               allresources.map((resources) => (
-                <Link
+                <a
                   key={resources.name}
                   href={resources.link}
                   target="_blank"
                   rel="noreferrer"
                 >
                   <ResourcesCard resources={resources} imgalt="your-alt-text" />
-                </Link>
+                </a>
               ))}
           </section>
         )}
