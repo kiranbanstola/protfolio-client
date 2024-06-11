@@ -39,7 +39,7 @@ const WebsiteShowcase = () => {
             key={index}
             src={showcase.image.asset.url}
             alt={showcase.showcasename}
-            className=" flex max-w-[860px] sticky rounded-[24px] p-[8px] mb-[240px] bg-charcoal_grey-50 border-2 border-charcoal_grey-200 items-center justify-center drop-shadow-2xl"
+            className=" flex md:max-w-[860px] w-[full] sticky rounded-[24px] p-[8px] mb-[240px] bg-charcoal_grey-50 border-2 border-charcoal_grey-200 items-center justify-center drop-shadow-2xl"
             style={{
               top: `${120 + index}px`,
               zIndex: allShowcase.length + index,
