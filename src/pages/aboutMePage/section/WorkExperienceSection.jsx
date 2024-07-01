@@ -56,7 +56,7 @@ const WorkExpereinceSection = () => {
       up."
       />
       {loading ? (
-        <section className="flex flex-col gap-[56px]">
+        <section className="flex flex-col gap-14">
           <div className="opacity-90">
             <WorkExperienceSkeleton />
           </div>
@@ -68,7 +68,7 @@ const WorkExpereinceSection = () => {
           </div>
         </section>
       ) : (
-        <section className="flex flex-col gap-[56px]">
+        <section className="flex flex-col gap-14">
           {allwork &&
             allwork.map((work) => (
               <WorkExperience work={work} imgalt="your-alt-text" />

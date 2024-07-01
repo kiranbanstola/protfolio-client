@@ -1,10 +1,10 @@
 import HomePage from "../pages/homePage/HomePage";
 import AboutMePage from "../pages/aboutMePage/AboutMePage";
 import WorkPage from "../pages/workPage/WorkPage";
-import BlogPage from "../pages/blogPage/BlogPage";
+// import BlogPage from "../pages/blogPage/BlogPage";
 import ContactPage from "../pages/contactPage/ContactPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
-import BookSelfPage from "../pages/bookselfPage/BookSelfPage";
+import BookShelfPage from "../pages/bookshelfPage/BookShelfPage";
 import CaseStudyDetails from "../pages/workPage/CaseStudyDetails";
 import SubmitReview from "../pages/submitreviewPage/SubmitReview";
 
@@ -41,15 +41,15 @@ const appRoutes = [
     id: "bookshelf",
     path: "/bookshelf",
     exact: true,
-    component: BookSelfPage,
+    component: BookShelfPage,
   },
 
-  {
-    id: "blogs",
-    path: "/blogs",
-    exact: true,
-    component: BlogPage,
-  },
+  // {
+  //   id: "blogs",
+  //   path: "/blogs",
+  //   exact: true,
+  //   component: BlogPage,
+  // },
 
   {
     id: "contact",

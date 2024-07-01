@@ -3,7 +3,7 @@ import dropdownItems from "./dropdownItems"; // Import the dropdownItems array
 
 const DropdownMenu = () => {
   return (
-    <div className="bg-background-neutral w-[180px] p-[6px] rounded-[16px] menubg">
+    <div className="bg-background-neutral w-[180px] p-2 rounded-2xl menubg">
       {dropdownItems.map((item, index) => (
         <div key={index}>
           {item.openInNewTab ? (
@@ -14,18 +14,14 @@ const DropdownMenu = () => {
             >
               <span className="menuoption">
                 {item.icon}
-                <span className="body-one text-charcoal_grey-600">
-                  {item.name}
-                </span>
+                <span className="body-one text-neutral-600">{item.name}</span>
               </span>
             </a>
           ) : (
             <a href={item.link}>
               <span className="menuoption">
                 {item.icon}
-                <span className="body-one text-charcoal_grey-600">
-                  {item.name}
-                </span>
+                <span className="body-one text-neutral-600">{item.name}</span>
               </span>
             </a>
           )}

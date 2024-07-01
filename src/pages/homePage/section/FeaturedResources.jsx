@@ -46,14 +46,14 @@ const FeaturedResources = () => {
         description="Sharing the files that will be helpful for you."
       />
       {loading ? (
-        <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2   gap-[24px]">
+        <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2   gap-6">
           <ResourcesCardSkeleton />
           <ResourcesCardSkeleton />
           <ResourcesCardSkeleton />
         </section>
       ) : (
-        <section className="w-full flex flex-col gap-[48px]">
-          <div className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-[24px]">
+        <section className="w-full flex flex-col gap-12">
+          <div className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-6">
             {allresources &&
               allresources.map((resources) => (
                 <a
@@ -67,7 +67,7 @@ const FeaturedResources = () => {
               ))}
           </div>
           <MyButton
-            className="text-center flex w-fit items-center gap-[8px]"
+            className="text-center flex w-fit items-center gap-2"
             type="primarybutton"
             onClick={() => navigate("/resources")}
             icon={<ArrowRight />}

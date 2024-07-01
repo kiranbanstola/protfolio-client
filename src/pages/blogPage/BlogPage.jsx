@@ -116,13 +116,13 @@ const BlogPage = () => {
       />
 
       {loading ? (
-        <section className="flex flex-col   gap-[24px]">
+        <section className="flex flex-col   gap-6">
           <CaseStudyCardSkeleton />
           <CaseStudyCardSkeleton />
           <CaseStudyCardSkeleton />
         </section>
       ) : (
-        <section className="flex flex-col gap-[24px]  ">
+        <section className="flex flex-col gap-6  ">
           {allblog &&
             allblog.map((blog) => (
               <a

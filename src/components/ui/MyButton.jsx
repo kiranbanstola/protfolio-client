@@ -26,7 +26,7 @@ const MyButton = ({
   type = "ctabutton",
   icon = null,
   children,
-  className = "flex gap-[8px] justify-center  items-center flex-nowrap whitespace-nowrap ",
+  className = "flex gap-2 justify-center  items-center flex-nowrap whitespace-nowrap ",
   ...others
 }) => {
   const btnClassName = getClassName(type);

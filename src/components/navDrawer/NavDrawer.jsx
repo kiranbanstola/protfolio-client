@@ -37,20 +37,20 @@ const NavDrawer = ({ pathname, isOpened, toggleDrawer }) => {
         "fixed z-[100] top-0 left-0 right-0 bg-base-white h-full w-full translate-x-0  "
       )}
     >
-      <div className="flex justify-end mx-[16px] my-[24px]">
+      <div className="flex justify-end mx-4 my-6">
         <div className="header-bg-square" onClick={handleIconClick}>
           <X size={24} />
         </div>
       </div>
 
-      <div className="flex flex-col gap-[24px] px-[32px] overflow-y-auto ">
+      <div className="flex flex-col gap-6 px-8 overflow-y-auto ">
         {headerData.map((item) => (
           <Link
             key={item.id}
             to={item.link}
             className={cn("display-one text-left ", {
-              "text-charcoal_grey-900 underline ": item.link === pathname,
-              "text-charcoal_grey-400 ": item.link !== pathname,
+              "text-neutral-900 underline ": item.link === pathname,
+              "text-neutral-400 ": item.link !== pathname,
             })}
             onClick={toggleDrawer}
           >

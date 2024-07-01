@@ -110,13 +110,13 @@ const ResourcesPage = () => {
           description="Sharing the files that will be helpful for you."
         />
         {loading ? (
-          <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2   gap-[24px]">
+          <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2   gap-6">
             <ResourcesCardSkeleton />
             <ResourcesCardSkeleton />
             <ResourcesCardSkeleton />
           </section>
         ) : (
-          <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-[24px]">
+          <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-6">
             {allresources &&
               allresources.map((resources) => (
                 <a
@@ -132,7 +132,7 @@ const ResourcesPage = () => {
         )}
       </section>
 
-      <div className="mt-[32px]">
+      <div className="mt-8">
         <Buymecoffee label="Like the resources? You can support me." />
       </div>
     </PageView>

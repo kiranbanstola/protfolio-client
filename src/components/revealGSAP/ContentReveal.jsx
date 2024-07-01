@@ -21,8 +21,8 @@ const ContentReveal = ({ children }) => {
           delay: index * 0.5, // delay for stagger effect
           scrollTrigger: {
             trigger: child,
-            start: "top 90%",
-            end: "top 70%",
+            start: "top 80%",
+            end: "top 60%",
             scrub: 3,
             toggleActions: "play play reverse reverse",
           },

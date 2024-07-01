@@ -1,0 +1,61 @@
+.card {
+  perspective: 1920px;
+}
+
+.card-fg {
+  transform: rotateY(-24deg);
+  transform-style: preserve-3d;
+}
+
+.card:hover .card-fg {
+  transform: rotateY(-32deg);
+}
+
+.effect {
+  position: absolute;
+  width: 20px;
+  height: 100%;
+  margin-left: 10px;
+  top: 0px;
+  border-left: 2px solid rgba(0, 0, 0, 0.063);
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.2) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transition: all 0.5s ease 0s;
+  z-index: 5;
+}
+
+.light {
+  width: 90%;
+  height: 100%;
+  position: absolute;
+  border-radius: 3px;
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.2) 100%
+  );
+  top: 0px;
+  right: 0px;
+  opacity: 0.1;
+  transition: all 0.5s ease 0s;
+  z-index: 4;
+}
+
+.book-inside {
+  position: absolute;
+  width: 90%;
+  height: 96%;
+  top: 1%;
+  left: 16px;
+  border: 1px solid grey;
+  border-radius: 2px 6px 6px 2px;
+  background: white;
+  box-shadow: rgba(0, 0, 0, 0.19) 10px 40px 40px -10px, grey -2px 0px 0px inset,
+    rgb(219, 219, 219) -3px 0px 0px inset, white -4px 0px 0px inset,
+    rgb(219, 219, 219) -5px 0px 0px inset, white -6px 0px 0px inset,
+    rgb(219, 219, 219) -7px 0px 0px inset, white -8px 0px 0px inset,
+    rgb(219, 219, 219) -9px 0px 0px inset;
+}

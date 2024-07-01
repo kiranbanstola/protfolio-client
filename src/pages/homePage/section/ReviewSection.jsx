@@ -44,7 +44,7 @@ const ReviewSection = () => {
     <section>
       <SectionTitle title="Kind words from the people who hired me." />
 
-      <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-[24px]">
+      <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-6">
         {allreview &&
           allreview.map((review, index) => (
             <div

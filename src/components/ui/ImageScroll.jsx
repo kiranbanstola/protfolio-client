@@ -77,7 +77,7 @@ const ImageScroll = () => {
 
   return (
     <div
-      className="img-carousel my-[120px] flex flex-col gap-[48px] justify-center overflow-x-hidden"
+      className="img-carousel my-32 flex flex-col gap-[48px] justify-center overflow-x-hidden"
       ref={imageContainerRef}
     >
       {allimage.map((post, index) => (

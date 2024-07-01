@@ -29,11 +29,11 @@ const headerData = [
     link: "/bookshelf",
   },
 
-  {
-    id: 6,
-    title: "Blog",
-    link: "/blogs",
-  },
+  // {
+  //   id: 6,
+  //   title: "Blog",
+  //   link: "/blogs",
+  // },
 ];
 
 export default headerData;

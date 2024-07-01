@@ -10,7 +10,7 @@ const AchievementSection = () => {
         title="My Achievement"
         description="My achievements are showcasing commitment to excellence "
       />
-      <section className="flex flex-col gap-[24px]">
+      <section className="flex flex-col gap-6">
         <CertificateCard
           badge={googleUX}
           certificateName="Google UX Design Certificate"

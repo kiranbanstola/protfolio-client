@@ -56,11 +56,11 @@ const FeaturedProjectsSection = () => {
   }, []);
 
   return (
-    <section className=" flex flex-col my-[240px] gap-[16px]">
+    <section className=" flex flex-col my-60 gap-4">
       <p className="body-two uppercase tracking-widest">SELECTED PROJECTS</p>
       <hr />
       {featuredProjects.length > 0 && (
-        <section className="flex flex-col gap-[32px] mt-[32px]">
+        <section className="flex flex-col gap-32 mt-12">
           {featuredProjects.map((post) => (
             <div key={post.id}>
               {post.slug?.current ? (
@@ -79,7 +79,7 @@ const FeaturedProjectsSection = () => {
           ))}
 
           <MyButton
-            className="text-center flex w-fit items-center gap-[8px]"
+            className="text-center flex w-fit items-center gap-2"
             type="primarybutton"
             onClick={() => navigate("/works")}
             icon={<ArrowRight />}

@@ -45,8 +45,8 @@ const QuickLookCard = ({ isOpened, toggleDrawer, onViewDetails, children }) => {
       ref={drawerRef}
       className="fixed top-0 left-0 max-h-screen max-w-full z-50 backdrop-blur-xl bg-emerald-400"
     >
-      <PageView className=" mt-[80px] bg-background-neutral rounded-3xl p-[32px] h-screen w-screen shadow-xl">
-        <div className="flex justify-end mx-[16px] my-[24px]">
+      <PageView className=" mt-10 bg-background-neutral rounded-3xl p-8 h-screen w-screen shadow-xl">
+        <div className="flex justify-end mx-4 my-6">
           <div className="header-bg-square" onClick={handleIconClick}>
             <X size={24} />
           </div>

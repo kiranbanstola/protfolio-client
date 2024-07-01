@@ -6,7 +6,7 @@ const Detail = ({ detail }) => {
     return null;
   }
   return (
-    <section className="flex flex-col gap-[48px] ">
+    <section className="flex flex-col gap-20 ">
       {detail && (
         <div>
           <CustomPortableText value={detail.overview} />

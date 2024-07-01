@@ -30,7 +30,7 @@ const ScrollTextReveal = ({ children, start = "top 80%", end = "top 20%" }) => {
   }, [start, end]);
 
   return (
-    <div className="text-charcoal_grey-50 w-full" ref={revealTypeRef}>
+    <div className="text-neutral-50 w-full" ref={revealTypeRef}>
       {children}
     </div>
   );

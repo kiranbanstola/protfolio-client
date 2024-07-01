@@ -1,17 +1,39 @@
 import PageView from "../../components/pageView/PageView";
-import BookSelfCard from "../../components/ui/card/BookSelfCard";
+import BookShelfCard from "../../components/ui/card/BookShelfCard";
 import SectionTitle from "../../components/ui/SectionTitle";
-
-import thecreativitychallenge from "../../assets/image/bookself/thecreativitychallenge.jpg";
-import steallikeanartist from "../../assets/image/bookself/steallikeanartist.jpg";
-import thedesignofeverydaythings from "../../assets/image/bookself/thedesignofeverydaythings.jpg";
-import thealmanackofnavalravikant from "../../assets/image/bookself/The Almanack of Naval Ravikant A Guide to Wealth and Happiness.jpg";
-import hooked from "../../assets/image/bookself/Front Hooked.png";
-import atomichabits from "../../assets/image/bookself/Front AH.jpg";
-import compoundeffect from "../../assets/image/bookself/compoundeffect.png";
 import SEOComponent from "../../components/seo/SEOComponent";
+import { useEffect, useState } from "react";
+import ResourcesCardSkeleton from "../../components/skeletonLoading/ResourcesCardSkeleton";
+import client from "../../client";
 
-const BookSelfPage = () => {
+const BookShelfPage = () => {
+  const [allbookshelf, setallbookshelf] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    client
+      .fetch(
+        `*[_type == "bookshelf"]{
+          name,
+          writer,
+          link,
+          status,
+            image{
+              asset->{
+                _id,
+                url
+              },
+          },
+        }`
+      )
+      .then((data) => {
+        // console.log(data);
+        setallbookshelf(data);
+        setLoading(false);
+      })
+      .catch(console.error);
+  }, []);
+
   return (
     <PageView>
       <SEOComponent
@@ -81,46 +103,32 @@ const BookSelfPage = () => {
         key="creativity, creative thinking, creative challenge, ideation, innovation, problem solving, design, user experience, human-centered design, intuitive design, simplicity, visual design, stealing ideas, remixing, creative work, habits, atomic habits, compound effect, small habits, incremental progress,progress, improvement, reading list, book recommendations, must read books, design books, creativity books, self-help books, personal growth, life-changing books, goodreads, book summaries, book reviews, bookself, online bookself, virtual library, virtual bookshelf"
       />
       <SectionTitle
-        title="My Bookself"
+        title="My Bookshelf"
         description="Here are some of my favorite books I've read or have on my bookshelf and recommend reading"
       />
-      <section className="mt-[16px] masonry-1-col sm:masonry-2-col md:masonry-3-col ">
-        <BookSelfCard
-          booklink="https://www.goodreads.com/book/show/24870828-the-creativity-challenge"
-          bookimage={thecreativitychallenge}
-          showPill={true}
-          text="Currently Reading"
-          color="neutral"
-        />
-        <BookSelfCard
-          booklink="https://www.goodreads.com/book/show/17290807-the-design-of-everyday-things"
-          bookimage={thedesignofeverydaythings}
-        />
-        <BookSelfCard
-          booklink="https://www.goodreads.com/book/show/54898389-the-almanack-of-naval-ravikant"
-          bookimage={thealmanackofnavalravikant}
-        />
-        <BookSelfCard
-          booklink="https://www.goodreads.com/book/show/13099738-steal-like-an-artist"
-          bookimage={steallikeanartist}
-        />
-
-        <BookSelfCard
-          booklink="https://www.goodreads.com/book/show/22668729-hooked"
-          bookimage={hooked}
-        />
-
-        <BookSelfCard
-          booklink="https://www.goodreads.com/book/show/40121378-atomic-habits"
-          bookimage={atomichabits}
-        />
-        <BookSelfCard
-          booklink="https://www.goodreads.com/book/show/9420697-the-compound-effect"
-          bookimage={compoundeffect}
-        />
-      </section>
+      {loading ? (
+        <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2   gap-6">
+          <ResourcesCardSkeleton />
+          <ResourcesCardSkeleton />
+          <ResourcesCardSkeleton />
+        </section>
+      ) : (
+        <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-6">
+          {allbookshelf &&
+            allbookshelf.map((bookshelf) => (
+              <a
+                key={bookshelf.name}
+                href={bookshelf.link}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <BookShelfCard bookshelf={bookshelf} imgalt="your-alt-text" />
+              </a>
+            ))}
+        </section>
+      )}
     </PageView>
   );
 };
 
-export default BookSelfPage;
+export default BookShelfPage;

@@ -232,7 +232,7 @@ const SubmitReview = () => {
         title="Submit Review"
         description="Fill out the form to submit the review for me regarding the work we have done. "
       />
-      <section className="bg-charcoal_grey-100 flex flex-col rounded-[48px] p-[32px] h-[840px]  ">
+      <section className="bg-neutral-100 flex flex-col rounded-[48px] p-[32px] h-[840px]  ">
         <div className="flex flex-col h-full p-[16px] justify-end overflow-y-scroll ">
           {messages.map((msg, index) => (
             <div key={index}>
@@ -249,12 +249,12 @@ const SubmitReview = () => {
                       ? "bg-mint_green-400 transition-all duration-300 ease-in-out ml-[48px] mb-[48px] max-w-[480px]"
                       : msg.sender === "loading"
                       ? "bg-gray-300 animate-pulse"
-                      : "bg-charcoal_grey-300 text-charcoal_grey-900"
+                      : "bg-neutral-300 text-neutral-900"
                   }`}
                 >
                   {msg.sender === "person" && (
                     <>
-                      <div className="body-one absolute -top-[32px]  right-[24px] text-charcoal_grey-600">
+                      <div className="body-one absolute -top-[32px]  right-[24px] text-neutral-600">
                         You
                       </div>
                       <img
@@ -266,7 +266,7 @@ const SubmitReview = () => {
                   )}
                   {msg.sender === "Kiran" && (
                     <>
-                      <div className="body-one absolute -top-[32px] left-[24px] text-charcoal_grey-600">
+                      <div className="body-one absolute -top-[32px] left-[24px] text-neutral-600">
                         Kiran
                       </div>
                       <img
@@ -290,7 +290,7 @@ const SubmitReview = () => {
         <section className="flex flex-row gap-[32px]">
           <form
             onSubmit={handleSubmit}
-            className="w-full flex border-[2px] rounded-full p-2 bg-base-white  hover:border-charcoal_grey-300 focus-within:border-charcoal_grey-600 transition ease-in-out duration-[600ms]"
+            className="w-full flex border-[2px] rounded-full p-2 bg-base-white  hover:border-neutral-300 focus-within:border-neutral-600 transition ease-in-out duration-[600ms]"
             name="reviewform"
             ref={form}
           >
@@ -352,7 +352,7 @@ const SubmitReview = () => {
             {!isSubmitted && botIndex === 0 ? (
               <button
                 type="submit"
-                className="bg-mint_green-400 text-charcoal_grey-900 rounded-full p-2 w-full"
+                className="bg-mint_green-400 text-neutral-900 rounded-full p-2 w-full"
                 onClick={handleProceedClick} // Add this line
               >
                 Proceed
@@ -360,7 +360,7 @@ const SubmitReview = () => {
             ) : botIndex >= 1 && botIndex <= 5 ? (
               <button
                 type="submit"
-                className="bg-mint_green-400 text-charcoal_grey-900 rounded-full p-2"
+                className="bg-mint_green-400 text-neutral-900 rounded-full p-2"
               >
                 <ArrowUp size={24}></ArrowUp>
               </button>
@@ -368,7 +368,7 @@ const SubmitReview = () => {
               <button
                 type="button"
                 onClick={restartConversation}
-                className="bg-mint_green-400 text-charcoal_grey-900 rounded-full p-2 w-full"
+                className="bg-mint_green-400 text-neutral-900 rounded-full p-2 w-full"
               >
                 Leave Another Review
               </button>

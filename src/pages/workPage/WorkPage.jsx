@@ -123,7 +123,7 @@ const WorkPage = () => {
       />
 
       {loading ? (
-        <section className="flex flex-col gap-[24px]">
+        <section className="flex flex-col gap-6">
           <CaseStudyCardSkeleton />
           <span className="opacity-70">
             <CaseStudyCardSkeleton />
@@ -133,7 +133,7 @@ const WorkPage = () => {
           </span>
         </section>
       ) : (
-        <section className="flex flex-col gap-[48px]">
+        <section className="flex flex-col gap-20">
           {allposts &&
             allposts.map((post) => (
               <div key={post.id}>

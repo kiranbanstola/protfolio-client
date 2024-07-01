@@ -25,7 +25,7 @@ const AboutMeSection = ({ pathname, isOpened }) => {
           <div className=" text-content-tertiary">Captured by</div>
           <a
             href="https://www.instagram.com/bastola_kapil/"
-            className="highlight text-charcoal_grey-900"
+            className="highlight text-neutral-900"
             target="_blank"
             rel="noreferrer"
           >
@@ -34,7 +34,7 @@ const AboutMeSection = ({ pathname, isOpened }) => {
         </div>
       </div> */}
 
-      <div className=" flex flex-col gap-[32px] mt-[32px]  text-left tagline text-charcoal_grey-600">
+      <div className=" flex flex-col gap-8 mt-8  text-left tagline text-neutral-600">
         <p>
           Based in Nepal. 👨‍💻 I've been crafting digital experiences that delight
           users for <span className="highlight">over 2 years now</span>. 🤩
@@ -48,7 +48,7 @@ const AboutMeSection = ({ pathname, isOpened }) => {
           inclusive digital product, 👋 let's connect!
         </p>
       </div>
-      <div className="flex flex-row mt-[32px] gap-[16px] w-full">
+      <div className="flex flex-row mt-8 gap-2 w-full">
         <MyButton
           className="w-full text-center"
           type="secondarybutton"

@@ -206,8 +206,8 @@ const ContactPage = () => {
         link="https://www.linkedin.com/in/kiranbanstola/"
         text="LinkedIn."
       />
-      <section className="bg-charcoal_grey-100 flex flex-col rounded-[48px] p-[32px] h-[620px] justify-end">
-        <div className="flex flex-col h-full p-[16px] overflow-hidden justify-end">
+      <section className="bg-neutral-100 flex flex-col rounded-12 p-8 h-[620px] justify-end">
+        <div className="flex flex-col h-full p-4 overflow-hidden justify-end">
           {messages.map((msg, index) => (
             <div key={index}>
               <div
@@ -223,12 +223,12 @@ const ContactPage = () => {
                       ? "bg-mint_green-400 transition-all duration-300 ease-in-out ml-[48px] mb-[48px]"
                       : msg.sender === "loading"
                       ? "bg-gray-300 animate-pulse"
-                      : "bg-charcoal_grey-300 text-charcoal_grey-900"
+                      : "bg-neutral-300 text-neutral-900"
                   }`}
                 >
                   {msg.sender === "person" && (
                     <>
-                      <div className="body-one absolute -top-[32px]  right-[24px] text-charcoal_grey-600">
+                      <div className="body-one absolute -top-[32px]  right-[24px] text-neutral-600">
                         You
                       </div>
                       <img
@@ -240,7 +240,7 @@ const ContactPage = () => {
                   )}
                   {msg.sender === "Kiran" && (
                     <>
-                      <div className="body-one absolute -top-[32px] left-[24px] text-charcoal_grey-600">
+                      <div className="body-one absolute -top-[32px] left-[24px] text-neutral-600">
                         Kiran
                       </div>
                       <img
@@ -281,7 +281,7 @@ const ContactPage = () => {
           </div>
           <form
             onSubmit={handleSubmit}
-            className="w-full flex border-[2px] rounded-full p-2 bg-base-white  hover:border-charcoal_grey-300 focus-within:border-charcoal_grey-600 transition ease-in-out duration-[600ms]"
+            className="w-full flex border-[2px] rounded-full p-2 bg-base-white  hover:border-neutral-300 focus-within:border-neutral-600 transition ease-in-out duration-[600ms]"
             name="contactform"
             ref={form}
           >
@@ -322,7 +322,7 @@ const ContactPage = () => {
             {!isSubmitted && botIndex < 4 ? (
               <button
                 type="submit"
-                className="bg-mint_green-400 text-charcoal_grey-900 rounded-full p-2 "
+                className="bg-mint_green-400 text-neutral-900 rounded-full p-2 "
               >
                 <ArrowUp size={24}></ArrowUp>
               </button>
@@ -330,7 +330,7 @@ const ContactPage = () => {
               <button
                 type="button"
                 onClick={restartConversation}
-                className="bg-mint_green-400 text-charcoal_grey-900 rounded-full p-2 w-full"
+                className="bg-mint_green-400 text-neutral-900 rounded-full p-2 w-full"
               >
                 Send Another Message
               </button>

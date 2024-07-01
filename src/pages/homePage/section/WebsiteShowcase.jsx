@@ -29,7 +29,7 @@ const WebsiteShowcase = () => {
   }, []);
 
   return (
-    <section className="w-full  flex flex-col gap-[32px] justify-center sticky  h-100vh mb-[240px]">
+    <section className="w-full  flex flex-col gap-8 justify-center sticky  h-100vh mb-60">
       <span>
         <SectionTitle title="Some of the product I have worked on. " />
       </span>
@@ -39,7 +39,7 @@ const WebsiteShowcase = () => {
             key={index}
             src={showcase.image.asset.url}
             alt={showcase.showcasename}
-            className=" flex md:max-w-[860px] w-[full] sticky rounded-[24px] p-[8px] mb-[240px] bg-charcoal_grey-50 border-2 border-charcoal_grey-200 items-center justify-center drop-shadow-2xl"
+            className=" flex md:max-w-[860px] w-[full] sticky rounded-3xl p-2 mb-60 bg-neutral-50 border-2 border-neutral-200 items-center justify-center drop-shadow-2xl"
             style={{
               top: `${120 + index}px`,
               zIndex: allShowcase.length + index,

@@ -12,10 +12,10 @@ export const theme = {
         600: "#89ae79",
         700: "#7d9374",
         800: "#6b7e62",
-        900: "#5c6d55",
+        900: "#1F4B2C",
       },
 
-      charcoal_grey: {
+      neutral: {
         25: "#fafafa",
         50: "#f5f5f5",
         100: "#f0f0f0",

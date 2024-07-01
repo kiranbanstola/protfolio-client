@@ -43,13 +43,13 @@ const PasswordEntry = ({ onUnlock }) => {
 
   return (
     <section className=" w-full py-[80px] flex flex-col gap-[32px] justify-center items-center shadow-[0px_-180px_0px_0px_rgba(255,255,255,.80)] ">
-      <span className=" w-full text-center heading-one text-charcoal_grey-900">
+      <span className=" w-full text-center heading-one text-neutral-900">
         Continue Reading Casestudy
       </span>
       <div>
         <form
           onSubmit={handleSubmit}
-          className="max-w-[480px]  flex flex-row border-[2px] rounded-full p-2 bg-base-white  hover:border-charcoal_grey-300 focus-within:bg-charcoal_grey-25  focus-within:border-charcoal_grey-600 transition ease-in-out duration-[600ms]"
+          className="max-w-[480px]  flex flex-row border-2 rounded-full p-2 bg-base-white  hover:border-neutral-300 focus-within:bg-neutral-25  focus-within:border-neutral-600 transition ease-in-out duration-[600ms]"
         >
           <input
             className="px-6 py-4 rounded-full body-one w-full focus:outline-none bg-transparent "
@@ -63,7 +63,7 @@ const PasswordEntry = ({ onUnlock }) => {
           />
           <button
             type="submit"
-            className="bg-mint_green-400 text-charcoal_grey-900 rounded-full flex items-center justify-center p-4"
+            className="bg-mint_green-400 text-neutral-900 rounded-full flex items-center justify-center p-4"
           >
             <ArrowRight size={32}></ArrowRight>
           </button>

@@ -153,8 +153,8 @@ const CaseStudyDetails = () => {
         key={casestudyDetails.keywords}
       />
 
-      <section className="  mt-[80px]">
-        <div className="flex flex-col gap-[48px] ">
+      <section className="  mt-20">
+        <div className="flex flex-col gap-20 ">
           {casestudyDetails && (
             <AboutProject
               id="about"

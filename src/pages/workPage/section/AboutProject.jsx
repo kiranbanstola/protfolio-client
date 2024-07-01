@@ -7,20 +7,20 @@ import CustomPortableText from "../../../components/CustomPortableText/CustomPor
 
 const AboutProject = ({ project, projectintro, projectlink }) => {
   return (
-    <section className="flex flex-col gap-[32px] ">
+    <section className="flex flex-col gap-8 ">
       {/* Heading and Link */}
-      <div className="flex flex-row gap-[24px] items-center">
-        <div className="display-two w-full text-charcoal_grey-900 ">
+      <div className="flex flex-row gap-6 items-center">
+        <div className="display-two w-full text-neutral-900 ">
           {project.title}
         </div>
 
         {/* Project Link */}
         {projectlink && (
-          <div className="flex flex-col md:flex-row gap-[8px] ">
+          <div className="flex flex-col md:flex-row gap-2 ">
             {projectlink.wlink && (
               <a
                 href={projectlink.wlink}
-                className="p-[16px] bg-charcoal_grey-100 text-charcoal_grey-900 cursor-pointer rounded-full hoverstate"
+                className="p-4 bg-neutral-100 text-neutral-900 cursor-pointer rounded-full hoverstate"
               >
                 <ArrowUpRight size={24} weight="bold" />
               </a>
@@ -28,7 +28,7 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
             {projectlink.alink && (
               <a
                 href={projectlink.alink}
-                className="p-[16px] bg-charcoal_grey-100 text-charcoal_grey-900 cursor-pointer rounded-full hoverstate"
+                className="p-4 bg-neutral-100 text-neutral-900 cursor-pointer rounded-full hoverstate"
               >
                 <GooglePlayLogo size={24} weight="bold" />
               </a>
@@ -36,7 +36,7 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
             {projectlink.ilink && (
               <a
                 href={projectlink.ilink}
-                className="p-[16px] bg-charcoal_grey-100 text-charcoal_grey-900 cursor-pointer rounded-full hoverstate"
+                className="p-4 bg-neutral-100 text-neutral-900 cursor-pointer rounded-full hoverstate"
               >
                 <AppStoreLogo size={24} weight="bold" />
               </a>
@@ -53,7 +53,7 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
       )}
 
       {/* Role, Duration, Team */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[16px]">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
         <span>
           <div className="sectionsubheading">Role</div>
           <div className="sectiontagline">{project.role}</div>

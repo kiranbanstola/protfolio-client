@@ -85,10 +85,10 @@ const Header = () => {
   if (width < 786) {
     return (
       <>
-        <nav className="flex  mt-[24px] mx-[16px] justify-between fixed top-0 left-0 right-0 z-[100]">
+        <nav className="flex  mt-6 mx-4 justify-between fixed top-0 left-0 right-0 z-[100]">
           <div className="header-bg-square">
             <Link to="/">
-              <img src={logo} alt="logo" className="w-[40px]  aspect-auto" />
+              <img src={logo} alt="logo" className="w-10  aspect-auto" />
             </Link>
           </div>
           <div
@@ -110,17 +110,17 @@ const Header = () => {
 
   return (
     <nav
-      className={`max-w-[1160px]  mt-[32px] mx-auto justify-center z-[100] fixed top-0 left-0 right-0 ${
+      className={`max-w-[1160px]  mt-8 mx-auto justify-center z-[100] fixed top-0 left-0 right-0 ${
         isFocused && !isScrollingUp ? "translate-y-0" : ""
       } ${
         isScrollingUp ? "translate-y-0" : "-translate-y-[200%]"
       }  transition-transform duration-[180ms] ease-in-out delay-[120ms] `}
       ref={navRef}
     >
-      <div className="flex mx-[16px] justify-between">
+      <div className="flex mx-4 justify-between">
         <div className="header-bg-square">
           <Link to="/">
-            <img src={logo} alt="logo" className="w-[40px]  aspect-auto" />
+            <img src={logo} alt="logo" className="w-10  aspect-auto" />
           </Link>
         </div>
 

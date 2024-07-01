@@ -3,21 +3,21 @@ import CustomPortableText from "../../CustomPortableText/CustomPortableText";
 
 const ReviewCard = ({ review }) => {
   return (
-    <section className="h-fit md:h-[560px] flex flex-col items-start p-[24px] rounded-[24px] bg-charcoal_grey-50 mb-[24px] gap-[16px]   ">
-      <img src={quote} alt="" className="h-[24px] left-0" />
+    <section className="h-fit md:h-[560px] flex flex-col items-start p-6 rounded-2xl bg-neutral-50 mb-6 gap-4   ">
+      <img src={quote} alt="" className="h-6 left-0" />
 
-      <div className="h-full text-charcoal_grey-600">
+      <div className="h-full text-neutral-600">
         <CustomPortableText value={review.message.overview} />
       </div>
 
-      <div className="flex flex-row gap-[16px] items-center">
+      <div className="flex flex-row gap-4 items-center">
         <img
           src={review.image.asset.url}
           alt={review.username}
-          className="h-[40px] aspect-square rounded-full"
+          className="h-10 aspect-square rounded-full"
         />
         <div className="flex flex-col ">
-          <span className="text-charcoal_grey-900 heading-three">
+          <span className="text-neutral-900 heading-three">
             {review.username}
           </span>
           <span className="text-content-tertiary body-one">

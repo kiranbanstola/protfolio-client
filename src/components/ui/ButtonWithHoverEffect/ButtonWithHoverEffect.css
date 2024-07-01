@@ -1,0 +1,28 @@
+.button-container {
+  position: relative;
+  display: inline-block;
+}
+
+.reveal-div {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%) rotateX(90deg) rotateZ(-4deg);
+  transform-origin: bottom;
+  transition: transform 0.3s ease, top 0.3s ease;
+  border-radius: 5px;
+  z-index: 1; /* Ensure the reveal div is below the button */
+}
+
+.reveal-div.visible {
+  top: 0%;
+  z-index: 10; /* Bring the reveal div above the button */
+  transform: translate(-50%, -50%) rotateX(0deg) rotateZ(-4deg);
+}
+
+.my-button {
+  position: relative;
+  z-index: 99; /* Ensure the button is above the reveal div initially */
+}
