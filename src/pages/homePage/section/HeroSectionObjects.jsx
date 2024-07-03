@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import Image from "../../../assets/image/heroSection/imagehero.png";
+import Image from "../../../assets/image/heroSection/imagehero.webp";
 // import Image1 from "../../../assets/image/heroSection/image1.png";
 
 const HeroSectionObjects = ({ alt }) => {
@@ -12,13 +12,12 @@ const HeroSectionObjects = ({ alt }) => {
 
     window.addEventListener("scroll", handleScroll);
 
-    // Cleanup function to remove event listener on unmount
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []); // Empty dependency array ensures the effect runs only once
+  }, []);
 
   const ImageTop = {
     transform: `perspective(1200px) translateX(0px) translateY(-${
-      scrollPosition * 1 // Adjust multiplier as needed
+      scrollPosition * 1
     }px) scale(1) rotate(0deg) rotateX(0deg) rotateY(0deg) translateZ(0px)`,
     zIndex: 8,
   };
@@ -36,11 +35,8 @@ const HeroSectionObjects = ({ alt }) => {
         src={Image}
         className="  h-80 sm:h-[420px] md:h-[580px] lg:h-[640px] drop-shadow-2xl opacity-40 "
         style={ImageTop}
-        alt={alt}
+        alt="Portfolio Hero Section"
       />
-      {/* <section className=" absolute top-[240px] left-0 z-10 ">
-        <img src={Image1} className="   " style={ImageLeft} alt={alt} />
-      </section> */}
     </div>
   );
 };

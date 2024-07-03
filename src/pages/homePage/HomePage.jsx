@@ -11,7 +11,7 @@ import WebsiteShowcase from "./section/WebsiteShowcase";
 
 const HomePage = () => {
   return (
-    <>
+    <section>
       <SEOComponent
         title="Kiran Banstola | Product Designer"
         description="Crafting Digital Experiences over 2 years. Eager to take on new challenges & expand my skills to tackle complex design problems by applying creative solutions."
@@ -71,11 +71,11 @@ const HomePage = () => {
         <FeaturedProjectsSection />
         {/* <WorkBrand /> */}
         <WebsiteShowcase />
-        <ReviewSection />
         <FeaturedResources />
+        <ReviewSection />
         <AchievementSection />
       </PageView>
-    </>
+    </section>
   );
 };
 
