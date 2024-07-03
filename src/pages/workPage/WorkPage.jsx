@@ -102,18 +102,6 @@ const WorkPage = () => {
             content:
               "During my work experience, I had the opportunity to work with small and large groups of people, where I learnt many things from the bottom up.",
           },
-
-          // Image
-          {
-            name: "og:image",
-            content:
-              "https://www.kiranbanstola.com/static/media/ogimage.2be8aba10864bee4f744.png",
-          },
-          {
-            name: "twitter:image",
-            content:
-              "https://www.kiranbanstola.com/static/media/ogimage.2be8aba10864bee4f744.png",
-          },
         ]}
         key="1sys, laundry, laundry app, laundry service, driver, business, manage, chain, edgetracker, trading, trades, track trades, trading platform, trading app, trader tools, data-driven decisions, leafylife, healthy plants, plant care, diagnostics, reminders, community, connect users, petpal, pet adoption, pet search, visit pets, online pet profiles, meropadhai, education marketplace, online learning, marketplace, training courses, everestbuzz, travel, trekking, tourism, nepal travel, merohomestay, homestays, homestay booking, homestay marketplace, trippybug, trip planning, travel platform, booklifter, global library, book sharing, restrox, restaurant management, restaurant operations, restaurant app, restaurant pos, lead ux designer, lead ui designer, ui designer, ux designer, manage projects, visual identity, style guides, design systems, information architecture, user flows, wireframes, prototypes, iteration, collaboration, logo design, icon design, illustration, front-end development, back-end development, full stack development, coding, programming, developers, development team, cross-functional teams, stakeholders, clients, project management, agile methodology, scrum, kanban, lean ux, design sprints, innovation, creativity, analytics, seo, marketing, social media, advertising, digital marketing, landing pages, conversion"
       />

@@ -59,16 +59,6 @@ const AboutMePage = () => {
           },
 
           // Image
-          {
-            name: "og:image",
-            content:
-              "https://www.kiranbanstola.com/static/media/ogimage.2be8aba10864bee4f744.png",
-          },
-          {
-            name: "twitter:image",
-            content:
-              "https://www.kiranbanstola.com/static/media/ogimage.2be8aba10864bee4f744.png",
-          },
         ]}
         key="ui/ux designer nepal, product designer nepal, ui/ux designer pokhara, product designer pokhara, ui/ux designer kathmandu, product designer kathmandu, freelance ui/ux designer nepal, freelance product designer nepal, junior ui/ux designer nepal, small business ui/ux design, startup ui/ux design, ui/ux design agency nepal, product design agency nepal, ui/ux portfolio nepal, product design portfolio nepal, ui/ux case studies nepal, product design case studies nepal, ui/ux skills, product design skills, ux writing, ux research, ux testing, ui kits, style guides, design systems, information architecture, interaction design, visual design, design thinking, ibm design thinking, coursera ux design, google ux design certificate, achievements, awards, certifications, clinchtech, blacktech, Restrox, West Valley clinics, BookLifter, RestroX, 1Sys, OneSys, Mero Padhai, Everest Buzz, LMS UI"
       />

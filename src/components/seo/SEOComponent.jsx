@@ -12,6 +12,14 @@ const SEOComponent = ({ title, description, meta = [] }) => {
             name: `description`,
             content: description,
           },
+          {
+            name: "og:image",
+            content: "https://www.kiranbanstola.com/ogimage.png",
+          },
+          {
+            name: "twitter:image",
+            content: "https://www.kiranbanstola.com/ogimage.png",
+          },
           ...meta,
         ]}
       />

@@ -213,18 +213,6 @@ const SubmitReview = () => {
             content:
               "To contact me, you can fill up the form and send or send me a message through LinkedIn",
           },
-
-          // Image
-          {
-            name: "og:image",
-            content:
-              "https://www.kiranbanstola.com/static/media/ogimage.2be8aba10864bee4f744.png",
-          },
-          {
-            name: "twitter:image",
-            content:
-              "https://www.kiranbanstola.com/static/media/ogimage.2be8aba10864bee4f744.png",
-          },
         ]}
         key="contact, get in touch, reach out, message, email, phone, social media, contact form, contact info, contact details, connect, availability, hire me, work together, collaboration, freelance inquiries, project inquiries, consulting, questions, support, location, address, ui/ux designer contact, product designer contact, web designer contact, app designer contact, kathmandu designer contact, nepal designer contact, pokhara designer contact, hire ui/ux designer, hire product designer, work with freelance designer, collaborate with designer, kiran, banstola, banstolakiran11@gmail.com, phone number, message box, send message, submit, privacy policy"
       />

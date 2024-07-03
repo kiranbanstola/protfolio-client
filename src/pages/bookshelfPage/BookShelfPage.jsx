@@ -87,18 +87,6 @@ const BookShelfPage = () => {
             content:
               "Here are some of my favorite books I've read or have on my bookshelf and recommend reading.",
           },
-
-          // Image
-          {
-            name: "og:image",
-            content:
-              "https://www.kiranbanstola.com/static/media/ogimage.2be8aba10864bee4f744.png",
-          },
-          {
-            name: "twitter:image",
-            content:
-              "https://www.kiranbanstola.com/static/media/ogimage.2be8aba10864bee4f744.png",
-          },
         ]}
         key="creativity, creative thinking, creative challenge, ideation, innovation, problem solving, design, user experience, human-centered design, intuitive design, simplicity, visual design, stealing ideas, remixing, creative work, habits, atomic habits, compound effect, small habits, incremental progress,progress, improvement, reading list, book recommendations, must read books, design books, creativity books, self-help books, personal growth, life-changing books, goodreads, book summaries, book reviews, bookself, online bookself, virtual library, virtual bookshelf"
       />
