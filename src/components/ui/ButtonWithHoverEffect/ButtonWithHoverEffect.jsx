@@ -35,7 +35,7 @@ const ButtonWithHoverEffect = ({ children, reveal, text, link }) => {
       onClick={handleClick}
     >
       <MyButton
-        type="secondarybutton"
+        type="primarybutton"
         className="my-button h-fit w-fit flex flex-row gap-3 items-center"
       >
         {children}

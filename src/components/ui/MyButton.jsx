@@ -11,9 +11,6 @@ function getClassName(type) {
     case "secondarybutton":
       return "secondary-btn";
 
-    case "tertiarybutton":
-      return "tertiary-btn";
-
     case "disablebutton":
       return "disable-btn";
 

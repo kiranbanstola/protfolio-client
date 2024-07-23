@@ -48,13 +48,13 @@ const AboutMeSection = ({ pathname, isOpened }) => {
           inclusive digital product, 👋 let's connect!
         </p>
       </div>
-      <div className="flex flex-row mt-8 gap-2 w-full">
+      <div className="flex flex-row mt-8 gap-8 w-full">
         <MyButton
-          className="w-full text-center"
+          className="text-center"
           type="secondarybutton"
           onClick={() =>
             window.open(
-              "https://drive.google.com/file/d/1tQSOC2EpEo3VrcdCEvt25tSOK_O6iG5E/view?usp=sharing",
+              "https://drive.google.com/file/d/1gl8U04fCfqpWICN4OPQug2PO-X4FsuI4/view?usp=sharing",
               "_blank"
             )
           }
@@ -62,7 +62,7 @@ const AboutMeSection = ({ pathname, isOpened }) => {
           View Resume
         </MyButton>
         <MyButton
-          className="w-full text-center"
+          className=" text-center"
           type="primarybutton"
           onClick={() => navigate("/contact")}
         >

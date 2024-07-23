@@ -39,6 +39,9 @@ export const theme = {
 
       EpilogueMedium: ["Epilogue-Medium", "sans-serif"],
       EpilogueRegular: ["Epilogue-Regular", "sans-serif"],
+
+      SuitMedium: ["Suit-Medium", "sans-serif"],
+      SuitRegular: ["Suit-Regular", "sans-serif"],
     },
   },
   backgroundSize: {

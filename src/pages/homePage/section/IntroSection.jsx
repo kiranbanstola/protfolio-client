@@ -14,15 +14,10 @@ const IntroSection = () => {
         </ScrollTextReveal>
       </p>
       <ContentReveal>
-        <div className="w-full flex flex-wrap md:flex-row mt-8 justify-center  gap-2 ">
-          <ButtonWithHoverEffect text="About Me" link="/about" />
+        <div className="w-full flex flex-wrap md:flex-row mt-8 justify-center  gap-4 ">
           <ButtonWithHoverEffect
             text="Resume"
-            link="https://drive.google.com/file/d/1tQSOC2EpEo3VrcdCEvt25tSOK_O6iG5E/view?usp=sharing"
-          />
-          <ButtonWithHoverEffect
-            text="Mail"
-            link="mailto:hi@kiranbanstola.com"
+            link="https://drive.google.com/file/d/1gl8U04fCfqpWICN4OPQug2PO-X4FsuI4/view?usp=sharing"
           />
           <ButtonWithHoverEffect text="Contact" link="/contact" />
         </div>

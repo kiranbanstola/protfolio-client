@@ -19,6 +19,15 @@
   src: url("/public/font/Epilogue-Regular.ttf");
 }
 
+@font-face {
+  font-family: "Suit-Medium";
+  src: url("/public/font/SUIT-Medium.woff2");
+}
+@font-face {
+  font-family: "Suit-Regular";
+  src: url("/public/font/SUIT-Regular.woff2");
+}
+
 @layer utilities {
   .masonry-3-col {
     column-count: 3;
@@ -66,19 +75,19 @@
     font-variation-settings: "wdth" 50, "wght" 700, "CNTR" 85;
   }
   .tagline {
-    @apply font-EpilogueRegular text-[18px]  lg:text-[22px]  leading-[190%];
+    @apply font-SuitRegular text-[18px]  lg:text-[22px]  leading-[190%];
   }
   .body-one {
-    @apply font-EpilogueRegular text-[16px] leading-[180%];
+    @apply font-SuitRegular text-[16px] leading-[180%];
   }
   .body-two {
-    @apply font-EpilogueRegular text-[14px] leading-[180%];
+    @apply font-SuitRegular text-[14px] leading-[180%];
   }
   .button-text {
-    @apply font-EpilogueMedium text-[14px] md:text-[18px];
+    @apply font-SuitMedium text-[14px] md:text-[18px];
   }
   .highlight {
-    @apply font-EpilogueRegular italic  underline;
+    @apply font-SuitRegular italic  underline;
   }
 
   .cookiefont {
@@ -86,7 +95,7 @@
   }
 
   .variation {
-    @apply font-EpilogueRegular;
+    @apply font-SuitRegular;
     font-variation-settings: "wdth" 150, "wght" 350, "CNTR" 75;
   }
 
@@ -105,42 +114,42 @@
   /*Button*/
   .primary-btn {
     @apply px-6 py-3 h-fit button-text rounded-full
-     text-neutral-800 hover:text-neutral-900
-      bg-mint_green-400 hover:bg-mint_green-300
-      transition ease-in-out duration-[300ms];
+    transition ease-in-out duration-[300ms]
+    text-neutral-25 bg-neutral-800 hover:bg-neutral-700
+      shadow-[0px_3px_2px_0px_#000,0px_1px_0px_3px_rgba(0,0,0,0.8)]
+      border-l-2 border-r-2 border-t-2 border-neutral-500/70
+      hover:scale-105;
   }
 
   .secondary-btn {
     @apply px-6 py-3 h-fit border-2 rounded-full button-text
-    border-neutral-300  text-neutral-800 
-    hover:border-neutral-900 hover:bg-neutral-900 hover:text-base-white
-    transition ease-in-out duration-[300ms];
+    transition ease-in-out duration-[300ms]
+    text-neutral-900 bg-neutral-25 hover:bg-neutral-50
+      shadow-[0px_3px_2px_0px_#e3e3e3,0px_1px_0px_3px_rgba(250,250,250,0.8)]
+      border-l-2 border-r-2 border-t-2 border-neutral-200/70
+      hover:scale-105;
   }
-  .tertiary-btn {
-    @apply button-text underline
-      text-neutral-900;
-  }
-
-  /* .hoverunderline {
-    --tw-shadow: inset 0 -0.5em 0 0 #c6efb6;
-  } */
 
   /* Nav Bar */
   .header-bg {
-    @apply flex p-2 backdrop-blur-[16px] bg-neutral-50/20 shadow-[0_24px_48px_8px_rgba(0,0,0,0.1)] rounded-full;
+    @apply flex p-2  bg-neutral-50 rounded-full;
   }
   .header-bg-square {
-    @apply flex items-center justify-center
-    h-16 w-16 rounded-full
-    backdrop-blur-[16px] bg-base-white/20  shadow-[0_24px_48px_8px_rgba(0,0,0,0.1)]  
+    @apply flex items-center justify-center h-16 w-16 rounded-full bg-neutral-50
     hover:scale-90 transition ease-linear duration-[300ms] cursor-pointer;
   }
   .header-active {
-    @apply body-one  pt-2.5 pb-1.5 px-5 bg-base-white text-neutral-900 rounded-full shadow-[0_8px_16px_0px_rgba(0,0,0,0.1)] opacity-100 flex items-center;
+    @apply body-one  pt-2.5 pb-1.5 px-5 rounded-full
+    active-property;
   }
 
   .header-inactive {
-    @apply body-one pt-2.5 pb-1.5 px-5 rounded-full text-neutral-900  opacity-100;
+    @apply body-one pt-2.5 pb-1.5 px-5 rounded-full text-neutral-900
+    hover:active-property;
+  }
+  .active-property {
+    @apply bg-base-white text-neutral-900 border-l-2 border-r-2 border-t-2 border-neutral-200/70
+     shadow-[0px_3px_2px_0px_#e3e3e3,0px_1px_0px_3px_rgba(250,250,250,0.8)];
   }
 
   /*Casestudy text css*/
@@ -178,5 +187,12 @@
 
   .review-card-container:hover {
     transform: rotate(0deg);
+  }
+
+  .bubblewrapper1 {
+    @apply bg-blue-600 text-white px-16 py-8 flex-col justify-start items-start inline-flex border-2 border-white;
+  }
+  .bubblewrapper2 {
+    @apply bg-neutral-200 text-mint_green-900 px-12 py-6 flex-col justify-start items-start inline-flex border-2 border-white transition ease-in-out duration-[300ms] hover:scale-105;
   }
 }

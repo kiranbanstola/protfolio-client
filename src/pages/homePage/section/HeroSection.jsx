@@ -3,7 +3,7 @@ import HeroSectionObjects from "./HeroSectionObjects";
 
 const HeroSection = () => {
   return (
-    <section className=" flex flex-col w-full h-screen z-[50] gap-8 bg-gradient-to-b from-mint_green-200/20 to-white ">
+    <section className=" flex flex-col w-full h-screen z-[50] gap-8  ">
       <HeroSectionBg />
       <HeroSectionObjects />
       <section className="flex flex-col max-w-[1160px] items-center justify-center m-auto z-50">
