@@ -37,11 +37,7 @@ export const theme = {
     fontFamily: {
       AlaskaVariable: ["Alaska-Variable", "sans-serif"],
 
-      EpilogueMedium: ["Epilogue-Medium", "sans-serif"],
-      EpilogueRegular: ["Epilogue-Regular", "sans-serif"],
-
-      SuitMedium: ["Suit-Medium", "sans-serif"],
-      SuitRegular: ["Suit-Regular", "sans-serif"],
+      Inter: ["Inter-Variable", "sans-serif"],
     },
   },
   backgroundSize: {

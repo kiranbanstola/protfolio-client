@@ -10,22 +10,8 @@
 }
 
 @font-face {
-  font-family: "Epilogue-Medium";
-  src: url("/public/font/Epilogue-Medium.ttf");
-}
-
-@font-face {
-  font-family: "Epilogue-Regular";
-  src: url("/public/font/Epilogue-Regular.ttf");
-}
-
-@font-face {
-  font-family: "Suit-Medium";
-  src: url("/public/font/SUIT-Medium.woff2");
-}
-@font-face {
-  font-family: "Suit-Regular";
-  src: url("/public/font/SUIT-Regular.woff2");
+  font-family: "Inter-Variable";
+  src: url("/public/font/InterVariable.woff2");
 }
 
 @layer utilities {
@@ -75,19 +61,19 @@
     font-variation-settings: "wdth" 50, "wght" 700, "CNTR" 85;
   }
   .tagline {
-    @apply font-SuitRegular text-[18px]  lg:text-[22px]  leading-[190%];
+    @apply font-Inter text-[20px]  lg:text-[22px]  leading-[160%];
   }
   .body-one {
-    @apply font-SuitRegular text-[16px] leading-[180%];
+    @apply font-Inter text-[18px] leading-[160%];
   }
   .body-two {
-    @apply font-SuitRegular text-[14px] leading-[180%];
+    @apply font-Inter text-[16px] leading-[160%];
   }
   .button-text {
-    @apply font-SuitMedium text-[14px] md:text-[18px];
+    @apply font-Inter text-[14px] md:text-[18px];
   }
   .highlight {
-    @apply font-SuitRegular italic  underline;
+    @apply font-Inter italic  underline;
   }
 
   .cookiefont {
@@ -95,8 +81,8 @@
   }
 
   .variation {
-    @apply font-SuitRegular;
-    font-variation-settings: "wdth" 150, "wght" 350, "CNTR" 75;
+    @apply font-Inter;
+    font-variation-settings: "wdth" 500, "wght" 420;
   }
 
   /*Animation Typw*/
@@ -124,7 +110,7 @@
   .secondary-btn {
     @apply px-6 py-3 h-fit border-2 rounded-full button-text
     transition ease-in-out duration-[300ms]
-    text-neutral-900 bg-neutral-25 hover:bg-neutral-50
+    text-neutral-900  bg-gradient-to-b from-white to-neutral-50 hover:bg-neutral-100
       shadow-[0px_3px_2px_0px_#e3e3e3,0px_1px_0px_3px_rgba(250,250,250,0.8)]
       border-l-2 border-r-2 border-t-2 border-neutral-200/70
       hover:scale-105;
