@@ -1,6 +1,6 @@
 import ContentReveal from "../../../components/revealGSAP/ContentReveal";
 import ScrollTextReveal from "../../../components/revealGSAP/ScrollTextReveal";
-import ButtonWithHoverEffect from "../../../components/ui/ButtonWithHoverEffect/ButtonWithHoverEffect";
+import MyButton from "../../../components/ui/MyButton";
 
 const IntroSection = () => {
   return (
@@ -15,11 +15,12 @@ const IntroSection = () => {
       </p>
       <ContentReveal>
         <div className="w-full flex flex-wrap md:flex-row mt-8 justify-center  gap-4 ">
-          <ButtonWithHoverEffect
+          <MyButton
+            type="primarybutton"
             text="Resume"
             link="https://drive.google.com/file/d/1gl8U04fCfqpWICN4OPQug2PO-X4FsuI4/view?usp=sharing"
           />
-          <ButtonWithHoverEffect text="Contact" link="/contact" />
+          <MyButton type="primarybutton" text="Contact" link="/contact" />
         </div>
       </ContentReveal>
     </section>

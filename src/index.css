@@ -90,7 +90,7 @@
     @apply hover:bg-neutral-25 hover:scale-105 transition ease-in-out duration-[600ms] hover:shadow-[0_0_8px_0_rgba(0,0,0,0.1)];
   }
   .hoverstate2 {
-    @apply hover:bg-mint_green-100 hover:scale-105 transition ease-in-out duration-[600ms] hover:shadow-[0_0_8px_0_rgba(0,0,0,0.1)];
+    @apply hover:bg-primary-100 hover:scale-105 transition ease-in-out duration-[600ms] hover:shadow-[0_0_8px_0_rgba(0,0,0,0.1)];
   }
 
   .iconhover {
@@ -99,7 +99,7 @@
 
   /*Button*/
   .primary-btn {
-    @apply px-6 py-3 h-fit button-text rounded-full
+    @apply px-6 py-3 h-fit border-2 button-text rounded-full
     transition ease-in-out duration-[300ms]
     text-neutral-25 bg-neutral-800 hover:bg-neutral-700
       shadow-[0px_3px_2px_0px_#000,0px_1px_0px_3px_rgba(0,0,0,0.8)]
@@ -160,7 +160,7 @@
 
   /* Menu Color */
   .menuoption {
-    @apply flex items-center bg-base-white hover:bg-mint_green-200 rounded-lg gap-2 px-2 py-2 text-neutral-600 hover:text-neutral-900 heading-four;
+    @apply flex items-center bg-base-white hover:bg-primary-200 rounded-lg gap-2 px-2 py-2 text-neutral-600 hover:text-neutral-900 heading-four;
   }
   .menubg {
     @apply shadow-[0px_0px_2px_2px_rgba(0,0,0,0.06)] p-2 rounded-2xl w-[200px] bg-base-white;
@@ -179,6 +179,6 @@
     @apply bg-blue-600 text-white px-16 py-8 flex-col justify-start items-start inline-flex border-2 border-white;
   }
   .bubblewrapper2 {
-    @apply bg-neutral-200 text-mint_green-900 px-12 py-6 flex-col justify-start items-start inline-flex border-2 border-white transition ease-in-out duration-[300ms] hover:scale-105;
+    @apply bg-neutral-200 text-primary-900 px-12 py-6 flex-col justify-start items-start inline-flex border-2 border-white transition ease-in-out duration-[300ms] hover:scale-105;
   }
 }

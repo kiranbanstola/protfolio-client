@@ -208,7 +208,7 @@ const ContactPage = () => {
                 <div
                   className={`rounded-[30px] py-[10px] px-[16px] relative ${
                     msg.sender === "Kiran"
-                      ? "bg-mint_green-400 transition-all duration-300 ease-in-out ml-[48px] mb-[48px]"
+                      ? "bg-primary-400 transition-all duration-300 ease-in-out ml-[48px] mb-[48px]"
                       : msg.sender === "loading"
                       ? "bg-gray-300 animate-pulse"
                       : "bg-neutral-300 text-neutral-900"
@@ -310,7 +310,7 @@ const ContactPage = () => {
             {!isSubmitted && botIndex < 4 ? (
               <button
                 type="submit"
-                className="bg-mint_green-400 text-neutral-900 rounded-full p-2 "
+                className="bg-primary-400 text-neutral-900 rounded-full p-2 "
               >
                 <ArrowUp size={24}></ArrowUp>
               </button>
@@ -318,7 +318,7 @@ const ContactPage = () => {
               <button
                 type="button"
                 onClick={restartConversation}
-                className="bg-mint_green-400 text-neutral-900 rounded-full p-2 w-full"
+                className="bg-primary-400 text-neutral-900 rounded-full p-2 w-full"
               >
                 Send Another Message
               </button>

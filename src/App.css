@@ -9,14 +9,14 @@ html {
 
 /* width */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 10px;
 }
 
 /* Handle */
 ::-webkit-scrollbar-thumb {
   background-color: #0c0f0d;
   border-radius: 99px;
-  opacity: 24%;
+  opacity: 50%;
 }
 
 /* Handle on hover */

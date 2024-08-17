@@ -63,7 +63,7 @@ const PasswordEntry = ({ onUnlock }) => {
           />
           <button
             type="submit"
-            className="bg-mint_green-400 text-neutral-900 rounded-full flex items-center justify-center p-4"
+            className="bg-primary-400 text-neutral-900 rounded-full flex items-center justify-center p-4"
           >
             <ArrowRight size={32}></ArrowRight>
           </button>
