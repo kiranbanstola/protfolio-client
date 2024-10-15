@@ -1,5 +1,6 @@
 import React from "react";
 import MyButton from "../MyButton";
+import { ArrowSquareOut } from "@phosphor-icons/react";
 
 const FeaturedWork = ({ post }) => {
   return (
@@ -20,7 +21,9 @@ const FeaturedWork = ({ post }) => {
             {post.project.summary}
           </p>
         </div>
-        <MyButton type="primarybutton">{post.buttonlabel} </MyButton>
+        <MyButton type="primarybutton" icon={<ArrowSquareOut size={24} />}>
+          {post.buttonlabel}{" "}
+        </MyButton>
       </div>
     </section>
   );

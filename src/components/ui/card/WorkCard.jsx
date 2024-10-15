@@ -27,7 +27,7 @@ const WorkCard = ({ post }) => {
 
           <p className="text-neutral-600 body-one">{post.project.summary}</p>
           <span>
-            <MyButton type="secondarybutton">{post.buttonlabel}</MyButton>
+            <MyButton type="primarybutton">{post.buttonlabel}</MyButton>
           </span>
         </div>
         <img

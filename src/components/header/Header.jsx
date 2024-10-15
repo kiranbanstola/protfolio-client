@@ -5,56 +5,18 @@ import useWindowSize from "../../utils/useWindowSize";
 import logo from "../../assets/logo.svg";
 import NavDrawer from "../navDrawer/NavDrawer";
 import headerData from "./headerData";
-import { DotsThreeCircleVertical, List } from "@phosphor-icons/react";
+import { CaretDown, CaretUp, List } from "@phosphor-icons/react";
 import DropdownMenu from "../ui/dropdownMenu/DropdownMenu";
 
 const Header = () => {
-  const { pathname } = useLocation();
+  const { pathname } = useLocation(); // Get the current route path
   const { width } = useWindowSize();
   const [isNavDrawerOpened, setIsNavDrawerOpened] = useState(false);
-  // const [isFocused, setIsFocused] = useState(true);
-  // const navRef = useRef();
-
-  // const lastScrollPosition = useRef(0);
-  // const [isScrollingUp, setIsScrollingUp] = useState(true);
   const [isDropdownMenuOpen, setDropdownMenuOpen] = useState(false);
 
   const dropdownMenuRef = useRef();
 
-  // useEffect(() => {
-  //   const checkScroll = (ev) => {
-  //     if (lastScrollPosition.current > window.scrollY) {
-  //       setIsScrollingUp(true);
-  //     } else {
-  //       setIsScrollingUp(false);
-  //     }
-  //     lastScrollPosition.current = window.scrollY;
-  //   };
-
-  //   window.addEventListener("scroll", checkScroll);
-  //   return () => window.removeEventListener("scroll", checkScroll);
-  // }, []);
-
-  // useEffect(() => {
-  //   const handleFocus = () => {
-  //     setIsFocused(true);
-  //   };
-  //   const handleBlur = () => {
-  //     setIsFocused(false);
-  //   };
-
-  //   const navElement = navRef.current;
-  //   if (navElement) {
-  //     navElement.addEventListener("mouseenter", handleFocus);
-  //     navElement.addEventListener("mouseleave", handleBlur);
-
-  //     return () => {
-  //       navElement.removeEventListener("mouseenter", handleFocus);
-  //       navElement.removeEventListener("mouseleave", handleBlur);
-  //     };
-  //   }
-  // }, []);
-
+  // Close the dropdown when the document is clicked or scrolled, but not when route changes
   useEffect(() => {
     const handleDocumentClick = (event) => {
       if (
@@ -78,17 +40,18 @@ const Header = () => {
     };
   }, []);
 
-  const handleDropdownItemClick = () => {
-    setDropdownMenuOpen(false);
+  // Toggle dropdown menu state, preserving it on route changes
+  const handleDropdownToggle = () => {
+    setDropdownMenuOpen((prev) => !prev); // Toggle the dropdown state
   };
 
   if (width < 786) {
     return (
       <>
-        <nav className="flex  mt-6 mx-4 justify-between fixed top-0 left-0 right-0 z-[100]">
+        <nav className="flex mt-6 mx-4 justify-between fixed top-0 left-0 right-0 z-[100]">
           <div className="header-bg-square">
             <Link to="/">
-              <img src={logo} alt="logo" className="w-10  aspect-auto" />
+              <img src={logo} alt="logo" className="w-10 aspect-auto" />
             </Link>
           </div>
           <div
@@ -109,19 +72,11 @@ const Header = () => {
   }
 
   return (
-    // <nav
-    //   className={`max-w-[1160px]  mt-8 flex mx-auto justify-center items-center z-[100] fixed top-0 left-0 right-0 ${
-    //     isFocused && !isScrollingUp ? "translate-y-0" : ""
-    //   } ${
-    //     isScrollingUp ? "translate-y-0" : "-translate-y-[200%]"
-    //   }  transition-transform duration-[180ms] ease-in-out delay-[120ms] `}
-    //   ref={navRef}
-    // >
-    <nav className="max-w-[1160px]  mt-8 flex mx-auto justify-center items-center z-[100] fixed top-0 left-0 right-0">
-      <div className="flex mx-4 gap-2 relative w-fit  justify-center  ">
+    <nav className="max-w-[1160px] mt-8 flex mx-auto justify-center items-center z-[100] fixed top-0 left-0 right-0">
+      <div className="flex mx-4 gap-2 relative w-fit justify-center">
         <div className="header-bg-square z-10">
           <Link to="/">
-            <img src={logo} alt="logo" className="w-10  aspect-auto" />
+            <img src={logo} alt="logo" className="w-10 aspect-auto" />
           </Link>
         </div>
 
@@ -137,26 +92,37 @@ const Header = () => {
                     : pathname.includes(header.link),
                 "header-inactive": header.link !== pathname,
               })}
-              onClick={handleDropdownItemClick} // Close the dropdown on list item click
             >
               {header.title}
             </Link>
           ))}
         </div>
 
+        {/* Contact section with dropdown */}
         <div
-          className="header-bg-square z-10"
-          onClick={() => setDropdownMenuOpen((state) => !state)}
+          className="header-bg z-10 cursor-pointer"
+          onMouseEnter={() => setDropdownMenuOpen(true)} // Open dropdown on hover
+          onMouseLeave={() => setDropdownMenuOpen(false)} // Close dropdown when mouse leaves
+          onClick={handleDropdownToggle} // Toggle dropdown on click
         >
-          <DotsThreeCircleVertical size={32} weight="bold" />
-        </div>
-        {isDropdownMenuOpen && (
-          <div ref={dropdownMenuRef} className="absolute top-12 right-0 z-50">
-            <DropdownMenu />
+          <div className="header-inactive flex gap-4">
+            Contact
+            {isDropdownMenuOpen ? (
+              <CaretUp size={24} weight="bold" />
+            ) : (
+              <CaretDown size={24} weight="bold" />
+            )}
           </div>
-        )}
 
-        <div className=" header-bg left-4 right-4 z-0 top-1/4  h-8 absolute "></div>
+          {/* Dropdown menu appears when open */}
+          {isDropdownMenuOpen && (
+            <div ref={dropdownMenuRef} className="absolute top-12 right-0 z-50">
+              <DropdownMenu />
+            </div>
+          )}
+        </div>
+
+        <div className="header-bg left-4 right-4 z-0 top-1/4 h-8 absolute"></div>
       </div>
     </nav>
   );

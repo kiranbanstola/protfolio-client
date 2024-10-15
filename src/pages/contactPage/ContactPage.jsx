@@ -194,7 +194,7 @@ const ContactPage = () => {
         link="https://www.linkedin.com/in/kiranbanstola/"
         text="LinkedIn."
       />
-      <section className="bg-neutral-100 flex flex-col rounded-12 p-8 h-[620px] justify-end">
+      <section className="bg-neutral-50 flex flex-col rounded-3xl p-8 h-[620px] justify-end">
         <div className="flex flex-col h-full p-4 overflow-hidden justify-end">
           {messages.map((msg, index) => (
             <div key={index}>

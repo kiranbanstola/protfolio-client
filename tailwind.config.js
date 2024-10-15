@@ -38,6 +38,10 @@ export const theme = {
       AlaskaVariable: ["Alaska-Variable", "sans-serif"],
 
       Inter: ["Inter-Variable", "sans-serif"],
+
+      rebound: ["Rebound-Regular", "sans-serif"],
+      reboundsemibold: ["Rebound-Semibold", "sans-serif"],
+      reboundbold: ["Rebound-Bold", "sans-serif"],
     },
   },
   backgroundSize: {

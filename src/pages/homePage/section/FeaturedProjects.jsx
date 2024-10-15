@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { useNavigate } from "react-router-dom";
 
 import client from "../../../client.js";
 import FeaturedWork from "../../../components/ui/card/FeaturedWork.jsx";
@@ -9,8 +8,6 @@ import { ArrowRight } from "@phosphor-icons/react";
 
 const FeaturedProjectsSection = () => {
   const [featuredProjects, setFeaturedProjects] = useState([]);
-
-  const navigate = useNavigate();
 
   useEffect(() => {
     client
@@ -81,11 +78,10 @@ const FeaturedProjectsSection = () => {
           <MyButton
             className="text-center flex w-fit items-center gap-2"
             type="primarybutton"
-            onClick={() => navigate("/works")}
+            text="Explore All Work"
+            link="/works"
             icon={<ArrowRight />}
-          >
-            Explore All Work
-          </MyButton>
+          />
         </section>
       )}
     </section>

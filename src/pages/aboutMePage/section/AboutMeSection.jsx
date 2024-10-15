@@ -4,12 +4,15 @@ import yetilabs from "../../../assets/image/about/yetlilabs.png";
 import presentation from "../../../assets/image/about/presentation.png";
 import MyButton from "../../../components/ui/MyButton";
 import LinkedinIcon from "../../../assets/svg/LinkedinIcon.svg";
+import { Chats, FilePdf } from "@phosphor-icons/react";
 
 const AboutMeSection = () => {
   return (
-    <section className="max-w-[560px] mx-auto flex flex-col gap-8">
+    <section className="max-w-[620px] mx-auto flex flex-col gap-8">
       <p className=" display-one">Hey!👋</p>
-      <p className="text-4xl   ">I'm Kiran, a Product Designer.</p>
+      <p className="text-4xl font-reboundsemibold  ">
+        It’s nice to meet you — I’m Kiran.
+      </p>
 
       <p className="tagline text-neutral-600">
         I live for those "Aha!" moments when design clicks not just
@@ -68,9 +71,11 @@ const AboutMeSection = () => {
           With Experience working for 9+ Products (Only three products have
           succeeded, products that have made an impact on users). I have worked
           on B2B and B2C products, from changing the content to designing
-          large-scale SAAS applications with a proper Design System. During this
-          time, I have been a team player with Developer, Stakeholder, and
-          Project Owner.
+          large-scale SAAS applications with a proper Design System.
+        </p>
+        <p>
+          During this time, I have been a team player with Developer,
+          Stakeholder, and Project Owner.
         </p>
         <img
           src={yetilabs}
@@ -78,17 +83,18 @@ const AboutMeSection = () => {
           loading="lazy"
           className=" drop-shadow-2xl "
         />
-
         <p>
           After realizing the potential for personal growth, I decided that
           working for a product-based company would allow me to make a
-          meaningful impact and explore various design possibilities. Currently,
-          I am working remotely as a Product Designer for an Australian-based
-          company on an Property Management System.
+          meaningful impact and explore various design possibilities.
         </p>
         <p>
-          I am active on LinkedIn. You can connect with me for more updated also
-          If you need help designing product, 👋 let's connect!
+          Currently, I am working remotely as a Product Designer for a
+          Australian-Based company on an Property Management System.
+        </p>
+        <p>
+          I am active on LinkedIn. You can connect with me for more updates and
+          also if you need help regarding Interface Design, 👋 let's connect!
         </p>
         {/* <p>
           If you are still reading through... Here’s more about me. Momo is my
@@ -115,10 +121,16 @@ const AboutMeSection = () => {
 
         <MyButton
           type="secondarybutton"
-          text="View Resume"
+          text="Look Resume"
           link="https://drive.google.com/file/d/1gl8U04fCfqpWICN4OPQug2PO-X4FsuI4/view?usp=sharing"
+          icon={<FilePdf size={24} />}
         />
-        <MyButton type="primarybutton" text=" Let's Connect" link="/contact" />
+        <MyButton
+          type="primarybutton"
+          text="Get in Touch"
+          link="/contact"
+          icon={<Chats size={24} />}
+        />
       </div>
     </section>
   );

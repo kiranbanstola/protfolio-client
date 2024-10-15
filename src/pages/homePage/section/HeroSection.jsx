@@ -20,7 +20,7 @@ const HeroSection = () => {
             <a href="/contact">
               <button className=" bg-base-white flex items-center card-24 rounded-full px-4 relative py-2  gap-2 w-fit body-one btn_glow_hover focus-within:scale-95 transition-all duration-300 cursor-default hover:cursor-pointer ">
                 <span className="h-2 w-2 rounded-full bg-[#499557]  "></span>
-                Open to Work
+                Open to Work - Let's Talk
               </button>
             </a>
           </span>
