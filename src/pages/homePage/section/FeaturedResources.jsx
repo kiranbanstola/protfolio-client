@@ -67,7 +67,7 @@ const FeaturedResources = () => {
               ))}
           </div>
           <MyButton
-            className="text-center flex w-fit items-center gap-2"
+            className="text-center flex w-fit items-center mx-auto gap-8"
             type="primarybutton"
             onClick={() => navigate("/resources")}
             icon={<ArrowRight />}

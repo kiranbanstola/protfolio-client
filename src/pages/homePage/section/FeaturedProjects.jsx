@@ -53,8 +53,10 @@ const FeaturedProjectsSection = () => {
   }, []);
 
   return (
-    <section className=" flex flex-col my-60 gap-4">
-      <p className="body-two uppercase tracking-widest">SELECTED PROJECTS</p>
+    <section className=" flex flex-col my-60 gap-4 ">
+      <p className="body-two text-center uppercase tracking-widest">
+        SELECTED PROJECTS
+      </p>
       <hr />
       {featuredProjects.length > 0 && (
         <section className="flex flex-col gap-32 mt-12">
@@ -76,7 +78,7 @@ const FeaturedProjectsSection = () => {
           ))}
 
           <MyButton
-            className="text-center flex w-fit items-center gap-2"
+            className="text-center flex w-fit mx-auto items-center  gap-8"
             type="primarybutton"
             text="Explore All Work"
             link="/works"

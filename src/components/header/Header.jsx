@@ -13,6 +13,7 @@ const Header = () => {
   const { width } = useWindowSize();
   const [isNavDrawerOpened, setIsNavDrawerOpened] = useState(false);
   const [isDropdownMenuOpen, setDropdownMenuOpen] = useState(false);
+  const [animationTriggered, setAnimationTriggered] = useState(false);
 
   const dropdownMenuRef = useRef();
 
@@ -34,6 +35,9 @@ const Header = () => {
     document.addEventListener("mousedown", handleDocumentClick);
     document.addEventListener("scroll", handleScroll);
 
+    // Trigger the animation on mount
+    setAnimationTriggered(true); // Immediately trigger animation
+
     return () => {
       document.removeEventListener("mousedown", handleDocumentClick);
       document.removeEventListener("scroll", handleScroll);
@@ -45,20 +49,41 @@ const Header = () => {
     setDropdownMenuOpen((prev) => !prev); // Toggle the dropdown state
   };
 
+  const calculateDelay = (baseDelay, index, interval = 0.15) =>
+    `${baseDelay + index * interval}s`;
+
   if (width < 786) {
     return (
       <>
-        <nav className="flex mt-6 mx-4 justify-between fixed top-0 left-0 right-0 z-[100]">
+        <nav className="flex mb-6 mx-4 justify-between fixed bottom-0 left-0 right-0 z-[100]">
           <div className="header-bg-square">
             <Link to="/">
               <img src={logo} alt="logo" className="w-10 aspect-auto" />
             </Link>
           </div>
-          <div
-            className="header-bg-square"
-            onClick={() => setIsNavDrawerOpened((state) => !state)}
-          >
-            <List size={24} />
+          <div className="flex gap-4">
+            <div
+              className="header-bg-square"
+              onClick={() => setIsNavDrawerOpened((state) => !state)}
+            >
+              <List size={24} />
+            </div>
+            <div
+              className="header-bg z-10 cursor-pointer"
+              onClick={handleDropdownToggle} // Open/close dropdown on click
+            >
+              <div className="header-inactive flex gap-4">Contact</div>
+
+              {/* Dropdown menu appears when open */}
+              {isDropdownMenuOpen && (
+                <div
+                  ref={dropdownMenuRef}
+                  className="absolute bottom-12 right-0 z-50"
+                >
+                  <DropdownMenu />
+                </div>
+              )}
+            </div>
           </div>
         </nav>
 
@@ -72,26 +97,26 @@ const Header = () => {
   }
 
   return (
-    <nav className="max-w-[1160px] mt-8 flex mx-auto justify-center items-center z-[100] fixed top-0 left-0 right-0">
+    <nav className="max-w-[1160px] mb-8 flex mx-auto justify-center items-center z-[100] fixed bottom-0 left-0 right-0">
       <div className="flex mx-4 gap-2 relative w-fit justify-center">
-        <div className="header-bg-square z-10">
-          <Link to="/">
-            <img src={logo} alt="logo" className="w-10 aspect-auto" />
-          </Link>
-        </div>
-
         <div className="header-bg z-10">
-          {headerData.map((header) => (
+          {headerData.map((header, idx) => (
             <Link
               key={header.id}
               to={header.link}
-              className={cn(" ", {
+              className={cn("block", {
                 "header-active":
                   header.link === "/"
                     ? pathname === header.link
                     : pathname.includes(header.link),
                 "header-inactive": header.link !== pathname,
               })}
+              style={{
+                animation: animationTriggered
+                  ? "revealBottom 0.9s ease-out forwards"
+                  : "", // Apply animation immediately
+                animationDelay: calculateDelay(0, idx),
+              }}
             >
               {header.title}
             </Link>
@@ -105,24 +130,33 @@ const Header = () => {
           onMouseLeave={() => setDropdownMenuOpen(false)} // Close dropdown when mouse leaves
           onClick={handleDropdownToggle} // Toggle dropdown on click
         >
-          <div className="header-inactive flex gap-4">
+          <div
+            className="header-inactive flex gap-4"
+            style={{
+              animation: animationTriggered
+                ? "revealBottom 0.9s ease-out forwards"
+                : "", // Apply animation immediately
+              animationDelay: calculateDelay(headerData.length * 0.5, 0),
+            }}
+          >
             Contact
             {isDropdownMenuOpen ? (
-              <CaretUp size={24} weight="bold" />
-            ) : (
               <CaretDown size={24} weight="bold" />
+            ) : (
+              <CaretUp size={24} weight="bold" />
             )}
           </div>
 
           {/* Dropdown menu appears when open */}
           {isDropdownMenuOpen && (
-            <div ref={dropdownMenuRef} className="absolute top-12 right-0 z-50">
+            <div
+              ref={dropdownMenuRef}
+              className="absolute bottom-12 right-0 z-50"
+            >
               <DropdownMenu />
             </div>
           )}
         </div>
-
-        <div className="header-bg left-4 right-4 z-0 top-1/4 h-8 absolute"></div>
       </div>
     </nav>
   );

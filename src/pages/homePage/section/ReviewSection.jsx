@@ -19,6 +19,7 @@ const ReviewSection = () => {
           },
           username,
           rolecompany,
+          releasedate,
           message{
             overview[]{
               ...,
@@ -44,15 +45,10 @@ const ReviewSection = () => {
     <section>
       <SectionTitle title="Kind words from the people who hired me." />
 
-      <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-6">
+      <section className="grid grid-rows lg:grid-cols-2 md:grid-cols-2 gap-8">
         {allreview &&
           allreview.map((review, index) => (
-            <div
-              key={review._id}
-              className={`transform transition-transform duration-300 ${
-                index % 2 === 0 ? "-rotate-2" : "rotate-2"
-              } hover:rotate-0`}
-            >
+            <div key={review._id}>
               <ReviewCard review={review} />
             </div>
           ))}

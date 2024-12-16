@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import PageView from "../../components/pageView/PageView";
-import Buymecoffee from "../../components/ui/Buymecoffee";
+// import Buymecoffee from "../../components/ui/Buymecoffee";
 import ResourcesCard from "../../components/ui/card/ResourcesCard";
 
 import SectionTitle from "../../components/ui/SectionTitle";
@@ -104,7 +104,7 @@ const ResourcesPage = () => {
             <ResourcesCardSkeleton />
           </section>
         ) : (
-          <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-6">
+          <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 place-content-stretch gap-6">
             {allresources &&
               allresources.map((resources) => (
                 <a
@@ -120,9 +120,9 @@ const ResourcesPage = () => {
         )}
       </section>
 
-      <div className="mt-8">
+      {/* <div className="mt-8">
         <Buymecoffee label="Like the resources? You can support me." />
-      </div>
+      </div> */}
     </PageView>
   );
 };

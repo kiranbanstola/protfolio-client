@@ -8,7 +8,7 @@ import { Chats, FilePdf } from "@phosphor-icons/react";
 
 const AboutMeSection = () => {
   return (
-    <section className="max-w-[620px] mx-auto flex flex-col gap-8">
+    <section className="max-w-[620px] mx-auto flex flex-col gap-8 mt-20 text-center">
       <p className=" display-one">Hey!👋</p>
       <p className="text-4xl font-reboundsemibold  ">
         It’s nice to meet you — I’m Kiran.
@@ -110,7 +110,7 @@ const AboutMeSection = () => {
           @bishaller. And thanks for being here.
         </p> */}
       </div>
-      <div className="flex flex-row mt-8 gap-4 w-full">
+      <div className="flex flex-row mt-8 gap-4 w-full justify-center">
         <MyButton
           className="px-2 py-2"
           type="secondarybutton"

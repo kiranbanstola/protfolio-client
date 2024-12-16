@@ -2,6 +2,15 @@
 export const content = ["./src/**/*.{js,jsx,ts,tsx}"];
 export const theme = {
   extend: {
+    keyframes: {
+      revealBottom: {
+        "0%": { transform: "translateY(100%)", opacity: "0" },
+        "100%": { transform: "translateY(0)", opacity: "1" },
+      },
+    },
+    animation: {
+      "reveal-bottom": "revealBottom 0.6s ease-out forwards",
+    },
     colors: {
       primary: {
         100: "#f9fff6",

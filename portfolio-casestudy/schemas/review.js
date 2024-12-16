@@ -32,6 +32,11 @@ export default defineType({
       title: 'Role of the client in Company',
       type: 'string',
     },
+    {
+      name: 'reviewdate',
+      title: 'Date of Review',
+      type: 'string',
+    },
 
     defineField({
       name: 'message',

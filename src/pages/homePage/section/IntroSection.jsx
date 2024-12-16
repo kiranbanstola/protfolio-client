@@ -8,10 +8,9 @@ const IntroSection = () => {
     <section className="flex flex-col gap-4 md:pt-20 pb-40 ">
       <p className="variation items-baseline text-[24px] text-center sm:text-[32px] md:text-[40px] leading-[180%]">
         <ScrollTextReveal>
-          Kiran is a Product Designer from Pokhara, Nepal specializes in
-          problem-solving through intuitive Interface Design and Prototyping,
-          creating seamless User Experiences across different platform Web,
-          Mobile, and Tablet, and transforming ideas from 0 → 1 with innovation.
+          Kiran is a self-taught Product Designer who blends creativity &
+          strategy to craft memorable digital experience across diverse
+          platforms & transforms ideas from 0 → 1 with precision and innovation.
         </ScrollTextReveal>
       </p>
       <ContentReveal>
