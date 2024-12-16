@@ -21,7 +21,7 @@ const ImageCardStack = ({ images }) => {
       gsap.to(".card", {
         scale: 0,
         stagger: 0.06,
-        ease: "power2.in",
+        ease: "power3.in",
         duration: 0.5,
       });
     };
@@ -39,7 +39,7 @@ const ImageCardStack = ({ images }) => {
           reverseAnimation();
         }
       },
-      { threshold: 0.7 } // Trigger when 80% of the element is visible
+      { threshold: 1 } // Trigger when 80% of the element is visible
     );
 
     if (element) observer.observe(element);
