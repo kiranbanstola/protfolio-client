@@ -54,7 +54,7 @@ const FeaturedProjectsSection = () => {
 
   return (
     <section className=" flex flex-col my-60 gap-4 ">
-      <p className="body-two text-center uppercase tracking-widest">
+      <p className="heading-four text-center uppercase tracking-[8px]">
         SELECTED PROJECTS
       </p>
       <hr />

@@ -5,7 +5,7 @@ import { Chats, FilePdf } from "@phosphor-icons/react";
 
 const IntroSection = () => {
   return (
-    <section className="flex flex-col gap-4 md:pt-20 pb-40 ">
+    <section className="flex flex-col gap-4 md:pt-20 pb-40  h-screen items-center justify-center">
       <p className="variation items-baseline text-[24px] text-center sm:text-[32px] md:text-[40px] leading-[180%]">
         <ScrollTextReveal>
           Kiran is a self-taught Product Designer who blends creativity &
