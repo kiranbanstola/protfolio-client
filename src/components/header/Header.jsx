@@ -2,7 +2,6 @@ import React, { useEffect, useRef, useState } from "react";
 import cn from "classnames";
 import { Link, useLocation } from "react-router-dom";
 import useWindowSize from "../../utils/useWindowSize";
-import logo from "../../assets/logo.svg";
 import NavDrawer from "../navDrawer/NavDrawer";
 import headerData from "./headerData";
 import { CaretDown, CaretUp, List } from "@phosphor-icons/react";
@@ -56,11 +55,6 @@ const Header = () => {
     return (
       <>
         <nav className="flex mb-6 mx-4 justify-between fixed bottom-0 left-0 right-0 z-[100]">
-          <div className="header-bg-square">
-            <Link to="/">
-              <img src={logo} alt="logo" className="w-10 aspect-auto" />
-            </Link>
-          </div>
           <div className="flex gap-4">
             <div
               className="header-bg-square"

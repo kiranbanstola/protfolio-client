@@ -7,9 +7,24 @@ export const theme = {
         "0%": { transform: "translateY(100%)", opacity: "0" },
         "100%": { transform: "translateY(0)", opacity: "1" },
       },
+      slideOut: {
+        "0%": { transform: "translateX(0)" },
+        "100%": { transform: "translateX(100%)" },
+      },
+      slideLeft: {
+        "0%": { transform: "translateX(0)" },
+        "100%": { transform: "translateX(-100%)" },
+      },
+      slideRight: {
+        "0%": { transform: "translateX(0)" },
+        "100%": { transform: "translateX(100%)" },
+      },
     },
     animation: {
       "reveal-bottom": "revealBottom 0.6s ease-out forwards",
+      "slide-out": "slideOut 1s ease-out",
+      "slide-left": "slideLeft 2s ease-out forwards",
+      "slide-right": "slideRight 2s ease-out forwards",
     },
     colors: {
       primary: {

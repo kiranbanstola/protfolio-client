@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import MyButton from "../../../components/ui/MyButton";
-import HeroSectionBg from "./HeroSectionBg";
+// import HeroSectionBg from "./HeroSectionBg";
 import HeroSectionObjects from "./HeroSectionObjects";
 
 const HeroSection = () => {
@@ -20,18 +20,18 @@ const HeroSection = () => {
   ];
 
   // Utility to calculate animation delay
-  const calculateDelay = (baseDelay, index, interval = 0.05) =>
+  const calculateDelay = (baseDelay, index, interval = 0.1) =>
     `${baseDelay + index * interval}s`;
 
   return (
     <section className="flex flex-col w-full h-screen z-[50] gap-8 relative">
-      <HeroSectionBg />
+      {/* <HeroSectionBg /> */}
       <HeroSectionObjects />
       <section className="flex flex-col max-w-[1160px] items-center justify-center m-auto z-50 gap-8">
         {/* Name Reveal Animation */}
         <div className="flex flex-col items-center gap-4">
           {/* Name Reveal */}
-          <div className="display-one lg:text-[96px] md:leading-none leading-normal text-neutral-700/80 text-center uppercase overflow-hidden">
+          <div className="display-one lg:text-[96px] leading-tight md:leading-none leading-normal text-neutral-700/80 text-center uppercase overflow-hidden">
             {/* First name and Last name in separate lines */}
             <div className="flex justify-center">
               {firstname.split("").map((char, charIdx) => (
@@ -97,11 +97,11 @@ const HeroSection = () => {
           className="opacity-0 transform translate-y-full transition-all duration-500 ease-out"
           style={{
             animation: animationTriggered
-              ? "revealBottom 0.8s ease-out forwards"
+              ? "revealBottom 1s ease-out forwards"
               : "",
             animationDelay: calculateDelay(
-              (firstname.length + lastname.length) * 0.5 + tagline.length * 0.5,
-              0
+              (firstname.length + lastname.length) * 2 + tagline.length * 2,
+              1
             ),
           }}
         >

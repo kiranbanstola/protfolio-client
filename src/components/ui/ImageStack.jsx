@@ -1,73 +1,62 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef } from "react";
 import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 const ImageCardStack = ({ images }) => {
   const stackRef = useRef(null);
-  const [isVisible, setIsVisible] = useState(false); // Track visibility state
 
   useEffect(() => {
     const element = stackRef.current;
 
-    const playAnimation = () => {
-      gsap.to(".card", {
-        scale: 1,
-        stagger: 0.06,
-        ease: "elastic.out(0.8, 0.6)",
-        duration: 1,
-      });
-    };
-
-    const reverseAnimation = () => {
-      gsap.to(".card", {
-        scale: 0,
-        stagger: 0.06,
-        ease: "power3.in",
-        duration: 0.5,
-      });
-    };
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        const currentlyVisible = entry.isIntersecting;
-
-        // Only trigger animations if visibility changes
-        if (currentlyVisible && !isVisible) {
-          setIsVisible(true);
-          playAnimation();
-        } else if (!currentlyVisible && isVisible) {
-          setIsVisible(false);
-          reverseAnimation();
+    if (element) {
+      // Define GSAP animation with ScrollTrigger
+      gsap.fromTo(
+        ".card",
+        { scale: 0 }, // Initial state
+        {
+          scale: 1, // Final state
+          stagger: 0.06,
+          ease: "elastic.out(0.8, 0.6)",
+          duration: 1,
+          scrollTrigger: {
+            trigger: element,
+            // markers: true,
+            start: "top 90%", // Start animation when top of the element reaches 80% of the viewport
+            end: "top 10%", // Reverse animation when top reaches 20% of the viewport
+            scrub: true, // Smooth scrolling effect
+            toggleActions: "play reverse play reverse", // Play on scroll down, reverse on scroll up
+          },
         }
-      },
-      { threshold: 1 } // Trigger when 80% of the element is visible
-    );
-
-    if (element) observer.observe(element);
-
-    return () => {
-      if (element) observer.unobserve(element);
-    };
-  }, [isVisible]); // Dependency on visibility state
+      );
+    }
+  }, []);
 
   return (
     <div
       ref={stackRef}
-      className=" w-full h-80 flex justify-center items-center"
+      className="w-full h-fit flex flex-col sm:flex-row justify-center items-center relative"
     >
       {images.map((src, index) => (
         <div
           key={index}
-          className={`card absolute w-64 aspect-square border-8 border-white rounded-3xl shadow-lg overflow-hidden ${
-            index === 0
-              ? "rotate-[10deg] -translate-x-[360px]"
-              : index === 1
-              ? "rotate-[-5deg] -translate-x-[130px]"
-              : index === 2
-              ? "rotate-[-3deg] translate-x-[130px]"
-              : // : index === 3
-                "rotate-[10deg] translate-x-[360px]"
-            // : "rotate-[2deg] translate-x-[420px]"
-          }`}
+          className={`card max-w-40 md:max-w-80 aspect-square border-8 border-white rounded-3xl shadow-lg overflow-hidden 
+            ${
+              index === 0
+                ? "absolute rotate-[10deg] md:translate-x-[-320px] translate-y-[-480px] translate-x-[-100px] "
+                : index === 1
+                ? "absolute rotate-[-5deg] md:translate-x-[-320px] translate-y-[0px]   translate-x-[-100px] "
+                : index === 2
+                ? "absolute rotate-[-3deg] md:translate-x-[0px] translate-y-[-480px]  translate-x-0  "
+                : index === 3
+                ? "absolute rotate-[10deg] md:translate-x-[0px] translate-y-[0px] translate-x-0  "
+                : index === 4
+                ? "absolute rotate-[10deg] md:translate-x-[320px] translate-y-[-480px] translate-x-[100px]  "
+                : // : index === 5
+                  "absolute rotate-[10deg] md:translate-x-[320px] translate-y-[0px] translate-x-[100px]  "
+              // : "absolute rotate-[10deg] md:translate-x-[320px] md:translate-y-[0px]  translate-y-[560px] translate-x-0  "
+            }`}
         >
           <img
             src={src}

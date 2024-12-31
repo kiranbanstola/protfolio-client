@@ -42,7 +42,7 @@ const ReviewSection = () => {
   }, []);
 
   return (
-    <section className=" flex flex-col h-screen items-center justify-center">
+    <section className=" flex flex-col py-40">
       <SectionTitle title="Kind words from the people who hired me." />
 
       <section className="grid grid-rows lg:grid-cols-2 md:grid-cols-2 gap-8">

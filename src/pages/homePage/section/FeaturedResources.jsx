@@ -40,7 +40,7 @@ const FeaturedResources = () => {
   }, []);
 
   return (
-    <section className="flex- flex-col h-screen items-center justify-center">
+    <section className="flex flex-col py-40">
       <SectionTitle
         title="Resources Helpful for you"
         description="Sharing the files that will be helpful for you."
