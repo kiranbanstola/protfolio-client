@@ -34,11 +34,11 @@ const NavDrawer = ({ pathname, isOpened, toggleDrawer }) => {
     <div
       ref={drawerRef}
       className={cn(
-        "fixed z-[100] top-0 left-0 right-0 bg-base-white h-full w-full translate-x-0  "
+        "fixed z-[100] bottom-0 left-0 right-0 bg-base-white h-full w-full translate-x-0  "
       )}
     >
-      <div className="flex justify-end mx-4 my-6">
-        <div className="header-bg-square" onClick={handleIconClick}>
+      <div className="absolute bottom-4   ">
+        <div className="header-bg-square " onClick={handleIconClick}>
           <X size={24} />
         </div>
       </div>
