@@ -14,10 +14,7 @@ const HeroSection = () => {
 
   const firstname = "Kiran";
   const lastname = "Banstola";
-  const tagline = [
-    { text: "Self-Taught Product Designer" },
-    { text: "Learner" },
-  ];
+  const tagline = [{ text: "Self-Taught Designer" }, { text: "Learner" }];
 
   // Utility to calculate animation delay
   const calculateDelay = (baseDelay, index, interval = 0.1) =>
@@ -31,7 +28,7 @@ const HeroSection = () => {
         {/* Name Reveal Animation */}
         <div className="flex flex-col items-center gap-4">
           {/* Name Reveal */}
-          <div className="display-one lg:text-[96px] leading-tight md:leading-none leading-normal text-neutral-700/80 text-center uppercase overflow-hidden">
+          <div className="display-one lg:text-[96px] leading-tight md:leading-none  text-neutral-700/80 text-center uppercase overflow-hidden">
             {/* First name and Last name in separate lines */}
             <div className="flex justify-center">
               {firstname.split("").map((char, charIdx) => (
@@ -84,8 +81,7 @@ const HeroSection = () => {
                   ),
                 }}
               >
-                {line.text}
-                {idx < tagline.length - 0.05 && " · "}
+                {line.text} {idx < tagline.length - 1 && " · "}
               </span>
             ))}
           </div>

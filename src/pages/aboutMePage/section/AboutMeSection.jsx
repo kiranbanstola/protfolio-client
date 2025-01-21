@@ -30,15 +30,21 @@ const AboutMeSection = () => {
           MORE ABOUT ME AND HOW I GOT INTO THIS (1 min read)
         </p>
         <p>
-          With an interest in Tech and Design, I was curious about how things
-          work. I started learning from YouTube and did some freelance Graphics
-          design and some Logos (Yes, by just tweaking some fonts).
+          With an interest in Tech and Design,{" "}
+          <span className="texthighlight">
+            I was curious about how things work.
+          </span>
+          I started learning from YouTube and did some freelance Graphics design
+          and some Logos (Yes, by just tweaking some fonts).
         </p>
         <p>
           Later On, I got to know about UI. That day, I was awake till 3 AM
           exploring it, which made me realize that it was the best way to
           connect and make an impactful design that solves the problem. Later
-          that year, I started my journey as an Intern position in UI Design.
+          that year,{" "}
+          <span className="texthighlight">
+            I started my journey as an Intern position in UI Design.
+          </span>
         </p>
         <img
           src={blacktech}
@@ -68,10 +74,13 @@ const AboutMeSection = () => {
           className=" drop-shadow-2xl "
         />
         <p>
-          With Experience working for 9+ Products (Only three products have
-          succeeded, products that have made an impact on users). I have worked
-          on B2B and B2C products, from changing the content to designing
-          large-scale SAAS applications with a proper Design System.
+          With Experience{" "}
+          <span className="texthighlight">
+            working for 9+ Products (Only three products have succeeded,
+            products that have made an impact on users).
+          </span>{" "}
+          I have worked on B2B and B2C products, from changing the content to
+          designing large-scale SAAS applications with a proper Design System.
         </p>
         <p>
           During this time, I have been a team player with Developer,

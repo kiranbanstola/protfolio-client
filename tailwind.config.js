@@ -59,7 +59,7 @@ export const theme = {
       },
     },
     fontFamily: {
-      AlaskaVariable: ["Alaska-Variable", "sans-serif"],
+      ivorylight: ["Ivory-Light", "sans-serif"],
 
       Inter: ["Inter-Variable", "sans-serif"],
 
