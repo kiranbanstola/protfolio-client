@@ -203,6 +203,10 @@
   .texthighlight {
     @apply inline break-normal bg-gradient-to-r from-[#fefaa7] to-transparent bg-[length:200%_100%] bg-[position:0_0];
   }
+
+  .imagehighlight {
+    @apply rounded-full bg-[#fefaa7] blur-[250px] transition ease-in-out duration-[800ms];
+  }
 }
 
 @keyframes revealBottom {
