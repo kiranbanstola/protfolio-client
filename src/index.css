@@ -5,16 +5,6 @@
 /*Font Face  */
 
 @font-face {
-  font-family: "Alaska-Variable";
-  src: url("/public/font/Alaska-VF.woff2");
-}
-
-@font-face {
-  font-family: "Inter-Variable";
-  src: url("/public/font/InterVariable.woff2");
-}
-
-@font-face {
   font-family: "Ivory-Light";
   src: url("/public/font/IvoryLight.woff2");
 }
@@ -44,11 +34,6 @@
   .break-inside {
     break-inside: avoid;
   }
-}
-
-.shadow-highlight-blurple {
-  --tw-shadow: inset 0 -0.8em 0 0 #c6efb6;
-  box-shadow: var(--tw-shadow);
 }
 
 @layer components {
@@ -105,7 +90,7 @@
     @apply hover:bg-neutral-25 hover:scale-105 transition ease-in-out duration-[600ms] hover:shadow-[0_0_8px_0_rgba(0,0,0,0.1)];
   }
   .hoverstate2 {
-    @apply hover:bg-primary-100 hover:scale-105 transition ease-in-out duration-[600ms] hover:shadow-[0_0_8px_0_rgba(0,0,0,0.1)];
+    @apply hover:bg-[#fefaa7]/25  hover:scale-105 transition ease-in-out duration-[600ms] hover:shadow-[0_0_8px_0_rgba(0,0,0,0.1)];
   }
 
   .iconhover {
@@ -193,11 +178,11 @@
     transform: rotate(0deg);
   }
 
-  .bubblewrapper1 {
-    @apply bg-blue-600 text-white px-10 py-4 flex-col justify-start items-start inline-flex border-4 border-white;
-  }
+  /* .bubblewrapper1 {
+    @apply bg-neutral-200 text-primary-900  px-10 py-4 flex-col justify-start items-start inline-flex border-4 border-white;
+  } */
   .bubblewrapper2 {
-    @apply bg-neutral-200 text-primary-900 px-10 py-4 flex-col justify-start items-start inline-flex border-4 border-white transition ease-in-out duration-[300ms] hover:scale-105;
+    @apply bg-blue-600 text-white  px-8 py-2 flex-col justify-start items-start inline-flex border-4 border-white transition ease-in-out duration-[600ms] hover:scale-105;
   }
 
   .texthighlight {
