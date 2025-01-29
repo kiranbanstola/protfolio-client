@@ -253,17 +253,17 @@ const ContactPage = () => {
           <div className=" hidden md:flex">
             <div className="iconhover">
               <a href="https://www.linkedin.com/in/kiranbanstola/">
-                <LinkedinLogo size={32} weight="fill" />
+                <LinkedinLogo size={32} weight="bold" />
               </a>
             </div>
             <div className="iconhover">
               <a href="https://www.figma.com/@kiranbanstola">
-                <FigmaLogo size={32} weight="fill" />
+                <FigmaLogo size={32} weight="bold" />
               </a>
             </div>
             <div className="iconhover">
               <a href="https://drive.google.com/file/d/1tQSOC2EpEo3VrcdCEvt25tSOK_O6iG5E/view?usp=sharing">
-                <ReadCvLogo size={32} weight="fill" />
+                <ReadCvLogo size={32} weight="bold" />
               </a>
             </div>
           </div>

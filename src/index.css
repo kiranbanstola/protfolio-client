@@ -8,17 +8,10 @@
   font-family: "Ivory-Light";
   src: url("/public/font/IvoryLight.woff2");
 }
-@font-face {
-  font-family: "Rebound-Regular";
-  src: url("/public/font/Rebond Grotesque/Rebond Grotesque.otf");
-}
+
 @font-face {
   font-family: "Rebound-Semibold";
   src: url("/public/font/Rebond Grotesque/Rebond\ Grotesque\ Semibold.otf");
-}
-@font-face {
-  font-family: "Rebound-Bold";
-  src: url("/public/font/Rebond Grotesque/Rebond\ Grotesque\ Bold.otf");
 }
 
 @layer utilities {
@@ -39,37 +32,37 @@
 @layer components {
   /*Font*/
   .display-one {
-    @apply font-ivorylight  text-[48px] md:text-[56px] lg:text-[88px] leading-[150%];
+    @apply font-serif  text-[48px] md:text-[56px] lg:text-[88px] leading-[150%];
   }
   .display-two {
-    @apply font-reboundbold font-semibold text-[32px] lg:text-[48px] leading-[150%];
+    @apply font-sans font-semibold text-[32px] lg:text-[48px] leading-[150%];
   }
   .heading-one {
-    @apply font-reboundsemibold font-medium text-[24px] md:text-[30px];
+    @apply font-sans font-medium text-[24px] md:text-[30px];
   }
   .heading-two {
-    @apply font-reboundsemibold font-medium text-[26px];
+    @apply font-sans font-medium text-[26px];
   }
   .heading-three {
-    @apply font-reboundsemibold font-medium text-[22px];
+    @apply font-sans font-medium text-[22px];
   }
   .heading-four {
-    @apply font-reboundsemibold  font-medium text-[18px];
+    @apply font-sans  font-medium text-[18px];
   }
   .tagline {
-    @apply font-ivorylight text-[20px]  lg:text-[22px]  leading-[160%];
+    @apply font-serif text-[20px]  lg:text-[22px]  leading-[160%];
   }
   .body-one {
-    @apply font-ivorylight text-[18px] leading-[160%];
+    @apply font-serif text-[18px] leading-[160%];
   }
   .body-two {
-    @apply font-ivorylight text-[16px] leading-[160%];
+    @apply font-serif text-[16px] leading-[160%];
   }
   .button-text {
-    @apply font-ivorylight text-[14px] md:text-[18px];
+    @apply font-serif text-[14px] md:text-[18px];
   }
   .highlight {
-    @apply font-ivorylight italic  underline;
+    @apply font-serif italic  underline;
   }
 
   .cookiefont {
@@ -77,11 +70,11 @@
   }
 
   .variation {
-    @apply font-ivorylight;
+    @apply font-serif;
     font-variation-settings: "wdth" 500, "wght" 420;
   }
   .intro {
-    @apply font-ivorylight items-baseline text-[24px] sm:text-[32px] md:text-[40px] leading-[180%];
+    @apply font-serif items-baseline text-[24px] sm:text-[32px] md:text-[40px] leading-[180%];
     font-variation-settings: "wdth" 500, "wght" 420;
   }
 

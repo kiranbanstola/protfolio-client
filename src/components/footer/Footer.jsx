@@ -40,13 +40,13 @@ const Footer = () => {
     const textToCopy = "hi@kiranbanstola.com";
     navigator.clipboard.writeText(textToCopy).then(() => {
       setIsCopied(true);
-      setTimeout(() => setIsCopied(false), 2000); // Reset state after 2 seconds
+      setTimeout(() => setIsCopied(false), 800); // Reset state after 2 seconds
     });
   };
 
   return (
     <PageView>
-      <section className="flex flex-col-reverse md:flex-row w-full items-center md:justify-between gap-8 bg-neutral-100 rounded-[48px] p-8 my-32 md:mb-64">
+      <section className="flex flex-col-reverse md:flex-row w-full items-center md:justify-between gap-8 bg-neutral-50 rounded-[48px] p-8 my-32 md:mb-64">
         <div className="flex flex-col gap-4">
           <div className="flex flex-col md:flex-row gap-2 items-center">
             <div
@@ -64,24 +64,22 @@ const Footer = () => {
                 />
               </div>
             </div>
-            <div>
-              <MyButton
-                type="secondarybutton"
-                onClick={handleCopy}
-                className={`flex gap-2 ${
-                  isCopied ? "text-green-500" : "text-blue-600"
-                } transition-all duration-300`}
-                icon={
-                  isCopied ? (
-                    <CheckCircle size={24} weight="fill" />
-                  ) : (
-                    <Copy size={24} weight="bold" />
-                  )
-                } // Dynamic Icon
-              ></MyButton>
-            </div>
+            <MyButton
+              type="secondarybutton"
+              onClick={handleCopy}
+              className={`flex gap-2 ${
+                isCopied ? "text-green-500" : "text-blue-600"
+              } transition-all duration-300`}
+              icon={
+                isCopied ? (
+                  <CheckCircle size={24} weight="fill" />
+                ) : (
+                  <Copy size={24} weight="bold" />
+                )
+              } // Dynamic Icon
+            ></MyButton>
           </div>
-          <div className="flex flex-col body-two text-center md:text-left">
+          <div className="flex flex-col body-one text-center md:text-left">
             designed and self coded. updated 25th January, 2025.
           </div>
         </div>

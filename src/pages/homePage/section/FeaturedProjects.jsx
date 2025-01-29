@@ -17,7 +17,7 @@ const FeaturedProjectsSection = () => {
           slug,
           isfeatured,
           featuredorder,
-          projectLink, 
+          projectLink,
           project{
             logoImage{
               asset->{
@@ -91,3 +91,116 @@ const FeaturedProjectsSection = () => {
 };
 
 export default FeaturedProjectsSection;
+
+// import React, { useEffect, useState } from "react";
+// import { Drawer } from "vaul";
+// import client from "../../../client.js";
+// import FeaturedWork from "../../../components/ui/card/FeaturedWork.jsx";
+
+// const FeaturedProjectsSection = () => {
+//   const [featuredProjects, setFeaturedProjects] = useState([]);
+//   const [open, setOpen] = useState(false);
+
+//   useEffect(() => {
+//     client
+//       .fetch(
+//         `*[_type == "post" && isfeatured == true] | order(featuredorder asc){
+//           id,
+//           slug,
+//           project{
+//             logoImage{ asset->{ url } },
+//             featuredImage{ asset->{ url } },
+//             title,
+//             role,
+//             duration,
+//             summary,
+//             mainImage{ asset->{ url } },
+//           },
+//           buttonlabel,
+//         }`
+//       )
+//       .then(setFeaturedProjects)
+//       .catch(console.error);
+//   }, []);
+
+//   return (
+//     <Drawer.Root open={open} onOpenChange={setOpen}>
+//       <p className="heading-four text-center uppercase tracking-[8px] mb-4">
+//         SELECTED PROJECTS
+//       </p>
+//       <hr />
+//       {/* {featuredProjects.length > 0 && ( */}
+//       {featuredProjects.map((post) => (
+//         <Drawer.Trigger asChild>
+//           <div className="hover:cusror-pointer">
+//             <FeaturedWork post={post} />
+//           </div>
+//         </Drawer.Trigger>
+//       ))}
+//       {/* )} */}
+
+//       <Drawer.Portal>
+//         <Drawer.Overlay className="fixed inset-0 bg-black/40 " />
+//         <Drawer.Content className="fixed flex flex-col z-[999] bg-white rounded-t-2xl rounded-b-lg h-[90vh] top-24 bottom-4 left-4 right-4 outline-none">
+//           <div className=" flex flex-col h-full overflow-auto  text-gray-600 max-w-lg mx-auto mt-16 tagline">
+//             <div className="mx-auto w-24 h-3 rounded-full bg-gray-300 mb-8" />
+//             <p>
+//               And your taste is why your work disappoints you. A lot of people
+//               never get past this phase, they quit.But there is this gap. For
+//               the first couple years you make stuff, it’s just not that good.
+//               It’s trying to be good, it has potential, but it’s not. But your
+//               taste, the thing that got you into the game, is still killer. And
+//               your taste is why your work disappoints you. A lot of people never
+//               get past this phase, they quit.But there is this gap. For the
+//               first couple years you make stuff, it’s just not that good. It’s
+//               trying to be good, it has potential, but it’s not. But your taste,
+//               the thing that got you into the game, is still killer. And your
+//               taste is why your work disappoints you. A lot of people never get
+//               past this phase, they quit.But there is this gap. For the first
+//               couple years you make stuff, it’s just not that good. It’s trying
+//               to be good, it has potential, but it’s not. But your taste, the
+//               thing that got you into the game, is still killer. And your taste
+//               is why your work disappoints you. A lot of people never get past
+//               this phase, they quit. And your taste is why your work disappoints
+//               you. A lot of people never get past this phase, they quit.But
+//               there is this gap. For the first couple years you make stuff, it’s
+//               just not that good. It’s trying to be good, it has potential, but
+//               it’s not. But your taste, the thing that got you into the game, is
+//               still killer. And your taste is why your work disappoints you. A
+//               lot of people never get past this phase, they quit.But there is
+//               this gap. For the first couple years you make stuff, it’s just not
+//               that good. It’s trying to be good, it has potential, but it’s not.
+//               But your taste, the thing that got you into the game, is still
+//               killer. And your taste is why your work disappoints you. A lot of
+//               people never get past this phase, they quit.But there is this gap.
+//               For the first couple years you make stuff, it’s just not that
+//               good. It’s trying to be good, it has potential, but it’s not. But
+//               your taste, the thing that got you into the game, is still killer.
+//               And your taste is why your work disappoints you. A lot of people
+//               never get past this phase, they quit. And your taste is why your
+//               work disappoints you. A lot of people never get past this phase,
+//               they quit.But there is this gap. For the first couple years you
+//               make stuff, it’s just not that good. It’s trying to be good, it
+//               has potential, but it’s not. But your taste, the thing that got
+//               you into the game, is still killer. And your taste is why your
+//               work disappoints you. A lot of people never get past this phase,
+//               they quit.But there is this gap. For the first couple years you
+//               make stuff, it’s just not that good. It’s trying to be good, it
+//               has potential, but it’s not. But your taste, the thing that got
+//               you into the game, is still killer. And your taste is why your
+//               work disappoints you. A lot of people never get past this phase,
+//               they quit.But there is this gap. For the first couple years you
+//               make stuff, it’s just not that good. It’s trying to be good, it
+//               has potential, but it’s not. But your taste, the thing that got
+//               you into the game, is still killer. And your taste is why your
+//               work disappoints you. A lot of people never get past this phase,
+//               they quit.
+//             </p>
+//           </div>
+//         </Drawer.Content>
+//       </Drawer.Portal>
+//     </Drawer.Root>
+//   );
+// };
+
+// export default FeaturedProjectsSection;

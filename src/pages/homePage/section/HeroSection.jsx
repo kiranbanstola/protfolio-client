@@ -28,7 +28,7 @@ const HeroSection = () => {
         {/* Name Reveal Animation */}
         <div className="flex flex-col items-center gap-4">
           {/* Name Reveal */}
-          <div className="display-one lg:text-[96px] leading-tight md:leading-none  text-neutral-700/80 text-center uppercase overflow-hidden">
+          <div className="display-one lg:text-[120px] leading-tight md:leading-none  text-neutral-700/80 text-center uppercase overflow-hidden">
             {/* First name and Last name in separate lines */}
             <div className="flex justify-center">
               {firstname.split("").map((char, charIdx) => (

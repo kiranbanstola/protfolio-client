@@ -59,13 +59,8 @@ export const theme = {
       },
     },
     fontFamily: {
-      ivorylight: ["Ivory-Light", "sans-serif"],
-
-      Inter: ["Inter-Variable", "sans-serif"],
-
-      rebound: ["Rebound-Regular", "sans-serif"],
-      reboundsemibold: ["Rebound-Semibold", "sans-serif"],
-      reboundbold: ["Rebound-Bold", "sans-serif"],
+      serif: ["Ivory-Light", "serif"],
+      sans: ["Rebound-Semibold", "sans-serif"],
     },
   },
   backgroundSize: {
