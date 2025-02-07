@@ -38,12 +38,12 @@ const AboutMeSection = () => {
           and some Logos (Yes, by just tweaking some fonts).
         </p>
         <p>
-          Later On, I got to know about UI. That day, I was awake till 3 AM
+          {/* Later On, I got to know about UI. That day, I was awake till 3 AM
           exploring it, which made me realize that it was the best way to
           connect and make an impactful design that solves the problem. Later
-          that year,{" "}
+          that year,{" "} */}
           <span className="texthighlight">
-            I started my journey as an Intern position in UI Design.
+            I started my journey as an Intern @blacktech as UI Design.
           </span>
         </p>
         <img
@@ -52,12 +52,12 @@ const AboutMeSection = () => {
           loading="lazy"
           className=" drop-shadow-2xl "
         />
-        <p>
+        {/* <p>
           I didn't have a Portfolio till 2022 (I mean a proper website to
           showcase my works, Coming Soon Page for three months). Then my friend
           encouraged me to have the portfolio and made the landing page for me
           (Landing page with the portrait and a cool effect).
-        </p>
+        </p> */}
         <p>
           After looking for a bunch of websites, I started to code myself (not
           professionally, but yeah). Still trying my best to connect with the

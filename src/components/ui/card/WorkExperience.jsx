@@ -27,9 +27,9 @@ const WorkExperience = ({ work }) => {
           </div>
         </div>
       </a>
-      <div>
+      {/* <div>
         <CustomPortableText value={work.description.overview} />
-      </div>
+      </div> */}
     </section>
   );
 };

@@ -2,6 +2,8 @@ import PageView from "../../components/pageView/PageView";
 import BookShelfCard from "../../components/ui/card/BookShelfCard";
 import SectionTitle from "../../components/ui/SectionTitle";
 import SEOComponent from "../../components/seo/SEOComponent";
+import seoData from "../../components/seo/seoData";
+
 import { useEffect, useState } from "react";
 import ResourcesCardSkeleton from "../../components/skeletonLoading/ResourcesCardSkeleton";
 import client from "../../client";
@@ -36,7 +38,9 @@ const BookShelfPage = () => {
 
   return (
     <PageView>
-      <SEOComponent
+      <SEOComponent page={seoData.bookself} />
+
+      {/* <SEOComponent
         title="My BookSelf - Kiran Banstola"
         description="Here are some of my favorite books I've read or have on my bookshelf and recommend reading."
         meta={[
@@ -88,7 +92,7 @@ const BookShelfPage = () => {
               "Here are some of my favorite books I've read or have on my bookshelf and recommend reading.",
           },
         ]}
-      />
+      /> */}
       <SectionTitle
         title="My Bookshelf"
         description="Here are some of my favorite books I've read or have on my bookshelf and recommend reading"

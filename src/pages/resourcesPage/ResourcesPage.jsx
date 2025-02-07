@@ -5,6 +5,8 @@ import ResourcesCard from "../../components/ui/card/ResourcesCard";
 
 import SectionTitle from "../../components/ui/SectionTitle";
 import SEOComponent from "../../components/seo/SEOComponent";
+import seoData from "../../components/seo/seoData";
+
 import client from "../../client.js";
 import ResourcesCardSkeleton from "../../components/skeletonLoading/ResourcesCardSkeleton.jsx";
 
@@ -39,7 +41,9 @@ const ResourcesPage = () => {
   }, []);
   return (
     <PageView>
-      <SEOComponent
+      <SEOComponent page={seoData.resources} />
+
+      {/* <SEOComponent
         title=" Resources - Kiran Banstola "
         description="Sharing the files that will be helpful for you."
         meta={[
@@ -89,7 +93,7 @@ const ResourcesPage = () => {
             content: "Sharing the files that will be helpful for you.",
           },
         ]}
-      />
+      /> */}
 
       <section>
         <SectionTitle

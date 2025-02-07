@@ -48,13 +48,8 @@ const WorkExpereinceSection = () => {
       .catch(console.error);
   }, []);
   return (
-    <section>
-      <SectionTitle
-        title="Professional Experience"
-        description="During my work experience, I had the opportunity to work with small
-      and large groups of people, where I learnt many things from the bottom
-      up."
-      />
+    <section className="max-w-[620px] mx-auto flex flex-col gap-8 mt-20 text-center">
+      <SectionTitle title="Professional Experience" />
       {loading ? (
         <section className="flex flex-col gap-14">
           <div className="opacity-90">
