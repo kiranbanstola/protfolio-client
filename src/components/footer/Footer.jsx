@@ -99,7 +99,7 @@ const Footer = () => {
                 <div className="">
                   <img
                     src={item.image}
-                    alt={item.name}
+                    alt={item.id}
                     className="hover:scale-110 h-16 w-16 transition ease-in-out duration-[300ms]"
                   />
                 </div>

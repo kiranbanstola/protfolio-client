@@ -1,12 +1,15 @@
-import "./App.css";
+import { HelmetProvider } from "react-helmet-async";
 import Router from "./router/Router";
 import { ReactLenis } from "@studio-freight/react-lenis";
+import "./App.css";
 
 function App() {
   return (
-    <ReactLenis root>
-      <Router />{" "}
-    </ReactLenis>
+    <HelmetProvider>
+      <ReactLenis root>
+        <Router />
+      </ReactLenis>
+    </HelmetProvider>
   );
 }
 

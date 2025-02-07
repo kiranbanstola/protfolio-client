@@ -89,7 +89,6 @@ const ResourcesPage = () => {
             content: "Sharing the files that will be helpful for you.",
           },
         ]}
-        key="ui kits, figma, figma community, figma resources, iphone mockup, iphone 15 mockup, mobile login, mobile login flow, mobile login ui, website login, website login flow, website login ui, sticky notes, ui components, ui design, ui inspiration, ui resources, free ui kits, ui kit downloads, iphone mockup downloads, login flow downloads, sticky notes downloads, iphone screens, mobile screens, mobile ui, website ui, web ui, ui elements, icons, illustrations, mobile templates, web templates, templates, resources, downloads, community files, ui designer resources, product designer resources, design resources, figma libraries, figma widgets, design systems, style guides, wireframe kits, prototype kits, icon sets, presentation templates, brand kits, sticker sheets, design freebies, mobile app design, mobile design, mobile ui design, app design, ios design, android design, login, sign up, register, account, profile, forgot password, website design, web design, web ui design, homepage, about, contact, blog, sticky notes, notes, widgets, reminders, memos, sketch, adobe xd, invision, zeplin, avocode, abstract, interaction design, visual design, user interface, user experience, usability, simplicity, consistency"
       />
 
       <section>

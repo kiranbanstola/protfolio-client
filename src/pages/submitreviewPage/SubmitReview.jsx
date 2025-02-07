@@ -1,12 +1,12 @@
 import React, { useRef, useState } from "react";
 import PageView from "../../components/pageView/PageView";
 import SectionTitle from "../../components/ui/SectionTitle";
-import SEOComponent from "../../components/seo/SEOComponent";
 import emailjs from "@emailjs/browser";
 import Usertail from "../../assets/svg/imessage/User.svg";
 import Bottail from "../../assets/svg/imessage/Bot.svg";
 import profileimage from "../../assets/image/about/image.png";
 import { ArrowUp } from "@phosphor-icons/react";
+import SEOComponent from "../../components/seo/SEOComponent";
 
 const SubmitReview = () => {
   const form = useRef();
@@ -165,56 +165,6 @@ const SubmitReview = () => {
       <SEOComponent
         title="Submit Review - Kiran Banstola"
         description="To contact me, you can fill up the form and send or send me a message through LinkedIn."
-        meta={[
-          // Extra
-          {
-            name: "twitter:domain",
-            content: "kiranbanstola.com",
-          },
-          {
-            name: "og:type",
-            content: "website",
-          },
-          {
-            name: "twitter:card",
-            content: "summary_large_image",
-          },
-          {
-            name: "twitter:site",
-            content: "@kiranbanstola",
-          },
-
-          // URL
-          {
-            name: "og:url",
-            content: "https://www.kiranbanstola.com/contact",
-          },
-          {
-            name: "twitter:url",
-            content: "https://www.kiranbanstola.com/contact",
-          },
-          // Title
-          {
-            name: "og:title",
-            content: "Contact - bot Banstola",
-          },
-          {
-            name: "twitter:title",
-            content: "Contact - bot Banstola",
-          },
-          // Description
-          {
-            name: "og:description",
-            content:
-              "To contact me, you can fill up the form and send or send me a message through LinkedIn",
-          },
-          {
-            name: "twitter:description",
-            content:
-              "To contact me, you can fill up the form and send or send me a message through LinkedIn",
-          },
-        ]}
-        key="contact, get in touch, reach out, message, email, phone, social media, contact form, contact info, contact details, connect, availability, hire me, work together, collaboration, freelance inquiries, project inquiries, consulting, questions, support, location, address, ui/ux designer contact, product designer contact, web designer contact, app designer contact, kathmandu designer contact, nepal designer contact, pokhara designer contact, hire ui/ux designer, hire product designer, work with freelance designer, collaborate with designer, kiran, banstola, banstolakiran11@gmail.com, phone number, message box, send message, submit, privacy policy"
       />
       <SectionTitle
         title="Submit Review"
