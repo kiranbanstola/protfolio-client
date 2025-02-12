@@ -9,20 +9,6 @@ const SEOComponent = ({ page, url, image }) => {
     <Helmet>
       <title>{seo.title}</title>
       <meta name="description" content={seo.description} />
-
-      {/* Open Graph */}
-      <meta property="og:title" content={seo.title} />
-      <meta property="og:description" content={seo.description} />
-      <meta property="og:image" content={ogImageUrl} />
-      <meta property="og:url" content={url || siteUrl} />
-      <meta property="og:type" content="website" />
-
-      {/* Twitter */}
-      <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content={seo.title} />
-      <meta name="twitter:description" content={seo.description} />
-      <meta name="twitter:image" content={ogImageUrl} />
-      <meta name="twitter:site" content="@kiranbanstola" />
     </Helmet>
   );
 };
