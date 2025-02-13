@@ -31,8 +31,8 @@ const Pill = ({ text, color, invert = false }) => {
       textColorClasses = invert ? " bg-neutral-800 " : " text-neutral-800 ";
       break;
     default:
-      bgColorClasses = invert ? " text-neutral-900 " : " bg-primary-400 ";
-      textColorClasses = invert ? " bg-primary-400 " : " text-neutral-900 ";
+      bgColorClasses = invert ? " text-neutral-900 " : " bg-[#fefaa7] ";
+      textColorClasses = invert ? " bg-[#fefaa7] " : " text-neutral-900 ";
       break;
   }
 

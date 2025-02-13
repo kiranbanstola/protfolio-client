@@ -2,7 +2,7 @@ import React from "react";
 
 const FeaturedWork = ({ post }) => {
   return (
-    <section className="group flex flex-col justify-center items-center relative overflow-clip bg-[#F4F9FF] rounded-3xl md:rounded-[48px] shadow-sm mt-8 transition-all duration-300">
+    <section className="group flex flex-col justify-center items-center relative overflow-clip bg-neutral-50 rounded-3xl md:rounded-[48px] shadow-sm mt-8 transition-all duration-300">
       <div className="h-full w-full absolute bottom-0 mx-auto group-hover:imagehighlight z-0 "></div>
       <div className="w-full flex flex-col  items-start lg:flex-col gap-2 py-8 px-8 text-left z-50">
         {post.project.logoImage && (
