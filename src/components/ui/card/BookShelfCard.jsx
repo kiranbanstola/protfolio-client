@@ -1,5 +1,4 @@
 import React from "react";
-import Pill from "../Pill";
 import BookTemplate from "../BookCard/Booktemplate";
 
 const BookShelfCard = ({ bookshelf }) => {
@@ -9,7 +8,6 @@ const BookShelfCard = ({ bookshelf }) => {
       <div className="flex flex-col gap-2 text-center justify-center items-center ">
         <div className="heading-four  text-neutral-900">{bookshelf.name}</div>
         <div className="body-one text-neutral-600">{bookshelf.writer}</div>
-        <Pill invert="true" color="neutral" text={bookshelf.status} />
       </div>
     </div>
   );

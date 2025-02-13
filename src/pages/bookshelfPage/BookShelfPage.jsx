@@ -19,7 +19,6 @@ const BookShelfPage = () => {
           name,
           writer,
           link,
-          status,
             image{
               asset->{
                 _id,
