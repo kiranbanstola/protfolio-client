@@ -2,10 +2,9 @@ import PageView from "../../components/pageView/PageView";
 import BookShelfCard from "../../components/ui/card/BookShelfCard";
 import SectionTitle from "../../components/ui/SectionTitle";
 import SEOComponent from "../../components/seo/SEOComponent";
-import seoData from "../../components/seo/seoData";
 
 import { useEffect, useState } from "react";
-import ResourcesCardSkeleton from "../../components/skeletonLoading/ResourcesCardSkeleton";
+import FigmaKitSkeleton from "../../components/skeletonLoading/FigmaKitSkeleton";
 import client from "../../client";
 
 const BookShelfPage = () => {
@@ -37,7 +36,10 @@ const BookShelfPage = () => {
 
   return (
     <PageView>
-      <SEOComponent page={seoData.bookself} />
+      <SEOComponent
+        title="My Bookself"
+        description="Here are some of my favorite books I've read or have on my bookshelf and recommend reading."
+      />
 
       {/* <SEOComponent
         title="My BookSelf - Kiran Banstola"
@@ -98,9 +100,9 @@ const BookShelfPage = () => {
       />
       {loading ? (
         <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2   gap-6">
-          <ResourcesCardSkeleton />
-          <ResourcesCardSkeleton />
-          <ResourcesCardSkeleton />
+          <FigmaKitSkeleton />
+          <FigmaKitSkeleton />
+          <FigmaKitSkeleton />
         </section>
       ) : (
         <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-6">

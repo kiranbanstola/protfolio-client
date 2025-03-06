@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import client from "../../../client";
-import ResourcesCardSkeleton from "../../../components/skeletonLoading/ResourcesCardSkeleton";
-import ResourcesCard from "../../../components/ui/card/ResourcesCard";
+import FigmaKitSkeleton from "../../../components/skeletonLoading/FigmaKitSkeleton";
+import FigmaKit from "../../../components/ui/card/FigmaKit";
 import SectionTitle from "../../../components/ui/SectionTitle";
 import MyButton from "../../../components/ui/MyButton";
 import { useNavigate } from "react-router-dom";
@@ -47,9 +47,9 @@ const FeaturedResources = () => {
       />
       {loading ? (
         <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2   gap-6">
-          <ResourcesCardSkeleton />
-          <ResourcesCardSkeleton />
-          <ResourcesCardSkeleton />
+          <FigmaKitSkeleton />
+          <FigmaKitSkeleton />
+          <FigmaKitSkeleton />
         </section>
       ) : (
         <section className="w-full flex flex-col gap-12">
@@ -62,18 +62,19 @@ const FeaturedResources = () => {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  <ResourcesCard resources={resources} imgalt="your-alt-text" />
+                  <FigmaKit resources={resources} imgalt="your-alt-text" />
                 </a>
               ))}
           </div>
-          <MyButton
-            className="text-center flex w-fit items-center mx-auto gap-8"
-            type="primarybutton"
-            onClick={() => navigate("/resources")}
-            icon={<ArrowRight />}
-          >
-            More resources
-          </MyButton>
+          <div className="w-full flex flex-wrap md:flex-row mt-8 justify-center  gap-4">
+            <MyButton
+              type="primarybutton"
+              onClick={() => navigate("/resources")}
+              icon={<ArrowRight />}
+            >
+              More resources
+            </MyButton>
+          </div>
         </section>
       )}
     </section>

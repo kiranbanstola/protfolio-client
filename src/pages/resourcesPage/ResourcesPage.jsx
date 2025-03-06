@@ -1,14 +1,13 @@
 import { useEffect, useState } from "react";
 import PageView from "../../components/pageView/PageView";
 // import Buymecoffee from "../../components/ui/Buymecoffee";
-import ResourcesCard from "../../components/ui/card/ResourcesCard";
+import FigmaKit from "../../components/ui/card/FigmaKit";
 
 import SectionTitle from "../../components/ui/SectionTitle";
 import SEOComponent from "../../components/seo/SEOComponent";
-import seoData from "../../components/seo/seoData";
 
 import client from "../../client.js";
-import ResourcesCardSkeleton from "../../components/skeletonLoading/ResourcesCardSkeleton.jsx";
+import FigmaKitSkeleton from "../../components/skeletonLoading/FigmaKitSkeleton.jsx";
 
 const ResourcesPage = () => {
   const [allresources, setallresources] = useState([]);
@@ -41,7 +40,10 @@ const ResourcesPage = () => {
   }, []);
   return (
     <PageView>
-      <SEOComponent page={seoData.resources} />
+      <SEOComponent
+        title="Resources - Kiran Banstola"
+        description="I made some useful UI Kits for designers of all levels that helps you speed up and spice up your designs."
+      />
 
       {/* <SEOComponent
         title=" Resources - Kiran Banstola "
@@ -98,13 +100,13 @@ const ResourcesPage = () => {
       <section>
         <SectionTitle
           title="Resources Helpful for you"
-          description="Sharing the files that will be helpful for you."
+          description="Some useful UI Kits for designers of all levels that helps you speed up and spice up your designs."
         />
         {loading ? (
           <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2   gap-6">
-            <ResourcesCardSkeleton />
-            <ResourcesCardSkeleton />
-            <ResourcesCardSkeleton />
+            <FigmaKitSkeleton />
+            <FigmaKitSkeleton />
+            <FigmaKitSkeleton />
           </section>
         ) : (
           <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 place-content-stretch gap-6">
@@ -116,7 +118,7 @@ const ResourcesPage = () => {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  <ResourcesCard resources={resources} imgalt="your-alt-text" />
+                  <FigmaKit resources={resources} imgalt="your-alt-text" />
                 </a>
               ))}
           </section>

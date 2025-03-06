@@ -93,64 +93,6 @@ const CaseStudyDetails = () => {
       <SEOComponent
         title={casestudyDetails.project.title}
         description={casestudyDetails.projectintro.overview}
-        meta={[
-          // Extra
-          {
-            name: "twitter:domain",
-            content: "kiranbanstola.com",
-          },
-          {
-            name: "og:type",
-            content: "website",
-          },
-          {
-            name: "twitter:card",
-            content: "summary_large_image",
-          },
-          {
-            name: "twitter:site",
-            content: "@kiranbanstola",
-          },
-
-          // URL
-          {
-            name: "og:url",
-            content: "https://www.kiranbanstola.com/works" + slug,
-          },
-          {
-            name: "twitter:url",
-            content: "https://www.kiranbanstola.com/works" + slug,
-          },
-          // Title
-          {
-            name: "og:title",
-            content: casestudyDetails.project.title,
-          },
-          {
-            name: "twitter:title",
-            content: casestudyDetails.project.title,
-          },
-          // Description
-          {
-            name: "og:description",
-            content: casestudyDetails.projectintro.overview,
-          },
-          {
-            name: "twitter:description",
-            content: casestudyDetails.projectintro.overview,
-          },
-
-          // Image
-          {
-            name: "og:image",
-            content: casestudyDetails.project.mainImage.asset.url,
-          },
-          {
-            name: "twitter:image",
-            content: casestudyDetails.project.mainImage.asset.url,
-          },
-        ]}
-        key={casestudyDetails.keywords}
       />
 
       <section className="  mt-20">

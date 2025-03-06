@@ -2,12 +2,14 @@ import PageView from "../../components/pageView/PageView";
 import AboutMeSection from "./section/AboutMeSection";
 // import WorkExpereinceSection from "./section/WorkExperienceSection";
 import SEOComponent from "../../components/seo/SEOComponent";
-import seoData from "../../components/seo/seoData";
 
 const AboutMePage = () => {
   return (
     <PageView>
-      <SEOComponent page={seoData.about} />
+      <SEOComponent
+        title="About - Kiran Banstola"
+        description="Kiran is a self-taught Product Designer who blends creativity & strategy to craft memorable digital experience across diverse platforms & transforms ideas from 0 → 1 with precision and innovation."
+      />
 
       <AboutMeSection />
       {/* <WorkExpereinceSection /> */}

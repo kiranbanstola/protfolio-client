@@ -40,7 +40,7 @@ const WebsiteShowcase = () => {
 
           gsap.fromTo(
             img,
-            { scale: 0.6, rotate: 0 },
+            { scale: 0.4, rotate: 0 },
             {
               scale: 1.1,
               rotate: rotation,
@@ -69,7 +69,7 @@ const WebsiteShowcase = () => {
             ref={(el) => (imgRefs.current[index] = el)}
             src={showcase.image.asset.url}
             alt={showcase.showcasename}
-            className="flex md:max-w-[860px] w-[full] sticky rounded-3xl p-2 mb-60 bg-neutral-50 border-2 border-neutral-200 items-center justify-center drop-shadow-2xl"
+            className="flex md:max-w-[1140px] w-[full] sticky rounded-3xl p-2 mb-60 bg-neutral-50 border-2 border-neutral-200 items-center justify-center drop-shadow-2xl"
             style={{
               top: `${120 + index}px`,
               zIndex: allShowcase.length + index,

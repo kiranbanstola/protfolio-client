@@ -26,7 +26,7 @@ const MyButton = ({
   link,
   text,
   children,
-  className = "flex gap-2 justify-center  items-center flex-nowrap whitespace-nowrap ",
+  className = "flex gap-2 justify-center  items-center flex-nowrap whitespace-nowrap  transition ease-in-out duration-[300ms] hover:scale-105  ",
   ...others
 }) => {
   const navigate = useNavigate();

@@ -1,6 +1,6 @@
 // dropdownItems.js
 import {
-  ChatCircleDots,
+  ChatsCircle,
   FigmaLogo,
   LinkedinLogo,
   ReadCvLogo,
@@ -26,10 +26,8 @@ const dropdownItems = [
     openInNewTab: true,
   },
   {
-    icon: <ChatCircleDots size={24} weight="bold" />,
+    icon: <ChatsCircle size={24} weight="bold" />,
     name: "Contact",
-    link: "/contact",
-    openInNewTab: false, // Links that should not open in a new tab
   },
 ];
 

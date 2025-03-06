@@ -1,10 +1,9 @@
 import profile from "../../../assets/image/about/aboutimage.png";
 import blacktech from "../../../assets/image/about/blacktechimage.png";
-import yetilabs from "../../../assets/image/about/yetlilabs.png";
+import enirman from "../../../assets/image/about/enirman.png";
 import presentation from "../../../assets/image/about/presentation.png";
-import MyButton from "../../../components/ui/MyButton";
-import LinkedinIcon from "../../../assets/svg/LinkedinIcon.svg";
-import { Chats, FilePdf } from "@phosphor-icons/react";
+import techparva from "../../../assets/image/about/techparva.png";
+import designtalk from "../../../assets/image/about/designtalk.png";
 
 const AboutMeSection = () => {
   return (
@@ -52,12 +51,12 @@ const AboutMeSection = () => {
           loading="lazy"
           className=" drop-shadow-2xl "
         />
-        {/* <p>
+        <p>
           I didn't have a Portfolio till 2022 (I mean a proper website to
           showcase my works, Coming Soon Page for three months). Then my friend
           encouraged me to have the portfolio and made the landing page for me
           (Landing page with the portrait and a cool effect).
-        </p> */}
+        </p>
         <p>
           After looking for a bunch of websites, I started to code myself (not
           professionally, but yeah). Still trying my best to connect with the
@@ -80,27 +79,43 @@ const AboutMeSection = () => {
             products that have made an impact on users).
           </span>{" "}
           I have worked on B2B and B2C products, from changing the content to
-          designing large-scale SAAS applications with a proper Design System.
-        </p>
-        <p>
-          During this time, I have been a team player with Developer,
-          Stakeholder, and Project Owner.
+          designing large-scale SAAS applications with a proper Design
+          Guideline.
         </p>
         <img
-          src={yetilabs}
+          src={enirman}
           alt="kiran thumbnail"
           loading="lazy"
           className=" drop-shadow-2xl "
         />
         <p>
+          During this time,{" "}
+          <span className="texthighlight">
+            I have been a team player with Developer, Stakeholder, and Project
+            Owner.
+          </span>
+        </p>
+        <p>
           After realizing the potential for personal growth, I decided that
           working for a product-based company would allow me to make a
           meaningful impact and explore various design possibilities.
         </p>
+        <img
+          src={techparva}
+          alt="techparva thumbnail"
+          loading="lazy"
+          className=" drop-shadow-2xl "
+        />
         <p>
           Currently, I am working remotely as a Product Designer for a
           Australian-Based company on an Property Management System.
         </p>
+        <img
+          src={designtalk}
+          alt="designtalk thumbnail"
+          loading="lazy"
+          className=" drop-shadow-2xl "
+        />
         <p>
           I am active on LinkedIn. You can connect with me for more updates and
           also if you need help regarding Interface Design, 👋 let's connect!
@@ -118,28 +133,6 @@ const AboutMeSection = () => {
           hit me on Instagram or any other social media with the username
           @bishaller. And thanks for being here.
         </p> */}
-      </div>
-      <div className="flex flex-row mt-8 gap-4 w-full justify-center">
-        <MyButton
-          className="px-2 py-2"
-          type="secondarybutton"
-          link="https://www.linkedin.com/in/kiranbanstola/"
-        >
-          <img src={LinkedinIcon} className="w-9" alt="" />
-        </MyButton>
-
-        <MyButton
-          type="secondarybutton"
-          text="Look Resume"
-          link="https://drive.google.com/file/d/1gl8U04fCfqpWICN4OPQug2PO-X4FsuI4/view?usp=sharing"
-          icon={<FilePdf size={24} />}
-        />
-        <MyButton
-          type="primarybutton"
-          text="Get in Touch"
-          link="/contact"
-          icon={<Chats size={24} />}
-        />
       </div>
     </section>
   );

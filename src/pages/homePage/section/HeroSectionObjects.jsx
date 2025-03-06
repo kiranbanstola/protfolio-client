@@ -72,14 +72,14 @@ const HeroSectionObjects = ({ alt }) => {
       >
         {/* Left Mask */}
         <div
-          className={`absolute top-0 left-0 w-1/2 h-full bg-white z-50 ${
+          className={`absolute top-0 left-0 w-1/2 h-full bg-[#fefaf9] z-40 ${
             animationTriggered ? "animate-slide-left" : ""
           }`}
         ></div>
 
         {/* Right Mask */}
         <div
-          className={`absolute top-0 right-0 w-1/2 h-full bg-white z-50 ${
+          className={`absolute top-0 right-0 w-1/2 h-full bg-[#fefaf9] z-40 ${
             animationTriggered ? "animate-slide-right" : ""
           }`}
         ></div>
@@ -87,7 +87,7 @@ const HeroSectionObjects = ({ alt }) => {
         {/* Image */}
         <img
           src={Image}
-          className="h-80 sm:h-[400px] md:h-[560px] lg:h-[620px] drop-shadow-2xl opacity-25"
+          className="h-80 sm:h-[400px] md:h-[560px] lg:h-[620px] xl:h-[720px]  drop-shadow-2xl opacity-25"
           style={ImageTop} // Scroll effect applied here
           alt={alt || "Portfolio Hero Section"}
         />

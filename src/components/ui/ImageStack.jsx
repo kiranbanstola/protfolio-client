@@ -10,28 +10,65 @@ const ImageCardStack = ({ images }) => {
   useEffect(() => {
     const element = stackRef.current;
 
-    if (element) {
-      // Define GSAP animation with ScrollTrigger
-      gsap.fromTo(
-        ".card",
-        { scale: 0 }, // Initial state
-        {
-          scale: 1, // Final state
-          stagger: 0.06,
-          ease: "elastic.out(0.8, 0.6)",
-          duration: 1,
-          scrollTrigger: {
-            trigger: element,
-            // markers: true,
-            start: "top 95%", // Start animation when top of the element reaches 95% of the viewport
-            end: "top 75%", // Reverse animation when top reaches 75% of the viewport
-            scrub: true, // Smooth scrolling effect
-            toggleActions: "play reverse play reverse", // Play on scroll down, reverse on scroll up
-          },
-        }
+    // Scroll animation for card stack
+    gsap.fromTo(
+      ".card",
+      { scale: 0 },
+      {
+        scale: 1,
+        stagger: 0.06,
+        ease: "elastic.out(0.8, 0.6)",
+        duration: 1,
+        scrollTrigger: {
+          trigger: element,
+          start: "top 100%",
+          end: "top 65%",
+          scrub: true,
+          toggleActions: "play reverse play reverse",
+        },
+      }
+    );
+
+    // Hover animation for cards
+    const cards = gsap.utils.toArray(".card");
+    cards.forEach((card) => {
+      card.addEventListener("mouseenter", () =>
+        gsap.to(card, {
+          scale: 1.1,
+          boxShadow: "0px 10px 20px rgba(0, 0, 0, 0.2)",
+          duration: 0.3,
+          ease: "power3.out",
+        })
       );
-    }
+
+      card.addEventListener("mouseleave", () =>
+        gsap.to(card, {
+          scale: 1,
+          boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.1)",
+          duration: 0.3,
+          ease: "power3.in",
+        })
+      );
+    });
+
+    // Cleanup event listeners on unmount
+    return () => {
+      cards.forEach((card) => {
+        card.removeEventListener("mouseenter", () => {});
+        card.removeEventListener("mouseleave", () => {});
+      });
+    };
   }, []);
+
+  // Predefined transforms for each card position
+  const positions = [
+    "rotate-[10deg] md:translate-x-[-320px] translate-y-[-480px] translate-x-[-100px]",
+    "rotate-[-5deg] md:translate-x-[-320px] translate-y-[0px] translate-x-[-100px]",
+    "rotate-[-3deg] md:translate-x-[0px] translate-y-[-480px] translate-x-0",
+    "rotate-[10deg] md:translate-x-[0px] translate-y-[0px] translate-x-0",
+    "rotate-[10deg] md:translate-x-[320px] translate-y-[-480px] translate-x-[100px]",
+    "rotate-[-3deg] md:translate-x-[320px] translate-y-[0px] translate-x-[100px]",
+  ];
 
   return (
     <div
@@ -41,41 +78,12 @@ const ImageCardStack = ({ images }) => {
       {images.map((src, index) => (
         <div
           key={index}
-          className={`card max-w-40 md:max-w-80 aspect-square border-8 border-white rounded-3xl shadow-lg overflow-hidden hover:z-50 
-            ${
-              index === 0
-                ? "absolute rotate-[10deg] md:translate-x-[-320px] translate-y-[-480px] translate-x-[-100px] "
-                : index === 1
-                ? "absolute rotate-[-5deg] md:translate-x-[-320px] translate-y-[0px]   translate-x-[-100px] "
-                : index === 2
-                ? "absolute rotate-[-3deg] md:translate-x-[0px] translate-y-[-480px]  translate-x-0  "
-                : index === 3
-                ? "absolute rotate-[10deg] md:translate-x-[0px] translate-y-[0px] translate-x-0  "
-                : index === 4
-                ? "absolute rotate-[10deg] md:translate-x-[320px] translate-y-[-480px] translate-x-[100px]  "
-                : "absolute rotate-[-3deg] md:translate-x-[320px] translate-y-[0px] translate-x-[100px]  "
-            }`}
-          onMouseEnter={(e) => {
-            gsap.to(e.currentTarget, {
-              scale: 1.1, // Scale up on hover
-              boxShadow: "0px 10px 20px rgba(0, 0, 0, 0.2)", // Add shadow
-              duration: 0.3,
-              ease: "power3.out",
-            });
-          }}
-          onMouseLeave={(e) => {
-            gsap.to(e.currentTarget, {
-              scale: 1, // Reset scale on hover out
-              boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.1)", // Reset shadow
-              duration: 0.3,
-              ease: "power3.in",
-            });
-          }}
+          className={`card max-w-40 md:max-w-80 aspect-square border-8 border-white rounded-[40px] shadow-lg overflow-hidden hover:z-50 absolute ${positions[index]}`}
         >
           <img
             src={src}
             alt={`Card ${index + 1}`}
-            className="w-full h-full object-cover  "
+            className="w-full h-full object-cover"
           />
         </div>
       ))}

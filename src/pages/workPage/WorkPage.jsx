@@ -6,7 +6,6 @@ import SectionTitle from "../../components/ui/SectionTitle";
 import CaseStudyCardSkeleton from "../../components/skeletonLoading/CaseStudyCardSkeleton.jsx";
 import WorkCard from "../../components/ui/card/WorkCard.jsx";
 import SEOComponent from "../../components/seo/SEOComponent.jsx";
-import seoData from "../../components/seo/seoData";
 
 const WorkPage = () => {
   const [allposts, setallposts] = useState([]);
@@ -52,7 +51,10 @@ const WorkPage = () => {
 
   return (
     <PageView>
-      <SEOComponent page={seoData.work} />
+      <SEOComponent
+        title="Design by Kiran Banstola"
+        description="During my work experience, I had the opportunity to work with small and large groups of people, where I learnt many things from the bottom up."
+      />
 
       {/* <SEOComponent
         title=" Works - Kiran Banstola "

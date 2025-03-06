@@ -93,45 +93,29 @@
   /*Button*/
   .primary-btn {
     @apply px-6 py-3 h-fit border-2 button-text rounded-full
-    transition ease-in-out duration-[300ms]
     text-neutral-25 bg-neutral-800 hover:bg-neutral-700
       shadow-[0px_3px_2px_0px_#000,0px_1px_0px_3px_rgba(0,0,0,0.8)]
-      border-l-2 border-r-2 border-t-2 border-neutral-500/70
-      hover:scale-105;
+      border-l-2 border-r-2 border-t-2 border-neutral-500/70;
   }
 
   .secondary-btn {
     @apply px-6 py-3 h-fit border-2 rounded-full button-text
-    transition ease-in-out duration-[300ms]
     text-neutral-900  bg-gradient-to-b from-white to-neutral-50 hover:bg-neutral-100
       shadow-[0px_3px_2px_0px_#e3e3e3,0px_1px_0px_3px_rgba(250,250,250,0.8)]
-      border-l-2 border-r-2 border-t-2 border-neutral-200/70
-      hover:scale-105;
+      border-l-2 border-r-2 border-t-2 border-neutral-200/70;
   }
 
-  /* Nav Bar */
-  .header-bg {
-    @apply flex p-2  bg-white/[.32] rounded-full backdrop-blur-[16px];
-  }
-
-  .header-bg-square {
-    @apply flex items-center  justify-center h-16 w-16 bg-white/[.32] rounded-full backdrop-blur-[16px];
-  }
   .header-active {
-    @apply body-one  pt-2.5 pb-1.5 px-5 rounded-full
-    active-property;
+    @apply body-one  py-2 px-5 rounded-full bg-neutral-200 text-neutral-800;
   }
 
   .header-inactive {
-    @apply body-one pt-2.5 pb-1.5 px-5 rounded-full text-neutral-900
+    @apply body-one py-2 px-5 rounded-full text-neutral-600
     hover:hover-property;
   }
-  .active-property {
-    @apply bg-base-white text-neutral-900 border-l-2 border-r-2 border-t-2 border-neutral-200/70
-     shadow-[0px_3px_2px_0px_#e3e3e3,0px_1px_0px_3px_rgba(250,250,250,0.8)];
-  }
+
   .hover-property {
-    @apply bg-primary-200 text-neutral-900 transition ease-in-out duration-[300ms];
+    @apply bg-neutral-100 text-neutral-900 transition ease-in-out duration-[300ms];
   }
 
   /*Casestudy text css*/
@@ -179,7 +163,7 @@
   }
 
   .texthighlight {
-    @apply inline break-normal bg-gradient-to-r from-[#fefaa7] to-transparent bg-[length:200%_100%] bg-[position:0_0];
+    @apply inline font-serif text-neutral-950 break-normal bg-gradient-to-r from-[#fefaa7] to-transparent bg-[length:200%_100%] bg-[position:0_0];
   }
 
   .imagehighlight {

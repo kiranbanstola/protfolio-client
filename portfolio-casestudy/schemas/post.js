@@ -139,6 +139,7 @@ export default defineType({
                 {title: 'Sub Heading', value: 'sectionsubheading'},
                 {title: 'Tagline', value: 'sectiontagline'},
                 {title: 'Body', value: 'sectionbody'},
+                {title: 'Highlight', value: 'texthighlight'},
                 {title: 'Img Caption', value: 'imagecaption'},
               ],
               components: {
@@ -197,6 +198,7 @@ export default defineType({
                 {title: 'Sub Heading', value: 'sectionsubheading'},
                 {title: 'Tagline', value: 'sectiontagline'},
                 {title: 'Body', value: 'sectionbody'},
+                {title: 'Highlight', value: 'texthighlight'},
                 {title: 'Img Caption', value: 'imagecaption'},
               ],
               components: {

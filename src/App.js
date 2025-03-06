@@ -1,14 +1,14 @@
 import { HelmetProvider } from "react-helmet-async";
 import Router from "./router/Router";
-import { ReactLenis } from "@studio-freight/react-lenis";
+// import { ReactLenis } from "@studio-freight/react-lenis";
 import "./App.css";
 
 function App() {
   return (
     <HelmetProvider>
-      <ReactLenis root>
-        <Router />
-      </ReactLenis>
+      {/* <ReactLenis root options={{ nestedGestures: true }}> */}
+      <Router />
+      {/* </ReactLenis> */}
     </HelmetProvider>
   );
 }

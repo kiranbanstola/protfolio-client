@@ -21,6 +21,9 @@ const CustomPortableText = ({ value }) => {
       sectionbody: ({ children }) => {
         return <span className="sectionbody">{children}</span>;
       },
+      texthighlight: ({ children }) => {
+        return <span className="texthighlight">{children}</span>;
+      },
       imagecaption: ({ children }) => {
         return <span className="imagecaption">{children}</span>;
       },
