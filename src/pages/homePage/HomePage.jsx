@@ -22,11 +22,11 @@ const HomePage = () => {
 
       <HeroSection />
       <PageView>
-        <IntroSection />
+        {/* <IntroSection /> */}
         <FeaturedProjectsSection />
         <ReviewSection />
         <ExploreSection />
-        <FeaturedResources />
+        {/* <FeaturedResources /> */}
         {/* <WorkBrand /> */}
         {/* <MyProcess /> */}
         {/* <WebsiteShowcase /> */}

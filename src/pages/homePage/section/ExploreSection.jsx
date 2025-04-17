@@ -12,7 +12,7 @@ const ExploreSection = () => {
   const images = [image1, image3, image4, image5, image6, image7];
   return (
     <section className=" flex flex-col items-center justify-center  my-96 gap-40">
-      <SectionTitle title="There's more to life than Designing." />
+      <SectionTitle title="There's more to life than just Design." />
       <ImageCardStack images={images} />
     </section>
   );

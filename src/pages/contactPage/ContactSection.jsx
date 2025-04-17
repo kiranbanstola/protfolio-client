@@ -102,10 +102,10 @@ const ContactSection = () => {
 
   return (
     <div
-      className="flex flex-col justify-center items-center"
+      className="flex flex-col w-full justify-center items-center"
       onKeyDown={handleKeyDown}
     >
-      <div className="bg-white/80 backdrop-blur-3xl rounded-[32px] shadow-lg w-[860px] p-6">
+      <div className="bg-white/80 backdrop-blur-3xl rounded-[32px] shadow-lg w-full max-w-4xl p-6">
         {submitted ? (
           <div className="text-center p-6">
             <h2 className="text-xl font-semibold">
@@ -140,13 +140,13 @@ const ContactSection = () => {
                 placeholder="Your Name"
               />
             </div>
-            <div className="flex flex-row gap-4 items-center">
+            <div className="flex md:flex-row flex-col gap-4 items-center">
               {/* Budget input fields */}
-              <div className="relative">
+              <div className="relative w-full">
                 <div
                   ref={budgetButtonRef}
                   tabIndex="0"
-                  className="flex justify-between items-center w-64 px-3 py-3 border  border-neutral-400 rounded-2xl group-hover:border-neutral-400 focus-within:border-neutral-600"
+                  className="flex justify-between items-center w-full md:w-64 px-3 py-3 border  border-neutral-400 rounded-2xl group-hover:border-neutral-400 focus-within:border-neutral-600"
                   onClick={toggleBudgetDropdown}
                 >
                   <span className="text-neutral-500 flex items-center">
@@ -212,7 +212,7 @@ const ContactSection = () => {
       </div>
 
       {/* Optional: Add a footer with instructions */}
-      <div className="border-t border-neutral-200 p-4 bg-neutral-300 w-full max-w-3xl rounded-b-3xl">
+      <div className="border-t border-neutral-200 p-4 bg-neutral-300 w-[80%] max-w-2xl rounded-b-3xl">
         <div className="text-xs text-gray-800">
           Press{" "}
           <kbd className="mx-0.5 px-2 py-0.5  bg-neutral-400 rounded">

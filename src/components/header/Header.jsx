@@ -8,21 +8,7 @@ import { List } from "@phosphor-icons/react";
 import GradBlur from "./GradBlur";
 import dropdownItems from "./dropdownItems"; // Import the social icons data
 import ContactSection from "../../pages/contactPage/ContactSection";
-
-// Simple tooltip component
-const Tooltip = ({ children, text }) => {
-  return (
-    <div className="relative group">
-      {children}
-      <div className="absolute bottom-full mb-2 left-1/2 transform -translate-x-1/2 invisible group-hover:visible transition-opacity duration-200 opacity-0 group-hover:opacity-100">
-        <div className="bg-neutral-800 text-white text-body-one rounded-full px-4 py-2 whitespace-nowrap">
-          {text}
-          <div className="absolute top-full left-1/2 transform -translate-x-1/2 border-4 border-transparent border-t-neutral-800"></div>
-        </div>
-      </div>
-    </div>
-  );
-};
+import ToolTip from "../../components/ToolTip";
 
 const Header = () => {
   const { pathname } = useLocation();
@@ -146,7 +132,7 @@ const Header = () => {
           }}
         />
         {/* Social media icons with tooltips */}
-        <div className="flex">
+        <div className="flex ">
           {dropdownItems.map((item, idx) => (
             <div
               key={idx}
@@ -160,7 +146,7 @@ const Header = () => {
                 ),
               }}
             >
-              <Tooltip text={item.name}>
+              <ToolTip text={item.name} img={item.img} alt={item.name}>
                 {item.openInNewTab ? (
                   <span className="flex w-fit">
                     <a
@@ -203,7 +189,7 @@ const Header = () => {
                     </Drawer.Portal>
                   </Drawer.Root>
                 )}
-              </Tooltip>
+              </ToolTip>
             </div>
           ))}
         </div>
