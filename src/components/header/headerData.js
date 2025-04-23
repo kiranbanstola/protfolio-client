@@ -4,17 +4,16 @@ const headerData = [
     title: "Home",
     link: "/",
   },
-
   {
     id: 2,
-    title: "About",
-    link: "/about",
+    title: "Works",
+    link: "/works",
   },
 
   {
     id: 3,
-    title: "Works",
-    link: "/works",
+    title: "About",
+    link: "/about",
   },
 
   {

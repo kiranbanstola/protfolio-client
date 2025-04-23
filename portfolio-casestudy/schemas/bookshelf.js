@@ -22,11 +22,11 @@ export default defineType({
       type: 'string',
     },
 
-    {
-      name: 'status',
-      title: 'Status Label',
-      type: 'string',
-    },
+    // {
+    //   name: 'status',
+    //   title: 'Status Label',
+    //   type: 'string',
+    // },
 
     {
       name: 'image',

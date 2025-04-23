@@ -23,7 +23,7 @@ const FeaturedWork = ({ post }) => {
         <img
           src={post.project.featuredImage.asset.url}
           alt=""
-          className="w-full aspect-[16/9] object-scale-down transition-transform duration-300 group-hover:scale-105"
+          className="w-full aspect-[16/9] object-scale-down transition-transform duration-300 group-hover:scale-105 "
         />
       )}
     </section>

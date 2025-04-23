@@ -171,6 +171,14 @@
   }
 }
 
+.hide-review-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.hide-review-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 @keyframes revealBottom {
   0% {
     opacity: 0;
