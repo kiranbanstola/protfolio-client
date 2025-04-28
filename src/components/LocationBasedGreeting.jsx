@@ -29,7 +29,9 @@ const TimeBasedGreeting = () => {
     return () => clearInterval(intervalId);
   }, []);
 
-  return <div className="font-serif body-one">{greeting}</div>;
+  return (
+    <div className="font-serif heading-two text-nowrap">{greeting} Myself </div>
+  );
 };
 
 export default TimeBasedGreeting;

@@ -1,14 +1,13 @@
 import PageView from "../../components/pageView/PageView";
-import BookShelfCard from "../../components/ui/card/BookShelfCard";
 import SectionTitle from "../../components/ui/SectionTitle";
 import SEOComponent from "../../components/seo/SEOComponent";
-
 import { useEffect, useState } from "react";
 import FigmaKitSkeleton from "../../components/skeletonLoading/FigmaKitSkeleton";
 import client from "../../client";
+import BookTemplate from "../../components/ui/BookCard/Booktemplate";
 
 const BookShelfPage = () => {
-  const [allbookshelf, setallbookshelf] = useState([]);
+  const [allbook, setallbook] = useState([]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
@@ -16,7 +15,6 @@ const BookShelfPage = () => {
       .fetch(
         `*[_type == "bookshelf"]{
           name,
-          writer,
           link,
             image{
               asset->{
@@ -28,7 +26,7 @@ const BookShelfPage = () => {
       )
       .then((data) => {
         // console.log(data);
-        setallbookshelf(data);
+        setallbook(data);
         setLoading(false);
       })
       .catch(console.error);
@@ -57,15 +55,17 @@ const BookShelfPage = () => {
           className="grid grid-rows xl:grid-cols-6 lg:grid-cols-5
          md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-10"
         >
-          {allbookshelf &&
-            allbookshelf.map((bookshelf) => (
+          {allbook &&
+            allbook.map((bookshelf) => (
               <a
                 key={bookshelf.name}
                 href={bookshelf.link}
                 target="_blank"
                 rel="noreferrer"
               >
-                <BookShelfCard bookshelf={bookshelf} imgalt="your-alt-text" />
+                <BookTemplate
+                  coverimage={bookshelf.image.asset.url}
+                ></BookTemplate>
               </a>
             ))}
         </section>

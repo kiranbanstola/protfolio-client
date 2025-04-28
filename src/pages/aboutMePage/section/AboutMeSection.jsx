@@ -7,7 +7,7 @@ import designtalk from "../../../assets/image/about/designtalk.png";
 
 const AboutMeSection = () => {
   return (
-    <section className="max-w-[620px] mx-auto flex flex-col gap-8 mt-20 text-center">
+    <section className="max-w-[620px] mx-auto flex flex-col gap-8 mt-20 text-center ">
       <p className=" display-one">Hey!👋</p>
       <p className="text-4xl font-reboundsemibold  ">
         It’s nice to meet you — I’m Kiran.

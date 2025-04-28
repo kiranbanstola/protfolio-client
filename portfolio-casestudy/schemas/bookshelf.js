@@ -10,23 +10,12 @@ export default defineType({
       title: 'Book Name',
       type: 'string',
     },
-    {
-      name: 'writer',
-      title: 'Writer Name',
-      type: 'string',
-    },
 
     {
       name: 'link',
       title: 'Book Link',
-      type: 'string',
+      type: 'url',
     },
-
-    // {
-    //   name: 'status',
-    //   title: 'Status Label',
-    //   type: 'string',
-    // },
 
     {
       name: 'image',

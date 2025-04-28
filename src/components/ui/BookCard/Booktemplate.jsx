@@ -48,7 +48,13 @@ const BookTemplate = ({ coverimage }) => {
           <div className="light h-full"></div>
         </div>
         <div className="card-fg absolute backdrop-blur-[48px] items-end text-white origin-top-left transition duration-300 rounded-r-[12px] overflow-hidden z-20">
-          <img ref={imageRef} src={coverimage} alt="" className="w-[200px] " />
+          <img
+            ref={imageRef}
+            src={coverimage}
+            alt=""
+            className="w-[200px]"
+            loading="lazy"
+          />
         </div>
       </div>
     </div>

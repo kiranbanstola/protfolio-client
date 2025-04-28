@@ -59,7 +59,8 @@ export const theme = {
       },
     },
     fontFamily: {
-      serif: ["Ivory-Light", "serif"],
+      // serif: ["Ivory-Light", "serif"],
+      serif: ["PerfectlyNineties-Regular", "serif"],
       sans: ["Rebound-Semibold", "sans-serif"],
     },
   },

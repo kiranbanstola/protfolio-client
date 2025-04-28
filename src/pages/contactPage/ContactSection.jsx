@@ -3,7 +3,6 @@ import emailjs from "@emailjs/browser";
 import {
   At,
   PaperPlaneTilt,
-  User,
   CaretDown,
   CaretUp,
   CurrencyDollar,
@@ -28,7 +27,7 @@ const ContactSection = () => {
   const [isBudgetDropdownOpen, setIsBudgetDropdownOpen] = useState(false);
 
   const budgetOptions = [
-    "USD $2,000-$5,000",
+    "USD $1,000-$5,000",
     "USD $5,000-$10,000",
     "USD $10,000+",
   ];
@@ -115,34 +114,38 @@ const ContactSection = () => {
           </div>
         ) : (
           <form onSubmit={sendEmail} className="space-y-4">
-            <TimeBasedGreeting />{" "}
+            {/* Greeting and Name input */}
+            <div className="flex items-center gap-2 ">
+              <TimeBasedGreeting />
+              <span className="flex w-full ">
+                {" "}
+                <input
+                  ref={nameInputRef}
+                  type="text"
+                  name="name"
+                  value={formData.name}
+                  onChange={handleChange}
+                  className=" font-serif heading-two text-nowrap bg-transparent focus:outline-none w-full group "
+                  placeholder="Your Name"
+                />
+              </span>
+            </div>
+            {/* Message */}
             <div className="relative w-full">
               <textarea
                 ref={textareaRef}
                 name="message"
                 value={formData.message}
                 onChange={handleChange}
-                rows={6}
+                rows={4}
                 className="w-full bg-inherit rounded-lg focus:outline-none resize-none tagline font-serif"
                 placeholder="Type your message here..."
               />
             </div>
-            {/* Name input fields */}
-            <div className="flex w-full items-center px-3 py-3 border border-neutral-400 rounded-2xl group-hover:border-neutral-400 focus-within:border-blue-600 focus-within:border-2">
-              <User size={24} className="text-neutral-600" />
-              <input
-                ref={nameInputRef}
-                type="text"
-                name="name"
-                value={formData.name}
-                onChange={handleChange}
-                className="ml-2 bg-transparent focus:outline-none w-full group "
-                placeholder="Your Name"
-              />
-            </div>
+            {/* Budget and Email */}
             <div className="flex md:flex-row flex-col gap-4 items-center">
               {/* Budget input fields */}
-              <div className="relative w-full">
+              <div className="relative w-fit">
                 <div
                   ref={budgetButtonRef}
                   tabIndex="0"

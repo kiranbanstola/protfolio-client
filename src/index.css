@@ -10,6 +10,11 @@
 }
 
 @font-face {
+  font-family: "PerfectlyNineties-Regular";
+  src: url("/public/font/PerfectlyNineties/PerfectlyNineties-Regular.otf");
+}
+
+@font-face {
   font-family: "Rebound-Semibold";
   src: url("/public/font/Rebond Grotesque/Rebond\ Grotesque\ Semibold.otf");
 }
@@ -32,10 +37,10 @@
 @layer components {
   /*Font*/
   .display-one {
-    @apply font-serif  text-[48px] md:text-[56px] lg:text-[88px] leading-[150%];
+    @apply font-serif  text-[40px] md:text-[56px] lg:text-[80px] leading-[150%];
   }
   .display-two {
-    @apply font-sans font-semibold text-[32px] lg:text-[48px] leading-[150%];
+    @apply font-serif font-semibold text-[32px] lg:text-[40px] leading-[150%];
   }
   .heading-one {
     @apply font-sans font-medium text-[24px] md:text-[30px];
@@ -168,6 +173,10 @@
 
   .imagehighlight {
     @apply rounded-full bg-[#fefaa7] blur-[250px] transition ease-in-out duration-[800ms];
+  }
+
+  .herohighlight {
+    @apply rounded-full bg-[#fefaf9] blur-lg;
   }
 }
 

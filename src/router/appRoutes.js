@@ -4,7 +4,6 @@ import WorkPage from "../pages/workPage/WorkPage";
 // import BlogPage from "../pages/blogPage/BlogPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
 import BookShelfPage from "../pages/bookshelfPage/BookShelfPage";
-import CaseStudyDetails from "../pages/workPage/CaseStudyDetails";
 import SubmitReview from "../pages/submitreviewPage/SubmitReview";
 
 const appRoutes = [
@@ -43,25 +42,11 @@ const appRoutes = [
     component: BookShelfPage,
   },
 
-  // {
-  //   id: "blogs",
-  //   path: "/blogs",
-  //   exact: true,
-  //   component: BlogPage,
-  // },
-
   {
     id: "submitreview",
     path: "/submitreview",
     exact: true,
     component: SubmitReview,
-  },
-
-  {
-    id: "casestudy",
-    path: "/works/:slug",
-    exact: true,
-    component: CaseStudyDetails,
   },
 ];
 

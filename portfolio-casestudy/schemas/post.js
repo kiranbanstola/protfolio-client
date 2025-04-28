@@ -13,31 +13,15 @@ export default defineType({
     },
 
     {
-      name: 'isfeatured',
-      title: 'Is the project Featured?',
+      name: 'projectname',
+      title: 'Project Name',
+      type: 'string',
+    },
+
+    {
+      name: 'highlight',
+      title: 'If want to highlight project toogle ON',
       type: 'boolean',
-    },
-
-    {
-      name: 'featuredorder',
-      title: 'Give the Number based on the priority',
-      type: 'string',
-    },
-
-    {
-      name: 'slug',
-      title: 'Slug',
-      type: 'slug',
-      options: {
-        source: 'title',
-        maxLength: 96,
-      },
-    },
-
-    {
-      name: 'projectLink',
-      title: 'Project Link',
-      type: 'string',
     },
 
     {
@@ -64,7 +48,7 @@ export default defineType({
       type: 'string',
     },
 
-    //Project Intro
+    //Meta Details
     defineField({
       name: 'project',
       title: 'Project Meta Data',
@@ -95,14 +79,16 @@ export default defineType({
           title: 'Summary (Max 20 words)',
           type: 'string',
         },
+
         {
-          name: 'mainImage',
-          title: 'Card Image (1900*1500px)',
+          name: 'heroImage',
+          title: 'Hero Section Image with the ration of 4:3',
           type: 'image',
           options: {
             hotspot: true,
           },
         },
+
         {
           name: 'featuredImage',
           title: 'Featured Image in the ration of 21:9',
@@ -119,7 +105,7 @@ export default defineType({
       ],
     }),
 
-    //Meta Details
+    //Project Intro
     defineField({
       name: 'projectintro',
       title: 'Project Intro',
@@ -216,9 +202,9 @@ export default defineType({
 
   preview: {
     select: {
-      title: 'project.title',
+      title: 'projectname',
       media: 'project.logoImage',
-      subtitle: 'featuredorder',
+      subtitle: 'id',
     },
   },
 })
