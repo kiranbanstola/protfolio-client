@@ -282,6 +282,8 @@ const HeroSection = () => {
 
   return (
     <PageView className="flex flex-col min-h-screen items-center justify-center gap-24">
+      {/* Background Gradient */}
+
       {/* Hero Top Section */}
       <section
         className={`transition-all flex flex-col gap-4 duration-800 max-w-[860px] text-center ${
@@ -330,15 +332,13 @@ const HeroSection = () => {
             {idx === 1 ? (
               <>
                 Currently Product Designer at{" "}
-                <span className="text-neutral-900 font-bold">
-                  {/* <img
-                    src={propertystack}
-                    alt="Propertystack Logo"
-                    className="w-6 h-6 mx-1"
-                    loading="lazy"
-                  /> */}
+                <a
+                  className="text-neutral-900 font-bold"
+                  href="https://propertystack.ai/"
+                  target="_black"
+                >
                   Property Stack
-                </span>
+                </a>
                 , designing the experience to automate the short term rental
                 management with help of AI agents.
               </>
@@ -385,7 +385,10 @@ const HeroSection = () => {
           }`}
         >
           <span>
-            and <a href="/works">many more →</a>
+            and{" "}
+            <a href="/works" className="font-bold text-neutral-950">
+              many more...
+            </a>
           </span>
         </div>
       </section>
