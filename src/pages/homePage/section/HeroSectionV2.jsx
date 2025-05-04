@@ -7,6 +7,7 @@ import GradBlur from "../../../components/header/GradBlur";
 import { ArrowRight } from "@phosphor-icons/react";
 import Detail from "../../workPage/section/Detail";
 import AboutProject from "../../workPage/section/AboutProject";
+import ps from "../../../assets/image/propertystack.png";
 
 const ProjectCard = memo(
   ({ project, hoveredCard, setHoveredCard, onClick }) => {
@@ -276,8 +277,8 @@ const HeroSection = () => {
 
   // Prepare taglines
   const taglines = [
-    "Self-taught Product Designer who believe in iteration & feedback and evolving day by day.",
-    "Currently Product Designer at Property Stack, designing the experience to automate the short term rental management with help of AI agents.",
+    "Self-taught Product Designer who believe in design iteration & feedback to get better day by day.",
+    "Currently at Property Stack, designing the experience to automate the short term rental management with help of AI agents.",
   ];
 
   return (
@@ -331,12 +332,16 @@ const HeroSection = () => {
           >
             {idx === 1 ? (
               <>
-                Currently Product Designer at{" "}
+                Currently at{" "}
                 <a
                   className="text-neutral-900 font-bold"
                   href="https://propertystack.ai/"
                   target="_black"
                 >
+                  {"  "}
+                  <span className=" p-1  bg-white rounded-lg inline-flex  border-2 border-neutral-100 -rotate-12">
+                    <img src={ps} alt="" className="w-6 h-6 inline-flex  " />
+                  </span>{" "}
                   Property Stack
                 </a>
                 , designing the experience to automate the short term rental

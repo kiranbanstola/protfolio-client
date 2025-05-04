@@ -3,6 +3,7 @@ import HeroSection from "./section/HeroSectionV2";
 import ReviewSection from "./section/ReviewSection";
 import SEOComponent from "../../components/seo/SEOComponent";
 import ExploreSection from "./section/ExploreSection";
+import BlurredCanvasBackground from "./section/BlurredCanvasBackground";
 
 const HomePage = () => {
   return (
@@ -11,7 +12,7 @@ const HomePage = () => {
         title="Kiran Banstola | Product Designer"
         description="Kiran is a self-taught Product Designer who blends creativity & strategy to craft memorable digital experience across diverse platforms & transforms ideas from 0 → 1 with precision and innovation."
       />
-
+      <BlurredCanvasBackground />
       <PageView>
         <HeroSection />
         <ReviewSection />

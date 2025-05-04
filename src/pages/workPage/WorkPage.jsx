@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { Drawer } from "vaul";
 import client from "../../client.js";
-import PageView from "../../components/pageView/PageView";
-import SectionTitle from "../../components/ui/SectionTitle";
+import PageView from "../../components/pageView/PageView.jsx";
+import SectionTitle from "../../components/ui/SectionTitle.jsx";
 import FeaturedWork from "../../components/ui/card/FeaturedWork.jsx";
 import CaseStudyCardSkeleton from "../../components/skeletonLoading/CaseStudyCardSkeleton.jsx";
 import AboutProject from "./section/AboutProject.jsx";

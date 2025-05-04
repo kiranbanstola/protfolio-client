@@ -4,20 +4,21 @@ import { Link, useLocation } from "react-router-dom";
 import useWindowSize from "../../utils/useWindowSize";
 import { Drawer } from "vaul";
 import headerData from "./headerData";
-import { List } from "@phosphor-icons/react";
+import { List, X } from "@phosphor-icons/react";
 import GradBlur from "./GradBlur";
-import dropdownItems from "./dropdownItems"; // Import the social icons data
+import dropdownItems from "./dropdownItems";
 import ContactSection from "../../pages/contactPage/ContactSection";
 import ToolTip from "../../components/ToolTip";
+import MyButton from "../ui/MyButton";
 
 const Header = () => {
   const { pathname } = useLocation();
   const { width } = useWindowSize();
   const [animationTriggered, setAnimationTriggered] = useState(false);
   const [isDrawerOpen, setDrawerOpen] = useState(false);
+  const [nestedOpen, setNestedOpen] = useState(false);
   const [open, setOpen] = useState(false);
 
-  // Trigger the animation on mount
   useEffect(() => {
     setAnimationTriggered(true);
   }, []);
@@ -25,35 +26,36 @@ const Header = () => {
   const calculateDelay = (baseDelay, index, interval = 0.15) =>
     `${baseDelay + index * interval}s`;
 
-  // Close the drawer and navigate to the link
   const handleLinkClick = () => {
     setDrawerOpen(false);
   };
 
-  // For smaller screens, use Vaul Drawer
+  const isContactItem = (item) => item.name.toLowerCase() === "contact";
+
   if (width < 786) {
     return (
-      <section className="fixed bottom-0 left-0 right-0 z-[100]">
+      <section className="fixed bottom-8  right-16 z-[100]">
         <div className="absolute flex bottom-4 justify-center w-full">
           <Drawer.Root
             open={isDrawerOpen}
             onOpenChange={(isOpen) => setDrawerOpen(isOpen)}
           >
             <Drawer.Trigger asChild>
-              <div className="relative header-bg-square cursor-pointer">
-                <List size={24} />
-              </div>
+              <MyButton
+                type="secondarybutton"
+                icon={<List size={24} weight="bold" />}
+                className="relative "
+              />
             </Drawer.Trigger>
 
             <Drawer.Portal>
-              <Drawer.Overlay className="fixed inset-0 bg-black/40" />
-              <Drawer.Content className="bg-gray-100 h-fit fixed z-[200] bottom-0 left-0 right-0 outline-none">
+              <Drawer.Overlay className="fixed inset-0 bg-black/40 z-[100]" />
+              <Drawer.Content className="bg-gray-100 fixed bottom-0 left-0 right-0 z-[200] rounded-t-3xl">
                 <div className="p-4 bg-white">
                   <div
                     aria-hidden
                     className="mx-auto w-12 h-1.5 flex-shrink-0 rounded-full bg-gray-300 mb-8"
                   />
-                  {/* Drawer Content */}
                   <div className="flex flex-col gap-6 px-8 overflow-y-auto">
                     {headerData.map((item) => (
                       <Link
@@ -68,19 +70,46 @@ const Header = () => {
                         {item.title}
                       </Link>
                     ))}
-                    {/* Add social icons to drawer as well */}
                     <div className="flex gap-4 pt-4 justify-start">
-                      {dropdownItems.map((item, idx) => (
-                        <a
-                          key={idx}
-                          href={item.link}
-                          target={item.openInNewTab ? "_blank" : "_self"}
-                          rel={item.openInNewTab ? "noopener noreferrer" : ""}
-                          className="text-neutral-600 hover:text-neutral-900 transition-colors"
-                        >
-                          {item.icon}
-                        </a>
-                      ))}
+                      {dropdownItems.map((item, idx) =>
+                        isContactItem(item) ? (
+                          <Drawer.NestedRoot
+                            dismissible={false}
+                            key={idx}
+                            open={nestedOpen}
+                            onOpenChange={setNestedOpen}
+                          >
+                            <Drawer.Trigger asChild>
+                              <span className="text-neutral-600 hover:text-neutral-900 cursor-pointer transition-colors">
+                                {item.icon}
+                              </span>
+                            </Drawer.Trigger>
+                            <Drawer.Portal>
+                              <Drawer.Overlay className="fixed inset-0 bg-black/40 z-[100]" />
+                              <Drawer.Content className="rounded-t-3xl fixed bottom-0 left-0 right-0 z-[200] ">
+                                <span className="absolute -top-16  flex w-screen items-center justify-center z-[100]">
+                                  <MyButton
+                                    icon={<X size={24} weight="bold" />}
+                                    type="secondarybutton"
+                                    onClick={() => setNestedOpen(false)}
+                                  />
+                                </span>
+                                <ContactSection />
+                              </Drawer.Content>
+                            </Drawer.Portal>
+                          </Drawer.NestedRoot>
+                        ) : (
+                          <a
+                            key={idx}
+                            href={item.link}
+                            target={item.openInNewTab ? "_blank" : "_self"}
+                            rel={item.openInNewTab ? "noopener noreferrer" : ""}
+                            className="text-neutral-600 hover:text-neutral-900 transition-colors"
+                          >
+                            {item.icon}
+                          </a>
+                        )
+                      )}
                     </div>
                   </div>
                 </div>
@@ -168,7 +197,6 @@ const Header = () => {
                       <Drawer.Trigger asChild className="hover:cursor-pointer ">
                         <Link
                           to={item.link}
-                          // onClick={handleContactClick}
                           className={cn(
                             "p-3 rounded-full text-neutral-600 hover:hover-property hover:text-neutral-90",
                             {
@@ -182,8 +210,8 @@ const Header = () => {
                       </Drawer.Trigger>
                     </span>
                     <Drawer.Portal>
-                      <Drawer.Overlay className="fixed inset-0 bg-black/40 z-[80]" />
-                      <Drawer.Content className="fixed inset-x-4 bottom-4 mx-auto  h-fit z-[100]  ">
+                      <Drawer.Overlay className="fixed inset-0 bg-white/50 backdrop-blur-3xl z-[80]" />
+                      <Drawer.Content className="fixed inset-x-4 bottom-4 mx-auto h-fit z-[100]">
                         <ContactSection />
                       </Drawer.Content>
                     </Drawer.Portal>
