@@ -2,7 +2,6 @@ import PageView from "../../components/pageView/PageView";
 import SectionTitle from "../../components/ui/SectionTitle";
 import SEOComponent from "../../components/seo/SEOComponent";
 import { useEffect, useState } from "react";
-import FigmaKitSkeleton from "../../components/skeletonLoading/FigmaKitSkeleton";
 import client from "../../client";
 import BookTemplate from "../../components/ui/BookCard/Booktemplate";
 
@@ -45,10 +44,10 @@ const BookShelfPage = () => {
       />
       {loading ? (
         <section className="grid grid-rows lg:grid-cols-4 md:grid-cols-3   gap-6">
-          <FigmaKitSkeleton />
-          <FigmaKitSkeleton />
-          <FigmaKitSkeleton />
-          <FigmaKitSkeleton />
+          <div className="rounded-[40px] h-[300px] bg-neutral-200 animate-pulse" />
+          <div className="rounded-[40px] h-[300px] bg-neutral-200 animate-pulse" />
+          <div className="rounded-[40px] h-[300px] bg-neutral-200 animate-pulse" />
+          <div className="rounded-[40px] h-[300px] bg-neutral-200 animate-pulse" />
         </section>
       ) : (
         <section

@@ -10,7 +10,7 @@ const ReviewCard = ({ review }) => {
         <div className="absolute inset-0 bg-neutral-200 rounded-3xl shadow-sm transform rotate-3 scale-100"></div>
       </div>
       {/* Main Card */}
-      <section className="h-[700px] w-[420px] justify-between flex flex-col items-start p-8 rounded-3xl bg-neutral-50  gap-4">
+      <section className="h-[700px] w-[420px] justify-between flex flex-col items-start p-6 rounded-[28px] hover:shadow-md bg-white  gap-4">
         <div className="h-fit text-neutral-600">
           <img src={quote} alt="" className="h-6 left-0 mb-4" />
           <CustomPortableText value={review.message.overview} />

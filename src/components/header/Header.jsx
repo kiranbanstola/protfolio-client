@@ -7,7 +7,7 @@ import headerData from "./headerData";
 import { List, X } from "@phosphor-icons/react";
 import GradBlur from "./GradBlur";
 import dropdownItems from "./dropdownItems";
-import ContactSection from "../../pages/contactPage/ContactSection";
+import ContactSection from "../../components/contact/ContactSection";
 import ToolTip from "../../components/ToolTip";
 import MyButton from "../ui/MyButton";
 
@@ -50,7 +50,7 @@ const Header = () => {
 
             <Drawer.Portal>
               <Drawer.Overlay className="fixed inset-0 bg-black/40 z-[100]" />
-              <Drawer.Content className="bg-gray-100 fixed bottom-0 left-0 right-0 z-[200] rounded-t-3xl">
+              <Drawer.Content className="bg-gray-100 fixed bottom-0 left-0 right-0 z-[110] rounded-t-3xl">
                 <div className="p-4 bg-white">
                   <div
                     aria-hidden
@@ -85,8 +85,8 @@ const Header = () => {
                               </span>
                             </Drawer.Trigger>
                             <Drawer.Portal>
-                              <Drawer.Overlay className="fixed inset-0 bg-black/40 z-[100]" />
-                              <Drawer.Content className="rounded-t-3xl fixed bottom-0 left-0 right-0 z-[200] ">
+                              <Drawer.Overlay className="fixed inset-0 bg-white/[0.08] z-[120] backdrop-blur-3xl" />
+                              <Drawer.Content className="fixed rounded-[32px]  bottom-8 mx-auto h-fit z-[130] w-full bg-white/90  p-8 ">
                                 <span className="absolute -top-16  flex w-screen items-center justify-center z-[100]">
                                   <MyButton
                                     icon={<X size={24} weight="bold" />}
@@ -210,8 +210,9 @@ const Header = () => {
                       </Drawer.Trigger>
                     </span>
                     <Drawer.Portal>
-                      <Drawer.Overlay className="fixed inset-0 bg-white/50 backdrop-blur-3xl z-[80]" />
-                      <Drawer.Content className="fixed inset-x-4 bottom-4 mx-auto h-fit z-[100]">
+                      <Drawer.Overlay className="fixed inset-0 bg-white/[0.08] z-[80] backdrop-blur-3xl" />
+
+                      <Drawer.Content className="fixed rounded-[32px] inset-x-4 bottom-10 mx-auto h-fit z-[100] w-fit bg-white/90  p-8 ">
                         <ContactSection />
                       </Drawer.Content>
                     </Drawer.Portal>

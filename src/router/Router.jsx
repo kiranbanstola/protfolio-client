@@ -9,8 +9,7 @@ import BackgroundOverlay from "../components/BackgroundOverlay";
 const Router = () => {
   return (
     <BrowserRouter>
-      <ScrollToTop />
-
+      <ScrollToTop />;
       <Routes>
         {appRoutes.map((route) => {
           return (

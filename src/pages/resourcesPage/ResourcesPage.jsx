@@ -11,7 +11,6 @@ const ResourcesPage = () => {
   const [loading, setLoading] = useState(true);
   const [hoveredCard, setHoveredCard] = useState(null);
 
-  // Refs for each card to apply magnetic effect
   const cardRefs = useRef({});
 
   useEffect(() => {
@@ -51,7 +50,7 @@ const ResourcesPage = () => {
     const centerY = rect.top + rect.height / 2;
 
     // Calculate distance from mouse to center (limited to 10px max for movement)
-    const maxDistance = 8;
+    const maxDistance = 12;
     const distanceX = Math.min(
       Math.max((e.clientX - centerX) * 0.2, -maxDistance),
       maxDistance
@@ -77,9 +76,6 @@ const ResourcesPage = () => {
       "translate3d(0, 0, 0) rotateX(0) rotateY(0)";
   };
 
-  // Title blur effect
-  const blurTitleWhenCardHovered = hoveredCard ? "blur-md" : "";
-
   return (
     <PageView>
       <SEOComponent
@@ -87,23 +83,28 @@ const ResourcesPage = () => {
         description="I made some useful UI Kits for designers of all levels that helps you speed up and spice up your designs."
       />
 
-      <div
-        className={`transition-all duration-300 ${blurTitleWhenCardHovered}`}
-      >
-        <SectionTitle
-          title="Resources Helpful for you"
-          description="Some useful UI Kits for designers of all levels that helps you speed up and spice up your designs."
-        />
-      </div>
+      <SectionTitle
+        title="Resources Helpful for you"
+        description="Some useful UI Kits for designers of all levels that helps you speed up and spice up your designs."
+      />
 
       {loading ? (
-        <section className="grid grid-rows lg:grid-cols-3 md:grid-cols-2 gap-6">
-          <FigmaKitSkeleton />
-          <FigmaKitSkeleton />
-          <FigmaKitSkeleton />
+        <section className="grid grid-rows md:grid-cols-2 place-content-stretch gap-8">
+          <span className="opacity-80">
+            <FigmaKitSkeleton />
+          </span>
+          <span className="opacity-60">
+            <FigmaKitSkeleton />
+          </span>
+          <span className="opacity-40">
+            <FigmaKitSkeleton />
+          </span>
+          <span className="opacity-20">
+            <FigmaKitSkeleton />
+          </span>
         </section>
       ) : (
-        <section className="grid grid-rows md:grid-cols-2 place-content-stretch gap-16">
+        <section className="grid grid-rows md:grid-cols-2 place-content-stretch gap-4">
           {allresources &&
             allresources.map((resources) => (
               <a
@@ -115,8 +116,6 @@ const ResourcesPage = () => {
                 <div
                   className={`cursor-pointer relative perspective-1000 ${
                     hoveredCard && hoveredCard !== resources._id
-                      ? "blur-lg"
-                      : ""
                   }`}
                   ref={(el) => (cardRefs.current[resources._id] = el)}
                   onMouseEnter={() => setHoveredCard(resources._id)}

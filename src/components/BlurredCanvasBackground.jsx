@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from "react";
-import GradBlur from "../../../components/header/GradBlur";
+import GradBlur from "./header/GradBlur";
 
 const BlurredCanvasBackground = () => {
   const canvasRef = useRef(null);

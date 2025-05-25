@@ -3,11 +3,16 @@ import {
   ArrowUpRight,
   GooglePlayLogo,
 } from "@phosphor-icons/react";
-import CustomPortableText from "../../../components/CustomPortableText/CustomPortableText";
 
-const AboutProject = ({ project, projectintro, projectlink }) => {
+const AboutProject = ({ project, projectlink }) => {
   return (
-    <section className="flex flex-col gap-8 ">
+    <section className="flex flex-col gap-24 ">
+      <img
+        src={project.featuredImage.asset.url}
+        alt=""
+        className="w-full aspect-[21/9] object-scale-down transition-transform duration-300 group-hover:scale-105 "
+      />
+
       {/* Heading and Link */}
       <div className="flex flex-row gap-6 items-center">
         <div className="display-two w-full text-neutral-900 ">
@@ -44,13 +49,6 @@ const AboutProject = ({ project, projectintro, projectlink }) => {
           </div>
         )}
       </div>
-
-      {/* Overview */}
-      {projectintro && (
-        <div>
-          <CustomPortableText value={projectintro.overview} />
-        </div>
-      )}
 
       {/* Role, Duration, Team */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">

@@ -1,7 +1,6 @@
 import HomePage from "../pages/homePage/HomePage";
 import AboutMePage from "../pages/aboutMePage/AboutMePage";
 import WorkPage from "../pages/workPage/WorkPage";
-// import BlogPage from "../pages/blogPage/BlogPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
 import BookShelfPage from "../pages/bookshelfPage/BookShelfPage";
 import SubmitReview from "../pages/submitreviewPage/SubmitReview";

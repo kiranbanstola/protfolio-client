@@ -14,16 +14,6 @@
   src: url("/public/font/PerfectlyNineties/PerfectlyNineties-Regular.otf");
 }
 
-@font-face {
-  font-family: "Geist-Regular";
-  src: url("/public/font/Geist-Regular.woff2");
-}
-
-@font-face {
-  font-family: "Rebound-Semibold";
-  src: url("/public/font/Rebond Grotesque/Rebond\ Grotesque.otf");
-}
-
 @layer utilities {
   .masonry-3-col {
     column-count: 3;
@@ -60,19 +50,19 @@
     @apply font-heading  font-medium text-[18px];
   }
   .tagline {
-    @apply font-body text-[20px]  lg:text-[22px]  leading-[180%] tracking-tight;
+    @apply font-heading text-[20px]  lg:text-[24px]  leading-[180%] tracking-tight;
   }
   .body-one {
-    @apply font-body text-[18px] leading-[160%];
+    @apply font-heading text-[18px] leading-[160%];
   }
   .body-two {
-    @apply font-body text-[16px] leading-[160%];
+    @apply font-heading text-[16px] leading-[160%];
   }
   .button-text {
-    @apply font-body text-[14px] md:text-[18px];
+    @apply font-heading text-[14px] md:text-[18px];
   }
   .highlight {
-    @apply font-body italic  underline;
+    @apply font-heading italic  underline;
   }
 
   .cookiefont {

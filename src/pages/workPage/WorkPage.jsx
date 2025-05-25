@@ -117,10 +117,7 @@ const WorkPage = () => {
         description="During my work experience, I had the opportunity to work with small and large groups of people, where I learnt many things from the bottom up."
       />
 
-      <SectionTitle
-        title="Project I have Done"
-        description="During my work experience, I had the opportunity to work with small and large groups of people, where I learnt many things from the bottom up."
-      />
+      <SectionTitle title="Project I have Done" />
 
       <Drawer.Root
         open={open}
@@ -144,7 +141,7 @@ const WorkPage = () => {
             </span>
           </section>
         ) : (
-          <section className="flex flex-col gap-20">
+          <section className="flex flex-col gap-8">
             {allProjects.map((project) => (
               <div
                 key={project.id}

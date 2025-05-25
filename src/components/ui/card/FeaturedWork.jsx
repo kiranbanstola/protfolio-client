@@ -3,12 +3,15 @@ import {
   ArrowUpRight,
   GooglePlayLogo,
 } from "@phosphor-icons/react";
-import React from "react";
+import BlurredCanvasBackground from "../../BlurredCanvasBackground";
 
 const FeaturedWork = ({ post }) => {
   return (
-    <section className="group flex flex-col justify-center items-center relative overflow-clip bg-neutral-50 rounded-3xl md:rounded-[48px] shadow-sm mt-8 transition-all duration-300">
-      <div className="h-full w-full absolute bottom-0 mx-auto group-hover:imagehighlight z-0 "></div>
+    <section className="group flex flex-col justify-center items-center relative overflow-clip bg-white rounded-3xl md:rounded-[48px] shadow-md transition-all duration-300">
+      {/* <div className="h-full w-full absolute bottom-0 mx-auto group-hover:imagehighlight z-0  transition-all duration-300"> */}
+      <div className="h-full w-full absolute bottom-0 mx-auto group-hover:imagehighlight z-0  opacity-0 group-hover:opacity-80  transition-all duration-300">
+        <BlurredCanvasBackground />
+      </div>
       <div className="w-full flex flex-col  items-start lg:flex-col gap-2 py-8 px-8 text-left z-40">
         <div className=" flex flex-row w-full items-center">
           <span>
@@ -21,9 +24,9 @@ const FeaturedWork = ({ post }) => {
             )}
           </span>
 
-          <div className="flex flex-row w-full justify-end">
+          <div className="flex flex-row  w-full justify-end">
             {post.projectlink && (
-              <div className="flex flex-col md:flex-row gap-4 ">
+              <div className="flex flex-row gap-4 ">
                 {post.projectlink.wlink && (
                   <a
                     href={post.projectlink.wlink}
@@ -55,13 +58,36 @@ const FeaturedWork = ({ post }) => {
             )}
           </div>
         </div>
+        {/* Title */}
         <p className="text-neutral-900 heading-one w-full">
           {post.project.title}
         </p>
-        <p className="text-neutral-600 tagline w-full">
+        {/* Subtitle  */}
+        <p className="text-neutral-500 tagline w-full">
           {post.project.summary}
         </p>
+        {/* Team */}
+        {/* <div className="flex w-full text-neutral-900 gap-4">
+          <span className="flex flex-col w-full">
+            <div className="heading-three">Role</div>
+            <div className="tagline text-neutral-500">{post.project.role}</div>
+          </span>
+          <span className="flex flex-col w-full">
+            <div className="heading-three">Duration</div>
+            <div className="tagline text-neutral-500">
+              {post.project.duration}
+            </div>
+          </span>
+          <span className="flex flex-col w-full">
+            <div className="heading-three">Team</div>
+            <div className="tagline text-neutral-500">
+              {post.project.teamdescription}
+            </div>
+          </span>
+        </div> */}
       </div>
+
+      {/* Image */}
       {post.project.featuredImage && (
         <img
           src={post.project.featuredImage.asset.url}

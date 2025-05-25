@@ -1,320 +1,354 @@
-import React, { useRef, useState } from "react";
-import PageView from "../../components/pageView/PageView";
-import SectionTitle from "../../components/ui/SectionTitle";
+import { useRef, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import emailjs from "@emailjs/browser";
-import Usertail from "../../assets/svg/imessage/User.svg";
-import Bottail from "../../assets/svg/imessage/Bot.svg";
-import profileimage from "../../assets/image/about/image.png";
-import { ArrowUp } from "@phosphor-icons/react";
+import { ArrowUp, PaperPlaneTilt } from "@phosphor-icons/react";
+import MyButton from "../../components/ui/MyButton";
+import BlurredCanvasBackground from "../../components/BlurredCanvasBackground";
 import SEOComponent from "../../components/seo/SEOComponent";
+import { Drawer } from "vaul";
+import config from "../../config";
 
 const SubmitReview = () => {
+  const navigate = useNavigate();
   const form = useRef();
-  const [isSubmitted, setIsSubmitted] = useState(false);
-  const [messages, setMessages] = useState([
-    {
-      sender: "Kiran",
-      text: "Hi there! Thank you for taking the time to leave a review. Your feedback is valuable to me, and it will help me improve my services.",
-    },
-    {
-      sender: "Kiran",
-      text: "Click on 'Proceed' Button to Start. ",
-    },
-  ]);
-  const [newMessage, setNewMessage] = useState("");
-  const [botIndex, setBotIndex] = useState(0);
+  const [isOpen, setIsOpen] = useState(true);
+
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [currentStep, setCurrentStep] = useState(0);
+  const [errors, setErrors] = useState({});
   const [userResponses, setUserResponses] = useState({
     clientDetail: "",
-    rating: "",
     detailedReview: "",
-    additionalFeedback: "",
-    shareConsent: "",
+    shareConsent: "yes",
   });
-  const botMessages = [
-    [
-      "Could you please provide your Name and Role and the Project or Company name we worked together on?",
-      "eg. John Doe, Founder of Acme Inc",
-    ],
-    [
-      "I'd appreciate if you could provide a detailed review of our collaboration. ",
-      "Please share your thoughts on the quality of my work, communication, professionalism, and any other relevant aspects",
-    ],
-    [
-      "On a scale of 1 to 5, how would you rate your overall experience working with me?",
-    ],
-    [
-      "Is there anything else you'd like to add or any specific areas where I could improve?",
-    ],
-    [
-      "With your permission, I would like to share your review (along with your name and role) on my website or portfolio to showcase my work. Would you be comfortable with that?",
-    ],
-    [
-      "Thank you so much for taking the time to provide your valuable feedback. Your review will help me grow as a professional and deliver better services in the future.",
-      "If you have any additional thoughts or feedback, please feel free to reach out to me.",
-    ],
+
+  const steps = [
+    {
+      title: "Client Details",
+      description:
+        "Could you please provide your Name and Role and the Project or Company name we worked together on?",
+      placeholder: "e.g. John Doe, Founder of Acme Inc",
+      field: "clientDetail",
+      required: true,
+      validate: (value) =>
+        value.trim().length >= 3 ||
+        "Please provide your details (minimum 3 characters)",
+    },
+    {
+      title: "Detailed Review",
+      description:
+        "I'd appreciate if you could provide a detailed review of our collaboration. Please share your thoughts on the quality of my work, communication, professionalism, and any other relevant aspects.",
+      placeholder: "Share your review here...",
+      field: "detailedReview",
+      required: true,
+      validate: (value) =>
+        value.trim().length >= 10 ||
+        "Please provide a detailed review (minimum 10 characters)",
+    },
+
+    {
+      title: "Consent",
+      description:
+        "With your permission, I would like to share your review (along with your name and role) on my website or portfolio to showcase my work. Would you be comfortable with that?",
+      field: "shareConsent",
+      required: true,
+    },
   ];
 
-  const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+  // Handle consent change
+  const handleConsentChange = (value) => {
+    setUserResponses((prev) => ({
+      ...prev,
+      shareConsent: value,
+    }));
+  };
+
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setUserResponses((prev) => ({ ...prev, [name]: value }));
+
+    // Clear error when user types
+    if (errors[name]) {
+      setErrors((prev) => ({ ...prev, [name]: null }));
+    }
+  };
+
+  const validateCurrentStep = () => {
+    const currentStepData = steps[currentStep];
+    const field = currentStepData.field;
+    const value = userResponses[field];
+
+    if (currentStepData.required && (!value || value.trim() === "")) {
+      setErrors({ [field]: `${currentStepData.title} is required` });
+      return false;
+    }
+
+    if (currentStepData.validate && value) {
+      const validationResult = currentStepData.validate(value);
+      if (validationResult !== true) {
+        setErrors({ [field]: validationResult });
+        return false;
+      }
+    }
+
+    return true;
+  };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    if (newMessage.trim()) {
-      setMessages((prevMessages) => [
-        ...prevMessages,
-        { sender: "person", text: newMessage },
-      ]);
-
-      let updatedResponses = { ...userResponses };
-
-      switch (botIndex) {
-        case 0:
-          // No user input needed for the greeting
-          break;
-        case 1:
-          updatedResponses.clientDetail = newMessage;
-          break;
-        case 2:
-          updatedResponses.detailedReview = newMessage;
-          break;
-        case 3:
-          updatedResponses.rating = newMessage;
-          break;
-        case 4:
-          updatedResponses.additionalFeedback = newMessage;
-          break;
-        case 5:
-          updatedResponses.shareConsent = newMessage;
-          break;
-        default:
-          break;
-      }
-
-      setUserResponses(updatedResponses);
-
-      const botMessageSequence = botMessages[botIndex];
-
-      if (botMessageSequence) {
-        for (let msgText of botMessageSequence) {
-          await delay(1000); // Simulate typing effect
-          setMessages((prevMessages) => [
-            ...prevMessages,
-            { sender: "Kiran", text: msgText },
-          ]);
-        }
-
-        setBotIndex((prevIndex) => prevIndex + 1);
-        setNewMessage("");
-      }
-    }
-
-    if (botIndex === 5) {
-      try {
-        await emailjs.sendForm(
-          "service_10icrls",
-          "submit_review",
-          form.current,
-          "o_o3vQRY-Rximf10R",
-          userResponses
-        );
-
-        setIsSubmitted(true);
-      } catch (error) {
-        console.error("Email sending error:", error);
-      }
-
+    // Validate current step
+    if (!validateCurrentStep()) {
       return;
     }
+
+    if (currentStep < steps.length - 1) {
+      setCurrentStep(currentStep + 1);
+      return;
+    }
+
+    // Submit form
+    setIsSubmitting(true);
+
+    // Prepare template parameters with proper formatting
+    const templateParams = {
+      client_detail: userResponses.clientDetail,
+      detailed_review: userResponses.detailedReview,
+      share_consent_message:
+        userResponses.shareConsent === "yes"
+          ? "The client has given consent to share this review."
+          : "The client has not given consent to share this review.",
+      submission_date: new Date().toLocaleDateString(),
+    };
+
+    try {
+      await emailjs.send(
+        config.emailjs.serviceId,
+        config.emailjs.reviewtemplateId,
+        templateParams,
+        config.emailjs.publicKey
+      );
+
+      // Redirect to home with success message
+      navigate("/", {
+        state: {
+          notification: {
+            type: "success",
+            message:
+              "Thank you for your review! Your feedback is greatly appreciated.",
+          },
+        },
+      });
+    } catch (error) {
+      console.error("Email sending error:", error);
+      setErrors({ submit: "Failed to submit review. Please try again." });
+      setIsSubmitting(false);
+    }
   };
 
-  const restartConversation = () => {
-    setMessages([
-      {
-        sender: "Kiran",
-        text: "Hi there! Thank you for taking the time to leave a review. Your feedback is valuable to me, and it will help me improve my services.",
-      },
-      {
-        sender: "Kiran",
-        text: "Click on 'Proceed' Button to Start. ",
-      },
-    ]);
-    setBotIndex(0);
-    setUserResponses({
-      clientDetail: "",
-      detailedReview: "",
-      rating: "",
-      additionalFeedback: "",
-      shareConsent: "",
-    });
-    setNewMessage("");
-    setIsSubmitted(false);
-  };
-  const handleProceedClick = () => {
-    setBotIndex(1);
+  // Consent Radio Component
+  const ConsentRadio = ({ value, onConsentChange }) => {
+    return (
+      <div className="flex flex-col space-y-3">
+        <label className="flex items-center space-x-2 cursor-pointer">
+          <input
+            type="radio"
+            name="consent"
+            value="yes"
+            checked={value === "yes"}
+            onChange={() => onConsentChange("yes")}
+            className="w-5 h-5 text-blue-600"
+          />
+          <span className="text-lg">
+            Yes, I give permission to share my review
+          </span>
+        </label>
 
-    const botMessageSequence = botMessages[0]; // Assuming the first sequence is at index 0
-    setMessages((prevMessages) => [
-      ...prevMessages,
-      { sender: "Kiran", text: botMessageSequence[0] },
-      { sender: "Kiran", text: botMessageSequence[1] },
-    ]);
+        <label className="flex items-center space-x-2 cursor-pointer">
+          <input
+            type="radio"
+            name="consent"
+            value="no"
+            checked={value === "no"}
+            onChange={() => onConsentChange("no")}
+            className="w-5 h-5 text-blue-600"
+          />
+          <span className="text-lg">No, please keep my review private</span>
+        </label>
+      </div>
+    );
+  };
+
+  const handlePrevious = () => {
+    if (currentStep > 0) {
+      setCurrentStep(currentStep - 1);
+    }
   };
 
   return (
-    <PageView>
-      <SEOComponent
-        title="Submit Review - Kiran Banstola"
-        description="To contact me, you can fill up the form and send or send me a message through LinkedIn."
-      />
-      <SectionTitle
-        title="Submit Review"
-        description="Fill out the form to submit the review for me regarding the work we have done. "
-      />
-      <section className="bg-neutral-100 flex flex-col rounded-[48px] p-[32px] h-[840px]  ">
-        <div className="flex flex-col h-full p-[16px] justify-end overflow-y-scroll ">
-          {messages.map((msg, index) => (
-            <div key={index}>
-              <div
-                className={`message flex  ${
-                  msg.sender === "Kiran"
-                    ? "yours justify-start"
-                    : "mine justify-end"
-                } mb-2`}
-              >
-                <div
-                  className={`rounded-[30px] py-[10px] px-[16px] relative ${
-                    msg.sender === "Kiran"
-                      ? "bg-primary-400 transition-all duration-300 ease-in-out ml-[48px] mb-[48px] max-w-[480px]"
-                      : msg.sender === "loading"
-                      ? "bg-gray-300 animate-pulse"
-                      : "bg-neutral-300 text-neutral-900"
-                  }`}
+    <Drawer.Root open={isOpen} onOpenChange={setIsOpen} dismissible={false}>
+      <SEOComponent title="Submit Review - Kiran Banstola" />
+      <Drawer.Portal>
+        <Drawer.Overlay className="fixed inset-0 bg-black/40" />
+        <Drawer.Content className="bg-white flex flex-col fixed bottom-0 left-0 right-0 top-0 h-full z-[100]">
+          {/* Add proper accessibility attributes */}
+          <Drawer.Title className="sr-only">Submit a Review</Drawer.Title>
+          <Drawer.Description className="sr-only">
+            Form to submit a review for Kiran Banstola
+          </Drawer.Description>
+
+          <div className="p-4 md:p-6 h-full overflow-y-auto">
+            <div className="flex flex-col w-full h-full justify-center items-center">
+              <div className="relative w-full h-full max-w-[1280px] p-4 md:p-6">
+                <form
+                  ref={form}
+                  onSubmit={handleSubmit}
+                  className="flex flex-col-reverse md:flex-row gap-8 h-full"
                 >
-                  {msg.sender === "person" && (
-                    <>
-                      <div className="body-one absolute -top-[32px]  right-[24px] text-neutral-600">
-                        You
+                  <div className="space-y-8 flex flex-col w-full h-full md:w-3/5">
+                    <div className="flex flex-col gap-4 font-heading tagline h-full">
+                      <div className="mb-2">
+                        <div className="text-sm text-neutral-500">
+                          Step {currentStep + 1} of {steps.length}
+                        </div>
+                        <h3 className="font-bold text-xl">
+                          {steps[currentStep].title}
+                        </h3>
                       </div>
-                      <img
-                        src={Usertail}
-                        alt=""
-                        className="h-[24px] absolute right-[-8px] bottom-0"
-                      />
-                    </>
-                  )}
-                  {msg.sender === "Kiran" && (
-                    <>
-                      <div className="body-one absolute -top-[32px] left-[24px] text-neutral-600">
-                        Kiran
+
+                      <p className="text-neutral-700">
+                        {steps[currentStep].description}
+                      </p>
+
+                      {/* Dynamic form fields based on current step */}
+                      {currentStep === 0 && (
+                        <div className="w-full">
+                          <input
+                            type="text"
+                            name="clientDetail"
+                            value={userResponses.clientDetail}
+                            onChange={handleChange}
+                            className={`w-full bg-inherit rounded-lg border-2 ${
+                              errors.clientDetail
+                                ? "border-red-400 focus:border-red-500"
+                                : "border-neutral-300 focus:border-neutral-600"
+                            } p-3 focus:outline-none transition-colors`}
+                            placeholder={steps[currentStep].placeholder}
+                            aria-invalid={
+                              errors.clientDetail ? "true" : "false"
+                            }
+                            aria-describedby={
+                              errors.clientDetail
+                                ? "clientDetail-error"
+                                : undefined
+                            }
+                          />
+                          {errors.clientDetail && (
+                            <p
+                              id="clientDetail-error"
+                              className="mt-1 text-sm text-red-500"
+                            >
+                              {errors.clientDetail}
+                            </p>
+                          )}
+                        </div>
+                      )}
+
+                      {currentStep === 1 && (
+                        <div className="w-full">
+                          <textarea
+                            name="detailedReview"
+                            value={userResponses.detailedReview}
+                            onChange={handleChange}
+                            rows={6}
+                            className={`w-full bg-inherit rounded-lg border-2 ${
+                              errors.detailedReview
+                                ? "border-red-400 focus:border-red-500"
+                                : "border-neutral-300 focus:border-neutral-600"
+                            } p-3 focus:outline-none resize-none transition-colors`}
+                            placeholder={steps[currentStep].placeholder}
+                            aria-invalid={
+                              errors.detailedReview ? "true" : "false"
+                            }
+                            aria-describedby={
+                              errors.detailedReview
+                                ? "detailedReview-error"
+                                : undefined
+                            }
+                          />
+                          {errors.detailedReview && (
+                            <p
+                              id="detailedReview-error"
+                              className="mt-1 text-sm text-red-500"
+                            >
+                              {errors.detailedReview}
+                            </p>
+                          )}
+                        </div>
+                      )}
+
+                      {currentStep === 2 && (
+                        <div className="w-full">
+                          <ConsentRadio
+                            value={userResponses.shareConsent}
+                            onConsentChange={handleConsentChange}
+                          />
+                        </div>
+                      )}
+                    </div>
+
+                    {errors.submit && (
+                      <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg">
+                        {errors.submit}
                       </div>
-                      <img
-                        src={profileimage}
-                        alt=""
-                        className="h-[48px] w-[48px] rounded-full absolute -left-[56px] bottom-0"
-                      />
-                      <img
-                        src={Bottail}
-                        alt=""
-                        className="h-[24px] absolute left-[-8px] bottom-0"
-                      />
-                    </>
-                  )}
-                  <span className="body-one">{msg.text}</span>
-                </div>
+                    )}
+
+                    <div className="flex justify-between md:justify-end gap-4 mt-auto">
+                      {currentStep > 0 && (
+                        <button type="button" onClick={handlePrevious}>
+                          <MyButton type="secondarybutton" text="Previous" />
+                        </button>
+                      )}
+
+                      {/* Submit/Next button */}
+                      <button
+                        type="submit"
+                        className="primary-btn flex gap-2 justify-center items-center flex-nowrap white"
+                        disabled={isSubmitting}
+                      >
+                        {currentStep === steps.length - 1 ? (
+                          <>
+                            {isSubmitting ? "Submitting..." : "Submit Review"}
+                            {!isSubmitting && <PaperPlaneTilt size={20} />}
+                          </>
+                        ) : (
+                          <>
+                            Next
+                            <ArrowUp size={20} className="rotate-90" />
+                          </>
+                        )}
+                      </button>
+                    </div>
+                  </div>
+
+                  <div className="relative w-full md:w-2/5 flex-col justify-between overflow-clip rounded-2xl p-4 md:p-8 font-heading tagline">
+                    <BlurredCanvasBackground />
+                    <div className="font-bold text-neutral-800 h-1/2">
+                      Review For,
+                    </div>
+                    <div className="flex flex-col font-display heading-one text-neutral-800 justify-end h-1/2">
+                      <div className="">Kiran Banstola</div>
+                      <div>Product Designer</div>
+                      <div>hi@kiranbanstola.com</div>
+                    </div>
+                  </div>
+                </form>
               </div>
             </div>
-          ))}
-        </div>
-        <section className="flex flex-row gap-[32px]">
-          <form
-            onSubmit={handleSubmit}
-            className="w-full flex border-[2px] rounded-full p-2 bg-base-white  hover:border-neutral-300 focus-within:border-neutral-600 transition ease-in-out duration-[600ms]"
-            name="reviewform"
-            ref={form}
-          >
-            <div></div>
-            <input
-              type="hidden"
-              name="clientDetail"
-              value={userResponses.clientDetail}
-            />
-
-            <input
-              type="hidden"
-              name="detailedReview"
-              value={userResponses.detailedReview}
-            />
-            <input type="hidden" name="rating" value={userResponses.rating} />
-            <input
-              type="hidden"
-              name="additionalFeedback"
-              value={userResponses.additionalFeedback}
-            />
-            <input
-              type="hidden"
-              name="shareConsent"
-              value={userResponses.shareConsent}
-            />
-
-            {!isSubmitted && botIndex > 0 && botIndex <= 5 && (
-              <input
-                type="text"
-                name={
-                  botIndex === 1
-                    ? "clientDetails"
-                    : botIndex === 2
-                    ? "detailedReview"
-                    : botIndex === 3
-                    ? "rating"
-                    : botIndex === 4
-                    ? "additionalFeedback"
-                    : "shareConsent"
-                }
-                placeholder={
-                  botIndex === 1
-                    ? "Enter your Name, Role, Project/Company"
-                    : botIndex === 2
-                    ? "Provide a detailed review..."
-                    : botIndex === 3
-                    ? "Rate your experience (1-5)"
-                    : botIndex === 4
-                    ? "Any additional feedback?"
-                    : "Are you comfortable with sharing the review?"
-                }
-                className="w-full ml-4 focus:outline-none body-one"
-                value={newMessage}
-                onChange={(e) => setNewMessage(e.target.value)}
-              />
-            )}
-
-            {!isSubmitted && botIndex === 0 ? (
-              <button
-                type="submit"
-                className="bg-primary-400 text-neutral-900 rounded-full p-2 w-full"
-                onClick={handleProceedClick} // Add this line
-              >
-                Proceed
-              </button>
-            ) : botIndex >= 1 && botIndex <= 5 ? (
-              <button
-                type="submit"
-                className="bg-primary-400 text-neutral-900 rounded-full p-2"
-              >
-                <ArrowUp size={24}></ArrowUp>
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={restartConversation}
-                className="bg-primary-400 text-neutral-900 rounded-full p-2 w-full"
-              >
-                Leave Another Review
-              </button>
-            )}
-          </form>
-        </section>
-      </section>
-    </PageView>
+          </div>
+        </Drawer.Content>
+      </Drawer.Portal>
+    </Drawer.Root>
   );
 };
 

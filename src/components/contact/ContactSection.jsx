@@ -1,8 +1,9 @@
 import React, { useRef, useState, useEffect } from "react";
 import emailjs from "@emailjs/browser";
 import { PaperPlaneTilt } from "@phosphor-icons/react";
-import MyButton from "../../components/ui/MyButton";
-import BlurredCanvasBackground from "../homePage/section/BlurredCanvasBackground";
+import MyButton from "../ui/MyButton";
+import BlurredCanvasBackground from "../BlurredCanvasBackground";
+import config from "../../config";
 // import TimeBasedGreeting from "../../components/LocationBasedGreeting";
 
 const ContactSection = () => {
@@ -54,10 +55,10 @@ const ContactSection = () => {
 
     emailjs
       .send(
-        "service_3w7tryf",
-        "contact_form",
+        config.emailjs.serviceId,
+        config.emailjs.contacttemplateId,
         templateParams,
-        "3pN4pPtE-4sH-iei9"
+        config.emailjs.publicKey
       )
       .then(
         () => {
@@ -72,10 +73,10 @@ const ContactSection = () => {
 
   return (
     <div
-      className="flex flex-col w-full justify-center items-center"
+      className="flex  flex-col w-full md:w-[1160px] justify-center items-center"
       onKeyDown={handleKeyDown}
     >
-      <div className="bg-white backdrop-blur-3xl rounded-[32px] shadow-lg w-full max-w-[1160px] p-6">
+      <div className="flex w-full">
         {submitted ? (
           <div className="text-center p-6">
             <h2 className="text-xl font-semibold">
@@ -86,7 +87,7 @@ const ContactSection = () => {
         ) : (
           <form
             onSubmit={sendEmail}
-            className="flex flex-col-reverse md:flex-row gap-8 "
+            className="flex flex-col-reverse md:flex-row gap-8 w-full "
           >
             <div className="space-y-10 flex flex-col w-full md:w-3/5">
               <div className="flex flex-col gap-2 font-heading tagline">

@@ -1,9 +1,9 @@
 import PageView from "../../components/pageView/PageView";
-import HeroSection from "./section/HeroSectionV2";
+import HeroSection from "./section/HeroSection";
 import ReviewSection from "./section/ReviewSection";
 import SEOComponent from "../../components/seo/SEOComponent";
 import ExploreSection from "./section/ExploreSection";
-import BlurredCanvasBackground from "./section/BlurredCanvasBackground";
+import BlurredCanvasBackground from "../../components/BlurredCanvasBackground";
 
 const HomePage = () => {
   return (

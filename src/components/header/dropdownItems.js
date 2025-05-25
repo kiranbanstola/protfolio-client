@@ -28,7 +28,7 @@ const dropdownItems = [
   {
     icon: <ReadCvLogo size={24} weight="bold" />,
     name: "Resume",
-    link: "https://drive.google.com/file/d/1PrjTa2wlhxu2W6WCGFtFAv0zEZRqV4nU/view?usp=sharing",
+    link: "https://drive.google.com/file/d/12iZQkIfFJvBVBd0DT-ketZgNtXBo5tP2/view?usp=sharing",
     img: resumethumbnail,
     openInNewTab: true,
   },

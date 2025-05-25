@@ -46,7 +46,7 @@ const Footer = () => {
 
   return (
     <PageView>
-      <section className="flex flex-col-reverse md:flex-row w-full items-center md:justify-between gap-8 bg-neutral-50 rounded-[48px] p-8 my-32 md:mb-64">
+      <section className="flex flex-col-reverse md:flex-row w-full items-center md:justify-between gap-8 bg-white shadow-md rounded-[48px] p-8 my-32 md:mb-64">
         <div className="flex flex-col gap-4">
           <div className="flex flex-col md:flex-row gap-2 items-center">
             <div
