@@ -88,7 +88,7 @@ const AboutMePage = () => {
           more automation.
         </p>
 
-        <div className=" flex gap-8">
+        <div className=" flex gap-4">
           <Drawer.Root open={open} onOpenChange={setOpen}>
             <Drawer.Trigger>
               <MyButton text="Read Full Story" type="primarybutton" />
@@ -200,7 +200,7 @@ const AboutMePage = () => {
               <MyButton type="secondarybutton" text="Professional Experience" />
             </Drawer.Trigger>
             <Drawer.Portal>
-              <Drawer.Overlay className="fixed inset-0 bg-black/10 z-40 backdrop-blur-[4px]" />
+              <Drawer.Overlay className="fixed inset-0 bg-white/[0.08] z-[80] backdrop-blur-2xl" />
 
               <Drawer.Content className="flex flex-col rounded-[40px] bg-white h-[90%] overflow-clip  fixed bottom-8 top-8 left-0 right-0 outline-none z-[100] w-fit mx-auto">
                 <div className="flex flex-col max-w-[860px]  mx-auto my-12 px-8 md:px-16 gap-10 text-left text-neutral-70 tagline overflow-y-scroll  ">

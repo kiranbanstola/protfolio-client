@@ -8,7 +8,7 @@ const Tooltip = ({ children, text, img }) => {
       <div
         onMouseEnter={() => setIsVisible(true)}
         onMouseLeave={() => setIsVisible(false)}
-        className="inline-block"
+        // className="inline-block"
       >
         {children}
       </div>

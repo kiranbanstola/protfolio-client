@@ -26,23 +26,14 @@ const FeaturedWork = ({ post }) => {
 
           <div className="flex flex-row  w-full justify-end">
             {post.projectlink && (
-              <div className="flex flex-row gap-4 ">
-                {post.projectlink.wlink && (
-                  <a
-                    href={post.projectlink.wlink}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <ArrowUpRight size={32} weight="bold" />
-                  </a>
-                )}
+              <div className="flex flex-row gap-6 ">
                 {post.projectlink.alink && (
                   <a
                     href={post.projectlink.alink}
                     target="_blank"
                     rel="noreferrer"
                   >
-                    <GooglePlayLogo size={32} weight="bold" />
+                    <GooglePlayLogo size={24} />
                   </a>
                 )}
                 {post.projectlink.ilink && (
@@ -51,7 +42,16 @@ const FeaturedWork = ({ post }) => {
                     target="_blank"
                     rel="noreferrer"
                   >
-                    <AppStoreLogo size={32} weight="bold" />
+                    <AppStoreLogo size={24} />
+                  </a>
+                )}
+                {post.projectlink.wlink && (
+                  <a
+                    href={post.projectlink.wlink}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <ArrowUpRight size={24} />
                   </a>
                 )}
               </div>
@@ -59,32 +59,13 @@ const FeaturedWork = ({ post }) => {
           </div>
         </div>
         {/* Title */}
-        <p className="text-neutral-900 heading-one w-full">
+        <p className="text-neutral-900 heading-one font-display w-full">
           {post.project.title}
         </p>
         {/* Subtitle  */}
         <p className="text-neutral-500 tagline w-full">
           {post.project.summary}
         </p>
-        {/* Team */}
-        {/* <div className="flex w-full text-neutral-900 gap-4">
-          <span className="flex flex-col w-full">
-            <div className="heading-three">Role</div>
-            <div className="tagline text-neutral-500">{post.project.role}</div>
-          </span>
-          <span className="flex flex-col w-full">
-            <div className="heading-three">Duration</div>
-            <div className="tagline text-neutral-500">
-              {post.project.duration}
-            </div>
-          </span>
-          <span className="flex flex-col w-full">
-            <div className="heading-three">Team</div>
-            <div className="tagline text-neutral-500">
-              {post.project.teamdescription}
-            </div>
-          </span>
-        </div> */}
       </div>
 
       {/* Image */}

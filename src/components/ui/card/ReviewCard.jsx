@@ -10,7 +10,7 @@ const ReviewCard = ({ review }) => {
         <div className="absolute inset-0 bg-neutral-200 rounded-3xl shadow-sm transform rotate-3 scale-100"></div>
       </div>
       {/* Main Card */}
-      <section className="h-[700px] w-[420px] justify-between flex flex-col items-start p-6 rounded-[28px] hover:shadow-md bg-white  gap-4">
+      <section className="h-[620px]  w-[380px] md:h-[520px] md:w-[600px] justify-between flex flex-col items-start p-6 rounded-[28px] hover:shadow-md bg-white  gap-4">
         <div className="h-fit text-neutral-600">
           <img src={quote} alt="" className="h-6 left-0 mb-4" />
           <CustomPortableText value={review.message.overview} />
@@ -19,17 +19,14 @@ const ReviewCard = ({ review }) => {
           <img
             src={review.image.asset.url}
             alt={review.username}
-            className="h-16 aspect-square rounded-full"
+            className="h-14 aspect-square rounded-full"
           />
           <div className="flex flex-col">
-            <span className="text-neutral-900 heading-three">
+            <span className="text-neutral-900 heading-two font-display">
               {review.username}
             </span>
-            <span className="text-content-tertiary body-two">
+            <span className="text-neutral-600 body-one">
               {review.rolecompany}
-            </span>
-            <span className="text-content-tertiary body-two">
-              {review.reviewdate}
             </span>
           </div>
         </div>

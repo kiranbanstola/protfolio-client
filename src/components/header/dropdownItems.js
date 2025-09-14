@@ -32,10 +32,6 @@ const dropdownItems = [
     img: resumethumbnail,
     openInNewTab: true,
   },
-  {
-    icon: <ChatsCircle size={24} weight="bold" />,
-    name: "Contact",
-  },
 ];
 
 export default dropdownItems;

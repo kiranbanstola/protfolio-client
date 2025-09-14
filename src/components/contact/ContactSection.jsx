@@ -126,7 +126,7 @@ const ContactSection = () => {
                     value={formData.email}
                     onChange={handleChange}
                     className="w-full text-nowrap bg-transparent focus:outline-none text-neutral-950 "
-                    placeholder="contact email"
+                    placeholder="your email"
                     tabIndex="0"
                   />
                 </div>
