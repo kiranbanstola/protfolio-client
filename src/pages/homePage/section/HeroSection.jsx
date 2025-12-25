@@ -77,7 +77,7 @@ const ProjectCard = memo(
       <div className="inline-flex items-center relative perspective-1000 ">
         <div
           ref={cardRef}
-          className={`relative cursor-pointer 
+          className={`relative cursor-pointer px-5 md:px-10
           ${hoveredCard && hoveredCard !== project._id ? "blur-lg" : ""}
           ${isHovered ? "z-20" : ""}`}
           style={{
@@ -317,8 +317,12 @@ const HeroSection = () => {
             animationDelay: `${headingText.length * 0.05 + 0.3}s`,
           }}
         >
-          Self-taught Product Designer focused on iterative improvement.
-          Currently at{" "}
+          Self-taught Product Designer focused on
+          <span className="text-neutral-900 font-bold">
+            {" "}
+            iterative improvement.{" "}
+          </span>
+          Currently, at{" "}
           <a
             className="text-neutral-900 relative font-bold ml-14 "
             href="https://propertystack.ai/"
@@ -330,13 +334,13 @@ const HeroSection = () => {
             </span>
             <span>PropertyStack</span>
           </a>
-          , designing the experience to Automate Short-Term Rental.
+          , designing the experience to Automate Short-Term Rental Management.
         </div>
       </section>
 
       {/* Hero Bottom Section */}
       <section
-        className="flex flex-col gap-8 opacity-0 text-center"
+        className="flex flex-col gap-8 opacity-0  text-center"
         style={{
           animation: animationTriggered
             ? "fadeSlideUp 1.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards"
@@ -349,10 +353,10 @@ const HeroSection = () => {
             hoveredCard ? "blur-lg" : ""
           }`}
         >
-          Previously, worked on the projects like
+          Worked on the projects like
         </div>
 
-        <div className="flex flex-wrap gap-6 md:gap-20 justify-center items-center w-full">
+        <div className="flex flex-wrap justify-center items-center w-full">
           {previousProjects.map((project) => (
             <ProjectCard
               key={project._id}

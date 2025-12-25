@@ -125,6 +125,7 @@ const Header = () => {
   return (
     <nav className="w-screen pb-4 pt-20 flex mx-auto justify-center items-center z-[70] fixed bottom-0 left-0 right-0">
       <GradBlur />
+
       <div
         className="relative flex mx-4 gap-4 w-fit justify-center items-center "
         style={{

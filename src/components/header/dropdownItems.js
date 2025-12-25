@@ -1,10 +1,5 @@
 // dropdownItems.js
-import {
-  ChatsCircle,
-  FigmaLogo,
-  LinkedinLogo,
-  ReadCvLogo,
-} from "@phosphor-icons/react";
+import { FigmaLogo, LinkedinLogo, ReadCvLogo } from "@phosphor-icons/react";
 
 import resumethumbnail from "../../assets/image/navbar/resumethumbnail.png";
 import figmathumbnail from "../../assets/image/navbar/figmathumbnail.png";

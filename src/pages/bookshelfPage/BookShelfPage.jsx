@@ -38,10 +38,7 @@ const BookShelfPage = () => {
         description="Here are some of my favorite books I've read or have on my bookshelf and recommend reading."
       />
 
-      <SectionTitle
-        title="My Bookshelf"
-        description="Here are some of my favorite books I've read or have on my bookshelf and recommend reading"
-      />
+      <SectionTitle title="My Bookshelf" />
       {loading ? (
         <section className="grid grid-rows lg:grid-cols-4 md:grid-cols-3   gap-6">
           <div className="rounded-[40px] h-[300px] bg-neutral-200 animate-pulse" />

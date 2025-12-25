@@ -3,14 +3,14 @@ import {
   ArrowUpRight,
   GooglePlayLogo,
 } from "@phosphor-icons/react";
-import BlurredCanvasBackground from "../../BlurredCanvasBackground";
+// import BlurredCanvasBackground from "../../BlurredCanvasBackground";
 
 const FeaturedWork = ({ post }) => {
   return (
     <section className="group flex flex-col justify-center items-center relative overflow-clip bg-white rounded-3xl md:rounded-[48px] shadow-md transition-all duration-300">
       {/* <div className="h-full w-full absolute bottom-0 mx-auto group-hover:imagehighlight z-0  transition-all duration-300"> */}
       <div className="h-full w-full absolute bottom-0 mx-auto group-hover:imagehighlight z-0  opacity-0 group-hover:opacity-80  transition-all duration-300">
-        <BlurredCanvasBackground />
+        {/* <BlurredCanvasBackground /> */}
       </div>
       <div className="w-full flex flex-col  items-start lg:flex-col gap-2 py-8 px-8 text-left z-40">
         <div className=" flex flex-row w-full items-center">

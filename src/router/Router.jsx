@@ -6,6 +6,7 @@ import appRoutes from "./appRoutes";
 
 import ScrollToTop from "./scroll-to-top";
 import BackgroundOverlay from "../components/BackgroundOverlay";
+import GradBlur from "../components/header/GradBlur";
 // import LoadingScreen from "../pages/LoadingScreen/LoadingScreen";
 
 const Router = () => {
@@ -35,6 +36,9 @@ const Router = () => {
                 <div>
                   <BackgroundOverlay />
                   <Header />
+                  <section className="w-screen rotate-180 h-32 flex mx-auto justify-center items-center z-[70] fixed top-0 left-0 right-0">
+                    <GradBlur />
+                  </section>
                   <route.component />
                   <Footer />
                 </div>

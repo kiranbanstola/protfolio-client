@@ -9,6 +9,9 @@ const GradBlur = () => {
       <div />
       <div />
       <div />
+      <div />
+      <div />
+      <div />
     </div>
   );
 };

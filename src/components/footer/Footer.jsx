@@ -5,7 +5,6 @@ import linkedin from "../../assets/image/footer/linkedin.png";
 import figma from "../../assets/image/footer/figma.png";
 import layers from "../../assets/image/footer/layers.png";
 import x from "../../assets/image/footer/x.png";
-import PageView from "../pageView/PageView";
 import MyButton from "../ui/MyButton";
 import { CheckCircle, Copy } from "@phosphor-icons/react";
 import BlurredCanvasBackground from "../BlurredCanvasBackground";
