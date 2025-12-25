@@ -5,6 +5,7 @@ import {
 } from "@phosphor-icons/react";
 // import BlurredCanvasBackground from "../../BlurredCanvasBackground";
 
+//
 const FeaturedWork = ({ post }) => {
   return (
     <section className="group flex flex-col justify-center items-center relative overflow-clip bg-white rounded-3xl md:rounded-[48px] shadow-md transition-all duration-300">
