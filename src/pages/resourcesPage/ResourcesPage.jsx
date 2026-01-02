@@ -89,7 +89,7 @@ const ResourcesPage = () => {
       />
 
       {loading ? (
-        <section className="grid grid-rows md:grid-cols-2 place-content-stretch gap-8">
+        <section className="grid grid-rows md:grid-cols-2 lg:grid-cols-3 place-content-stretch gap-8">
           <span className="opacity-80">
             <FigmaKitSkeleton />
           </span>
@@ -104,7 +104,7 @@ const ResourcesPage = () => {
           </span>
         </section>
       ) : (
-        <section className="grid grid-rows md:grid-cols-2 place-content-stretch gap-4">
+        <section className="grid grid-rows md:grid-cols-2 lg:grid-cols-3 place-content-stretch gap-4">
           {allresources &&
             allresources.map((resources) => (
               <a

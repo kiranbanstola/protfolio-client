@@ -20,10 +20,10 @@ const FigmaKit = ({ resources, imgalt }) => {
             {resources.downloads} used this file
           </div>
         </div>
-        <MyButton
+        {/* <MyButton
           type="secondarybutton"
           icon={<ArrowUpRight size={20} weight="bold" />}
-        />
+        /> */}
       </div>
     </section>
   );

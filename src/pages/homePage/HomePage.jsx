@@ -3,6 +3,7 @@ import HeroSection from "./section/HeroSection";
 import ReviewSection from "./section/ReviewSection";
 import SEOComponent from "../../components/seo/SEOComponent";
 import ExploreSection from "./section/ExploreSection";
+import AboutSection from "./section/AboutSection";
 // import BlurredCanvasBackground from "../../components/BlurredCanvasBackground";
 
 const HomePage = () => {
@@ -16,6 +17,7 @@ const HomePage = () => {
       <PageView>
         <HeroSection />
         <ReviewSection />
+        <AboutSection />
         <ExploreSection />
       </PageView>
     </section>

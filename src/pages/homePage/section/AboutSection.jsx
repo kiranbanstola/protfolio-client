@@ -1,19 +1,19 @@
 import { useEffect, useState } from "react";
-import PageView from "../../components/pageView/PageView";
-import SEOComponent from "../../components/seo/SEOComponent";
 import { Drawer } from "vaul";
-import client from "../../client";
 
-import profile from "../../assets/image/about/aboutimage.png";
-import blacktech from "../../assets/image/about/blacktechimage.png";
-import enirman from "../../assets/image/about/enirman.png";
-import presentation from "../../assets/image/about/presentation.png";
-import techparva from "../../assets/image/about/techparva.png";
-import designtalk from "../../assets/image/about/designtalk.png";
-import MyButton from "../../components/ui/MyButton";
-import WorkExperience from "../../components/ui/card/WorkExperience";
+import profile from "../../../assets/image/about/aboutimage.png";
+import blacktech from "../../../assets/image/about/blacktechimage.png";
+import enirman from "../../../assets/image/about/enirman.png";
+import presentation from "../../../assets/image/about/presentation.png";
+import techparva from "../../../assets/image/about/techparva.png";
+import designtalk from "../../../assets/image/about/designtalk.png";
+import WorkExperience from "../../../components/ui/card/WorkExperience";
+import client from "../../../client";
+import MyButton from "../../../components/ui/MyButton";
+import SEOComponent from "../../../components/seo/SEOComponent";
+import PageView from "../../../components/pageView/PageView";
 
-const AboutMePage = () => {
+const AboutSection = () => {
   const [open, setOpen] = useState(false);
   const [workopen, setWorkOpen] = useState(false);
   const [allwork, setallwork] = useState();
@@ -68,7 +68,7 @@ const AboutMePage = () => {
           src={profile}
           alt="kiran thumbnail"
           loading="lazy"
-          className="drop-shadow-2xl w-[420px]"
+          className="drop-shadow-2xl w-[420px] -rotate-2"
         />
         {/* <p className="display-one">Hey!👋</p> */}
         {/* <p className="heading-one">I’m Kiran. Self-taught Product Designer.</p> */}
@@ -97,7 +97,7 @@ const AboutMePage = () => {
               <Drawer.Overlay className="fixed inset-0 bg-white/[0.08] z-[80] backdrop-blur-2xl" />
 
               <Drawer.Content className="flex flex-col rounded-[40px] bg-white/80 h-[90%] overflow-clip  fixed bottom-8 top-8 left-0 right-0 outline-none z-[100] w-fit mx-auto ">
-                <div className="flex flex-col max-w-[860px]  mx-auto my-12 px-8 md:px-16 gap-10 text-left text-neutral-70 tagline overflow-y-scroll  ">
+                <div className="flex flex-col max-w-[860px] mx-auto my-12 px-8 md:px-16 gap-10 text-left text-neutral-70 tagline overflow-y-scroll  ">
                   <p>
                     With an interest in Tech and Design,{" "}
                     <span className="texthighlight">
@@ -116,7 +116,7 @@ const AboutMePage = () => {
                     src={blacktech}
                     alt="blacktech thumbnail"
                     loading="lazy"
-                    className="drop-shadow-2xl"
+                    className="drop-shadow-2xl h-auto w-3/5"
                   />
                   <p>
                     I didn't have a Portfolio till 2022 (I mean a proper website
@@ -138,7 +138,7 @@ const AboutMePage = () => {
                     src={presentation}
                     alt="presentation thumbnail"
                     loading="lazy"
-                    className="drop-shadow-2xl"
+                    className="drop-shadow-2xl h-auto w-3/5"
                   />
                   <p>
                     With Experience{" "}
@@ -154,7 +154,7 @@ const AboutMePage = () => {
                     src={enirman}
                     alt="enirman thumbnail"
                     loading="lazy"
-                    className="drop-shadow-2xl"
+                    className="drop-shadow-2xl h-auto w-3/5"
                   />
                   <p>
                     During this time,{" "}
@@ -173,7 +173,7 @@ const AboutMePage = () => {
                     src={techparva}
                     alt="techparva thumbnail"
                     loading="lazy"
-                    className="drop-shadow-2xl"
+                    className="drop-shadow-2xl h-auto w-3/5"
                   />
                   <p>
                     Currently, I am working remotely as a Product Designer for
@@ -183,7 +183,7 @@ const AboutMePage = () => {
                     src={designtalk}
                     alt="designtalk thumbnail"
                     loading="lazy"
-                    className="drop-shadow-2xl mb-16"
+                    className="drop-shadow-2xl mb-16 h-auto w-3/5"
                   />
                   {/* <p>
                 I am active on LinkedIn. You can connect with me for more
@@ -218,4 +218,4 @@ const AboutMePage = () => {
   );
 };
 
-export default AboutMePage;
+export default AboutSection;

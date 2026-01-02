@@ -136,7 +136,7 @@ const Header = () => {
         }}
       >
         {/* Main navigation links */}
-        <div className="flex p-2 text-neutral z-10 h-fit ">
+        <div className="flex p-2 text-neutral gap-1 z-10 h-fit ">
           {headerData.map((header, idx) => (
             <Link
               key={header.id}

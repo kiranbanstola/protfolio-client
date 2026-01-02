@@ -10,7 +10,7 @@ const WorkExperience = ({ work }) => {
           className="rounded-full h-16 w-16 shadow-[0_12px_35px_-8px_rgba(0,0,0,0.12)] "
         />
         <div className="flex flex-col">
-          <div className="heading-one text-neutral-800">{work.name}</div>
+          <div className="heading-two text-neutral-800">{work.name}</div>
           <div className=" tagline text-neutral-500">{work.duration}</div>
         </div>
       </div>

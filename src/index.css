@@ -106,11 +106,14 @@
   }
 
   .header-active {
-    @apply body-one  py-2 px-5 rounded-full bg-neutral-200 text-neutral-800;
+    @apply body-one py-2 px-4 rounded-full
+    border-2 text-neutral-25 bg-neutral-800 hover:bg-neutral-700
+    shadow-[0px_3px_2px_0px_#000,0px_1px_0px_3px_rgba(0,0,0,0.8)]
+    border-l-2 border-r-2 border-t-2 border-neutral-500/70;
   }
 
   .header-inactive {
-    @apply body-one py-2 px-5 rounded-full text-neutral-600
+    @apply body-one py-2 px-5 rounded-full text-neutral-900/40
     hover:hover-property;
   }
 

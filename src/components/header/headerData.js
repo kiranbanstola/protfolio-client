@@ -11,12 +11,6 @@ const headerData = [
   },
 
   {
-    id: 3,
-    title: "About",
-    link: "/about",
-  },
-
-  {
     id: 4,
     title: "Resources",
     link: "/resources",
@@ -26,12 +20,6 @@ const headerData = [
   //   id: 5,
   //   title: "BookShelf",
   //   link: "/bookshelf",
-  // },
-
-  // {
-  //   id: 6,
-  //   title: "Blog",
-  //   link: "/blogs",
   // },
 ];
 

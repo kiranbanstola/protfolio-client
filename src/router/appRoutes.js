@@ -1,5 +1,4 @@
 import HomePage from "../pages/homePage/HomePage";
-import AboutMePage from "../pages/aboutMePage/AboutMePage";
 import WorkPage from "../pages/workPage/WorkPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
 import BookShelfPage from "../pages/bookshelfPage/BookShelfPage";
@@ -11,13 +10,6 @@ const appRoutes = [
     path: "/",
     exact: true,
     component: HomePage,
-  },
-
-  {
-    id: "about",
-    path: "/about",
-    exact: true,
-    component: AboutMePage,
   },
 
   {
