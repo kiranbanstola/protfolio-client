@@ -4,11 +4,12 @@ import client from "../../../client";
 import PageView from "../../../components/pageView/PageView";
 import MyButton from "../../../components/ui/MyButton";
 import GradBlur from "../../../components/header/GradBlur";
-import { ArrowRight } from "@phosphor-icons/react";
+import { ArrowRight, CaretRight } from "@phosphor-icons/react";
 import Detail from "../../workPage/section/Detail";
 import AboutProject from "../../workPage/section/AboutProject";
 import ps from "../../../assets/image/propertystack.png";
 
+// Featured Project Card
 const ProjectCard = memo(
   ({ project, hoveredCard, setHoveredCard, onClick }) => {
     const isHovered = hoveredCard === project._id;
@@ -30,11 +31,11 @@ const ProjectCard = memo(
       const maxDistance = 8;
       const distanceX = Math.min(
         Math.max((e.clientX - centerX) * 0.3, -maxDistance),
-        maxDistance
+        maxDistance,
       );
       const distanceY = Math.min(
         Math.max((e.clientY - centerY) * 0.3, -maxDistance),
-        maxDistance
+        maxDistance,
       );
 
       // Calculate rotation based on mouse position relative to card
@@ -162,24 +163,125 @@ const ProjectCard = memo(
             <span className="w-80 heading-four mt-4 text-center">
               {project.project?.title}
             </span>
-            {/* <span
-              className="scale-75 hover:scale-80 transition-all duration-800"
-              onClick={(e) => {
-                e.stopPropagation(); // Prevent triggering the card's onClick
-                onClick(project);
-              }}
-            >
-              <MyButton
-                type="secondarybutton"
-                text={project.buttonlabel || "View Project"}
-              />
-            </span> */}
           </span>
         </div>
       </div>
     );
-  }
+  },
 );
+
+// View All Card Component (same behavior as ProjectCard)
+const ViewAllCard = memo(({ hoveredCard, setHoveredCard }) => {
+  const viewAllId = "view-all";
+  const isHovered = hoveredCard === viewAllId;
+  const cardRef = useRef(null);
+  const [position, setPosition] = useState({ x: 0, y: 0 });
+  const [rotatePosition, setRotatePosition] = useState({ x: 0, y: 0 });
+
+  // Handle magnetic effect with smooth animation
+  const handleMouseMove = (e) => {
+    if (!cardRef.current) return;
+
+    const rect = cardRef.current.getBoundingClientRect();
+
+    // Calculate center of the card
+    const centerX = rect.left + rect.width / 2;
+    const centerY = rect.top + rect.height / 2;
+
+    // Calculate distance from mouse to center (limited to 8px max for movement)
+    const maxDistance = 8;
+    const distanceX = Math.min(
+      Math.max((e.clientX - centerX) * 0.3, -maxDistance),
+      maxDistance,
+    );
+    const distanceY = Math.min(
+      Math.max((e.clientY - centerY) * 0.3, -maxDistance),
+      maxDistance,
+    );
+
+    // Calculate rotation based on mouse position relative to card
+    const rotateY = ((e.clientX - centerX) / (rect.width / 2)) * 5; // Max 5 degrees
+    const rotateX = -((e.clientY - centerY) / (rect.height / 2)) * 5; // Max 5 degrees
+
+    // Use requestAnimationFrame for smoother animation
+    requestAnimationFrame(() => {
+      setPosition({
+        x: distanceX,
+        y: distanceY,
+      });
+      setRotatePosition({
+        x: rotateX,
+        y: rotateY,
+      });
+    });
+  };
+
+  const resetPosition = () => {
+    // Smooth reset with requestAnimationFrame
+    requestAnimationFrame(() => {
+      setPosition({ x: 0, y: 0 });
+      setRotatePosition({ x: 0, y: 0 });
+    });
+  };
+
+  // Add spring-like animation with CSS variables
+  useEffect(() => {
+    if (!cardRef.current) return;
+
+    cardRef.current.style.setProperty("--translate-x", `${position.x}px`);
+    cardRef.current.style.setProperty("--translate-y", `${position.y}px`);
+    cardRef.current.style.setProperty("--rotate-x", `${rotatePosition.x}deg`);
+    cardRef.current.style.setProperty("--rotate-y", `${rotatePosition.y}deg`);
+  }, [position, rotatePosition]);
+
+  return (
+    <div className="inline-flex items-center relative perspective-1000">
+      <a
+        ref={cardRef}
+        href="/works"
+        className={`relative cursor-pointer px-5 md:px-10
+          ${hoveredCard && hoveredCard !== viewAllId ? "blur-lg" : ""}
+          ${isHovered ? "z-20" : ""}`}
+        style={{
+          transform: isHovered
+            ? `scale(1.2) translate3d(var(--translate-x), var(--translate-y), 0) rotateX(var(--rotate-x)) rotateY(var(--rotate-y))`
+            : "scale(1) translate3d(0, 0, 0) rotateX(0) rotateY(0)",
+          transition: "transform 0.3s cubic-bezier(0.33, 1, 0.68, 1)",
+          transformStyle: "preserve-3d",
+        }}
+        onMouseEnter={() => setHoveredCard(viewAllId)}
+        onMouseLeave={() => {
+          setHoveredCard(null);
+          resetPosition();
+        }}
+        onMouseMove={isHovered ? handleMouseMove : null}
+      >
+        {/* Icon and Text */}
+        <span className="flex flex-col justify-center items-center gap-2 text-neutral-950 relative z-10 transform-gpu">
+          <span className="flex flex-col items-center justify-center w-10 h-10 md:w-12 md:h-12 bg-white rounded-full">
+            <CaretRight
+              size={24}
+              weight="bold"
+              style={{
+                transform: isHovered ? "scale(1.1)" : "scale(1)",
+                transition: "transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1)",
+              }}
+            />
+          </span>
+          <span
+            className="heading-four transition-all duration-800"
+            style={{
+              fontWeight: isHovered ? "400" : "normal",
+              transition: "all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1)",
+            }}
+          >
+            View All
+          </span>
+        </span>
+      </a>
+    </div>
+  );
+});
 
 // Main component
 const HeroSection = () => {
@@ -241,7 +343,7 @@ const HeroSection = () => {
             }
           },
           buttonlabel,
-        }`
+        }`,
       );
       setPreviousProjects(data);
     } catch (error) {
@@ -277,8 +379,6 @@ const HeroSection = () => {
 
   return (
     <PageView className="flex flex-col min-h-screen items-center justify-center gap-24">
-      {/* Background Gradient */}
-
       {/* Hero Top Section */}
       <section
         className={`transition-all flex flex-col gap-4 duration-800 max-w-[860px] text-center ${
@@ -294,8 +394,8 @@ const HeroSection = () => {
                 key={`char-${index}`}
                 className={`${
                   char === " " ? "w-2" : "" // Add width for spaces
-                } inline-block transform translate-y-full opacity-0 ${
-                  animationTriggered ? "animate-reveal-bottom" : ""
+                } inline-block transform translate-y-full  opacity-0 ${
+                  animationTriggered ? "animate-reveal-bottom " : ""
                 }`}
                 style={{
                   animationDelay: `${index * 0.04}s`,
@@ -366,19 +466,12 @@ const HeroSection = () => {
               onClick={handleProjectClick}
             />
           ))}
-        </div>
 
-        <div
-          className={`transition-all flex flex-col gap-4 duration-800 tagline text-neutral-500 ${
-            hoveredCard ? "blur-md" : ""
-          }`}
-        >
-          <span>
-            and{" "}
-            <a href="/works" className="font-bold text-neutral-950">
-              many more...
-            </a>
-          </span>
+          {/* View All Card with same behavior as ProjectCard */}
+          <ViewAllCard
+            hoveredCard={hoveredCard}
+            setHoveredCard={setHoveredCard}
+          />
         </div>
       </section>
 

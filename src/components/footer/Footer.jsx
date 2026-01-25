@@ -45,7 +45,7 @@ const Footer = () => {
   };
 
   return (
-    <section className="flex flex-col-reverse md:flex-row max-w-screen relative items-center md:justify-between gap-8  overflow-clip rounded-[32px] p-8 my-32 md:mb-24 py-32 px-24 m-4">
+    <section className="flex flex-col-reverse md:flex-row max-w-screen relative items-center md:justify-between gap-8  overflow-clip rounded-[32px] p-8 mt-32 md:mt-24 py-40 px-24 mx-4">
       <span className="absolute top-0 left-0 right-0 bottom-0 -z-10">
         <BlurredCanvasBackground />
       </span>

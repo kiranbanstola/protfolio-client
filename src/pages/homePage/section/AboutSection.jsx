@@ -45,7 +45,7 @@ const AboutSection = () => {
             },
           },
   
-        }`
+        }`,
       )
       .then((data) => {
         data.sort((a, b) => parseInt(b.order) - parseInt(a.order));
@@ -84,7 +84,7 @@ const AboutSection = () => {
           <span className="texthighlight">
             Currently designing experience for Property Management System
           </span>{" "}
-          for short-term rentals - think Airbnb hosts but with less stress and
+          for short-term rentals - think hosting property with less stress and
           more automation.
         </p>
 

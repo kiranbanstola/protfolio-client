@@ -1,8 +1,8 @@
 import HomePage from "../pages/homePage/HomePage";
 import WorkPage from "../pages/workPage/WorkPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
-import BookShelfPage from "../pages/bookshelfPage/BookShelfPage";
 import SubmitReview from "../pages/submitreviewPage/SubmitReview";
+import DesignBrewPage from "../pages/designbrewPage/DesignBrewPage";
 
 const appRoutes = [
   {
@@ -27,10 +27,10 @@ const appRoutes = [
   },
 
   {
-    id: "bookshelf",
-    path: "/bookshelf",
+    id: "thedesignbrew",
+    path: "/thedesignbrew",
     exact: true,
-    component: BookShelfPage,
+    component: DesignBrewPage,
   },
 
   {

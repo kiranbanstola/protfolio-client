@@ -77,7 +77,7 @@ const WorkPage = () => {
             }
           },
           buttonlabel,
-        }`
+        }`,
       )
       .then((data) => {
         setAllProjects(data);
@@ -179,7 +179,7 @@ const WorkPage = () => {
             {selectedProject && (
               <>
                 {isLocked ? (
-                  <section className="w-full py-[80px] flex flex-col gap-[32px] justify-center items-center">
+                  <section className="w-full py-[80px] max-w-4xl mx-auto flex flex-col gap-[32px] justify-center items-center">
                     <span className="w-full text-center heading-one text-neutral-900">
                       Continue Reading Casestudy {selectedProject.project.title}
                     </span>

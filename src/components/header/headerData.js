@@ -11,6 +11,12 @@ const headerData = [
   },
 
   {
+    id: 3,
+    title: "Design Brew",
+    link: "/thedesignbrew",
+  },
+
+  {
     id: 4,
     title: "Resources",
     link: "/resources",

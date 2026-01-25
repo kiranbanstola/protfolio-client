@@ -17,7 +17,7 @@ const Header = () => {
   const [animationTriggered, setAnimationTriggered] = useState(false);
   const [isDrawerOpen, setDrawerOpen] = useState(false);
   const [nestedOpen, setNestedOpen] = useState(false);
-  const [open, setOpen] = useState(false);
+  // const [open, setOpen] = useState(false);
 
   useEffect(() => {
     setAnimationTriggered(true);
@@ -108,7 +108,7 @@ const Header = () => {
                           >
                             {item.icon}
                           </a>
-                        )
+                        ),
                       )}
                     </div>
                   </div>
@@ -178,20 +178,21 @@ const Header = () => {
         </div>
 
         {/* Say hello */}
-        <Drawer.Root
+        {/* <Drawer.Root
           open={open}
           onOpenChange={setOpen}
           repositionInputs={false}
         >
-          <Drawer.Trigger asChild className="hover:cursor-pointer">
-            <span className="flex h-fit items-center">
-              <MyButton
-                type="primarybutton"
-                icon={<ChatsCircle size={24} weight="bold" />}
-                text="Say hello"
-              />
-            </span>
-          </Drawer.Trigger>
+          <Drawer.Trigger asChild className="hover:cursor-pointer"> */}
+        <span className="flex h-fit items-center">
+          <MyButton
+            type="primarybutton"
+            icon={<ChatsCircle size={24} weight="bold" />}
+            text="Say hello"
+            onClick={() => (window.location = "mailto:hi@kiranbanstola.com")}
+          />
+        </span>
+        {/* </Drawer.Trigger>
           <Drawer.Portal>
             <Drawer.Overlay className="fixed inset-0 bg-white/[0.08] z-[80] backdrop-blur-3xl" />
 
@@ -199,7 +200,7 @@ const Header = () => {
               <ContactSection />
             </Drawer.Content>
           </Drawer.Portal>
-        </Drawer.Root>
+        </Drawer.Root> */}
       </div>
     </nav>
   );

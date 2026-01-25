@@ -71,11 +71,15 @@
 
   .variation {
     @apply font-serif;
-    font-variation-settings: "wdth" 500, "wght" 420;
+    font-variation-settings:
+      "wdth" 500,
+      "wght" 420;
   }
   .intro {
     @apply font-serif items-baseline text-[24px] sm:text-[32px] md:text-[40px] leading-[180%];
-    font-variation-settings: "wdth" 500, "wght" 420;
+    font-variation-settings:
+      "wdth" 500,
+      "wght" 420;
   }
 
   /*Animation Typw*/
@@ -106,14 +110,14 @@
   }
 
   .header-active {
-    @apply body-one py-2 px-4 rounded-full
-    border-2 text-neutral-25 bg-neutral-800 hover:bg-neutral-700
-    shadow-[0px_3px_2px_0px_#000,0px_1px_0px_3px_rgba(0,0,0,0.8)]
-    border-l-2 border-r-2 border-t-2 border-neutral-500/70;
+    @apply body-one py-2 px-4 rounded-full border-2 
+    text-neutral-900  bg-gradient-to-b from-white to-neutral-50 hover:bg-neutral-100
+      shadow-[0px_3px_2px_0px_#e3e3e3,0px_1px_0px_3px_rgba(250,250,250,0.8)]
+       border-neutral-200/70;
   }
 
   .header-inactive {
-    @apply body-one py-2 px-5 rounded-full text-neutral-900/40
+    @apply body-one pt-2 pb-1.5 px-4 rounded-full text-neutral-900/40
     hover:hover-property;
   }
 
@@ -186,7 +190,9 @@
   display: none;
 }
 .timeline-dot {
-  transition: scale 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s,
+  transition:
+    scale 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 0.3s,
     box-shadow 0.3s;
 }
 
