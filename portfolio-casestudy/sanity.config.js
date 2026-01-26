@@ -1,16 +1,16 @@
 import {defineConfig} from 'sanity'
-import {vercelDeployTool} from 'sanity-plugin-vercel-deploy'
-import {deskTool} from 'sanity/desk'
+import {structureTool} from 'sanity/structure'
 import {visionTool} from '@sanity/vision'
-import {schemaTypes} from './schemas'
+import {schemaTypes} from './schemaTypes'
 
 export default defineConfig({
   name: 'default',
   title: 'portfolio-casestudy',
+
   projectId: 'khjra8wu',
   dataset: 'production',
 
-  plugins: [deskTool(), visionTool(), vercelDeployTool()],
+  plugins: [structureTool(), visionTool()],
 
   schema: {
     types: schemaTypes,
