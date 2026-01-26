@@ -1,6 +1,4 @@
-// FigmaKit.jsx
-import { ArrowUpRight, User } from "@phosphor-icons/react";
-import MyButton from "../MyButton";
+import { User } from "@phosphor-icons/react";
 
 const FigmaKit = ({ resources, imgalt }) => {
   return (
@@ -20,10 +18,6 @@ const FigmaKit = ({ resources, imgalt }) => {
             {resources.downloads} used this file
           </div>
         </div>
-        {/* <MyButton
-          type="secondarybutton"
-          icon={<ArrowUpRight size={20} weight="bold" />}
-        /> */}
       </div>
     </section>
   );
