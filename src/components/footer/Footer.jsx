@@ -1,6 +1,5 @@
 import wrap1 from "../../assets/svg/imessage/wrap1.svg";
 import React, { useState } from "react";
-
 import linkedin from "../../assets/image/footer/linkedin.png";
 import figma from "../../assets/image/footer/figma.png";
 import layers from "../../assets/image/footer/layers.png";
@@ -37,7 +36,7 @@ const Footer = () => {
   const [isCopied, setIsCopied] = useState(false);
 
   const handleCopy = () => {
-    const textToCopy = "hi@kiranbanstola.com";
+    const textToCopy = "hi@kiranbanstola.com.np";
     navigator.clipboard.writeText(textToCopy).then(() => {
       setIsCopied(true);
       setTimeout(() => setIsCopied(false), 800); // Reset state after 2 seconds
@@ -53,12 +52,12 @@ const Footer = () => {
       <div className="flex flex-col gap-4">
         <div className="flex flex-col md:flex-row gap-4 items-center">
           <div
-            onClick={() => (window.location = "mailto:hi@kiranbanstola.com")}
+            onClick={() => (window.location = "mailto:hi@kiranbanstola.com.np")}
             className="flex flex-col gap-8"
           >
             <div className="bubblewrapper2 md:w-fit w-full rounded-[32px] relative cursor-pointer">
               <p className="tagline md:w-fit w-full text-center">
-                hi@kiranbanstola.com
+                hi@kiranbanstola.com.np
               </p>
               <img
                 src={wrap1}
@@ -83,7 +82,7 @@ const Footer = () => {
           ></MyButton>
         </div>
         <div className="flex flex-col body-one text-center md:text-left">
-          designed and self coded. updated 25th January, 2025.
+          designed and self coded. updated 28th Feburary, 2026.
         </div>
       </div>
       <div className="md:hidden w-full h-[1px] bg-neutral-300 "></div>

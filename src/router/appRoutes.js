@@ -3,6 +3,7 @@ import WorkPage from "../pages/workPage/WorkPage";
 import ResourcesPage from "../pages/resourcesPage/ResourcesPage";
 import SubmitReview from "../pages/submitreviewPage/SubmitReview";
 import DesignBrewPage from "../pages/designbrewPage/DesignBrewPage";
+import BookShelfPage from "../pages/bookshelfPage/BookShelfPage";
 
 const appRoutes = [
   {
@@ -38,6 +39,13 @@ const appRoutes = [
     path: "/submitreview",
     exact: true,
     component: SubmitReview,
+  },
+
+  {
+    id: "books",
+    path: "/books",
+    exact: true,
+    component: BookShelfPage,
   },
 ];
 

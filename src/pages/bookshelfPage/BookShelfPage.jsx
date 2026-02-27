@@ -21,7 +21,7 @@ const BookShelfPage = () => {
                 url
               },
           },
-        }`
+        }`,
       )
       .then((data) => {
         // console.log(data);
@@ -59,9 +59,7 @@ const BookShelfPage = () => {
                 target="_blank"
                 rel="noreferrer"
               >
-                <BookTemplate
-                  coverimage={bookshelf.image.asset.url}
-                ></BookTemplate>
+                <BookTemplate coverimage={bookshelf.image.asset.url} />
               </a>
             ))}
         </section>

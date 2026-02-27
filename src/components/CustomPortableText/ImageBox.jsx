@@ -4,12 +4,10 @@ import React from "react";
 
 const imageBuilder = createImageUrlBuilder({
   projectId: "khjra8wu",
-  // dataset: "test",
   dataset: "production",
 });
 
 export const urlForImage = (source) => {
-  // Ensure that the source image contains a valid reference
   if (!source || !source.asset || !source.asset._ref) {
     return undefined;
   }

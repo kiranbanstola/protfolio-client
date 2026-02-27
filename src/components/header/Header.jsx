@@ -7,7 +7,6 @@ import headerData from "./headerData";
 import { ChatsCircle, List, X } from "@phosphor-icons/react";
 import GradBlur from "./GradBlur";
 import dropdownItems from "./dropdownItems";
-import ContactSection from "../../components/contact/ContactSection";
 import ToolTip from "../../components/ToolTip";
 import MyButton from "../ui/MyButton";
 
@@ -17,7 +16,6 @@ const Header = () => {
   const [animationTriggered, setAnimationTriggered] = useState(false);
   const [isDrawerOpen, setDrawerOpen] = useState(false);
   const [nestedOpen, setNestedOpen] = useState(false);
-  // const [open, setOpen] = useState(false);
 
   useEffect(() => {
     setAnimationTriggered(true);
@@ -94,7 +92,7 @@ const Header = () => {
                                     onClick={() => setNestedOpen(false)}
                                   />
                                 </span>
-                                <ContactSection />
+                                {/* <ContactSection /> */}
                               </Drawer.Content>
                             </Drawer.Portal>
                           </Drawer.NestedRoot>
@@ -189,7 +187,7 @@ const Header = () => {
             type="primarybutton"
             icon={<ChatsCircle size={24} weight="bold" />}
             text="Say hello"
-            onClick={() => (window.location = "mailto:hi@kiranbanstola.com")}
+            onClick={() => (window.location = "mailto:hi@kiranbanstola.com.np")}
           />
         </span>
         {/* </Drawer.Trigger>

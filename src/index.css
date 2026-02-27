@@ -117,7 +117,7 @@
   }
 
   .header-inactive {
-    @apply body-one pt-2 pb-1.5 px-4 rounded-full text-neutral-900/40
+    @apply body-one pt-2.5 pb-1 px-[18px] rounded-full text-neutral-900/40
     hover:hover-property;
   }
 

@@ -126,7 +126,7 @@ const SubmitReview = () => {
         config.emailjs.serviceId,
         config.emailjs.reviewtemplateId,
         templateParams,
-        config.emailjs.publicKey
+        config.emailjs.publicKey,
       );
 
       // Redirect to home with success message
@@ -339,7 +339,7 @@ const SubmitReview = () => {
                     <div className="flex flex-col font-display heading-one text-neutral-800 justify-end h-1/2">
                       <div className="">Kiran Banstola</div>
                       <div>Product Designer</div>
-                      <div>hi@kiranbanstola.com</div>
+                      <div>hi@kiranbanstola.com.np</div>
                     </div>
                   </div>
                 </form>
