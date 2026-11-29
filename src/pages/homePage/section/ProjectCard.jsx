@@ -1,5 +1,4 @@
 import { memo } from "react";
-import { CaretRight } from "@phosphor-icons/react";
 import useMagneticCard from "./useMagneticCard";
 
 const EASE_SPRING = "cubic-bezier(0.34, 1.56, 0.64, 1)";
@@ -28,7 +27,7 @@ export const ProjectCard = memo(
       <div className="inline-flex items-center relative perspective-1000">
         <div
           ref={cardRef}
-          className={`relative px-4 md:px-8 ${onClick ? "cursor-pointer" : "cursor-default"}
+          className={`relative px-1 ${onClick ? "cursor-pointer" : "cursor-default"}
             ${hoveredCard && hoveredCard !== project._id ? "blur-lg" : ""}
             ${isHovered ? "z-20" : ""}`}
           style={cardTransform(isHovered)}
@@ -67,11 +66,11 @@ export const ProjectCard = memo(
           {/* Logo + name */}
           <span className="flex flex-row justify-center items-center gap-2 text-neutral-900 relative z-10 transform-gpu">
             {project.project?.logoImage?.asset?.url && (
-              <span className="flex flex-col items-center justify-center w-10 h-10 md:w-12 md:h-12 bg-white rounded-full">
+              <span className="flex flex-col items-center justify-center w-10 h-10 bg-white rounded-full">
                 <img
                   src={project.project.logoImage.asset.url}
                   alt="Logo"
-                  className="w-8 h-8 md:w-10 md:h-10 object-contain"
+                  className="w-8 h-8 object-contain"
                   style={{
                     transform: isHovered ? "scale(1.1)" : "scale(1)",
                     transition: `transform 0.3s ${EASE_SPRING}`,
@@ -83,7 +82,7 @@ export const ProjectCard = memo(
             <span className="heading-four" style={labelStyle(isHovered)}>
               {project.projectname || "Untitled Project"}
               {/* Comma separator, sits right after the name */}
-              <span aria-hidden className="text-neutral-300">
+              <span aria-hidden className="text-neutral-900">
                 ,
               </span>
             </span>
@@ -122,7 +121,7 @@ export const ViewAllCard = memo(({ hoveredCard, setHoveredCard }) => {
       <a
         ref={cardRef}
         href="/works"
-        className={`relative cursor-pointer px-5 md:px-10
+        className={`relative cursor-pointer px-1
           ${hoveredCard && hoveredCard !== viewAllId ? "blur-lg" : ""}
           ${isHovered ? "z-20" : ""}`}
         style={cardTransform(isHovered)}
@@ -133,20 +132,11 @@ export const ViewAllCard = memo(({ hoveredCard, setHoveredCard }) => {
         }}
         onMouseMove={isHovered ? handleMouseMove : undefined}
       >
-        <span className="flex flex-col justify-center items-center gap-2 text-neutral-950 relative z-10 transform-gpu">
-          <span className="flex flex-col items-center justify-center w-10 h-10 md:w-12 md:h-12 bg-white rounded-full">
-            <CaretRight
-              size={24}
-              weight="bold"
-              style={{
-                transform: isHovered ? "scale(1.1)" : "scale(1)",
-                transition: `transform 0.3s ${EASE_SPRING}`,
-              }}
-            />
-          </span>
-          <span className="heading-four" style={labelStyle(isHovered)}>
-            View All
-          </span>
+        <span
+          className="heading-four text-neutral-600"
+          style={labelStyle(isHovered)}
+        >
+          and many more...{" "}
         </span>
       </a>
     </div>
