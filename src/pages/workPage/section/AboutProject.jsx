@@ -1,70 +1,76 @@
-import {
-  AppStoreLogo,
-  ArrowUpRight,
-  GooglePlayLogo,
-} from "@phosphor-icons/react";
+import { ArrowUpRight } from "@phosphor-icons/react";
 
-const AboutProject = ({ project, projectlink }) => {
+// One row of the facts table: grey label left, dark value right
+const Row = ({ label, children }) => (
+  <div className="flex items-center justify-between gap-6 border-t border-neutral-200 py-5 body-one">
+    <dt className="text-neutral-500">{label}</dt>
+    <dd className="text-right text-neutral-900">{children}</dd>
+  </div>
+);
+
+const LinkValue = ({ href, children }) => (
+  <a
+    href={href}
+    target="_blank"
+    rel="noreferrer"
+    className="inline-flex items-center gap-1 hover:text-neutral-500 transition-colors"
+  >
+    {children}
+    <ArrowUpRight size={16} />
+  </a>
+);
+
+const hostname = (url) => {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return url;
+  }
+};
+
+const AboutProject = ({ name, project, projectlink }) => {
+  const logoUrl = project?.logoImage?.asset?.url;
+
   return (
-    <section className="flex flex-col gap-24 ">
-      <img
-        src={project.featuredImage.asset.url}
-        alt=""
-        className="w-full aspect-[21/9] object-scale-down transition-transform duration-300 group-hover:scale-105 "
-      />
-
-      {/* Heading and Link */}
-      <div className="flex flex-row gap-6 items-center">
-        <div className="display-two w-full text-neutral-900 ">
-          {project.title}
-        </div>
-
-        {/* Project Link */}
-        {projectlink && (
-          <div className="flex flex-col md:flex-row gap-2 ">
-            {projectlink.wlink && (
-              <a
-                href={projectlink.wlink}
-                className="p-4 bg-neutral-100 text-neutral-900 cursor-pointer rounded-full hoverstate"
-              >
-                <ArrowUpRight size={24} weight="bold" />
-              </a>
-            )}
-            {projectlink.alink && (
-              <a
-                href={projectlink.alink}
-                className="p-4 bg-neutral-100 text-neutral-900 cursor-pointer rounded-full hoverstate"
-              >
-                <GooglePlayLogo size={24} weight="bold" />
-              </a>
-            )}
-            {projectlink.ilink && (
-              <a
-                href={projectlink.ilink}
-                className="p-4 bg-neutral-100 text-neutral-900 cursor-pointer rounded-full hoverstate"
-              >
-                <AppStoreLogo size={24} weight="bold" />
-              </a>
-            )}
-          </div>
+    <section className="flex w-full max-w-[460px] flex-col gap-8">
+      {/* Logo + name */}
+      <div className="flex items-center gap-3">
+        {logoUrl && (
+          <img src={logoUrl} alt="" className="h-12 w-12 object-contain" />
         )}
+        <h2 className="display-two text-neutral-900">{name}</h2>
       </div>
 
-      {/* Role, Duration, Team */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-        <span>
-          <div className="sectionsubheading">Role</div>
-          <div className="sectiontagline">{project.role}</div>
-        </span>
-        <span>
-          <div className="sectionsubheading">Duration</div>
-          <div className="sectiontagline">{project.duration}</div>
-        </span>
-        <span>
-          <div className="sectionsubheading">Team</div>
-          <div className="sectiontagline">{project.teamdescription}</div>
-        </span>
-      </div>
+      {/* Tagline */}
+      {typeof project?.summary === "string" && project.summary && (
+        <p className="body-one text-neutral-500">{project.summary}</p>
+      )}
+
+      {/* Facts */}
+      <dl>
+        {project?.role && <Row label="Role">{project.role}</Row>}
+        {project?.duration && <Row label="Duration">{project.duration}</Row>}
+        {project?.teamdescription && (
+          <Row label="Team">{project.teamdescription}</Row>
+        )}
+        {projectlink?.wlink && (
+          <Row label="Website">
+            <LinkValue href={projectlink.wlink}>
+              {hostname(projectlink.wlink)}
+            </LinkValue>
+          </Row>
+        )}
+        {projectlink?.ilink && (
+          <Row label="iOS">
+            <LinkValue href={projectlink.ilink}>App Store</LinkValue>
+          </Row>
+        )}
+        {projectlink?.alink && (
+          <Row label="Android">
+            <LinkValue href={projectlink.alink}>Google Play</LinkValue>
+          </Row>
+        )}
+      </dl>
     </section>
   );
 };
